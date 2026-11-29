@@ -1633,7 +1633,7 @@
                 if (newsPanel) newsPanel.classList.add('hidden');
                 if (youtubePanel) youtubePanel.classList.add('hidden');
                 if (blogPanel) blogPanel.classList.remove('hidden');
-				if (tistoryPanel) tistoryPanel.classList.remove('hidden');
+				if (tistoryPanel) tistoryPanel.classList.add('hidden');
             } else if (tab === 'tistory') {
                 if (newsBtn) newsBtn.className = inactiveClass;
                 if (youtubeBtn) youtubeBtn.className = inactiveClass;
@@ -1642,7 +1642,17 @@
 				if (tistoryBtn) tistoryBtn.className = activeClass;
                 if (newsPanel) newsPanel.classList.add('hidden');
                 if (youtubePanel) youtubePanel.classList.add('hidden');
-                if (blogPanel) blogPanel.classList.remove('hidden');
+                if (blogPanel) blogPanel.classList.add('hidden');
+				if (tistoryPanel) tistoryPanel.classList.remove('hidden');
+			} else if (tab === 'column') {
+                if (newsBtn) newsBtn.className = inactiveClass;
+                if (youtubeBtn) youtubeBtn.className = inactiveClass;
+                if (blogBtn) blogBtn.className = inactiveClass;
+				if (columnBtn) columnBtn.className = activeClass;
+				if (tistoryBtn) tistoryBtn.className = inactiveClass;
+                if (newsPanel) newsPanel.classList.add('hidden');
+                if (youtubePanel) youtubePanel.classList.add('hidden');
+                if (blogPanel) blogPanel.classList.add('hidden');
 				if (tistoryPanel) tistoryPanel.classList.remove('hidden');
             }
             lucide.createIcons();
