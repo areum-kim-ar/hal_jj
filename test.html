@@ -2007,11 +2007,11 @@
             const toggleMoreText = document.getElementById('columnToggleMoreText');
             const toggleMoreIcon = document.getElementById('columnToggleMoreIcon');
             const toggleMoreBtn = document.getElementById('columnToggleMoreBtn');
-debugger;
+
             if (!grid) return;
 
             let displayList = [];
-            if (currentcolumnViewMode === 1) {
+            if (currentColumnViewMode === 1) {
                 displayList = COLUMN_ARTICLES.slice(0, 6);
                 if (rangeText) rangeText.textContent = '1~6편';
                 if (pageIndicator) pageIndicator.textContent = '1 / 2 페이지';
@@ -2020,7 +2020,7 @@ debugger;
                 if (toggleMoreText) toggleMoreText.textContent = '칼럼 4개 더 보기';
                 if (toggleMoreIcon) toggleMoreIcon.setAttribute('data-lucide', 'chevron-down');
                 if (toggleMoreBtn) toggleMoreBtn.className = 'px-4 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 font-bold text-xs transition border border-teal-200/80 flex items-center gap-1.5 shadow-soft-sm';
-            } else if (currentcolumnViewMode === 2) {
+            } else if (currentColumnViewMode === 2) {
                 displayList = COLUMN_ARTICLES.slice(6, 10);
                 if (rangeText) rangeText.textContent = '7~10편';
                 if (pageIndicator) pageIndicator.textContent = '2 / 2 페이지';
@@ -2029,7 +2029,7 @@ debugger;
                 if (toggleMoreText) toggleMoreText.textContent = '전체 10편 한눈에 보기';
                 if (toggleMoreIcon) toggleMoreIcon.setAttribute('data-lucide', 'chevrons-down');
                 if (toggleMoreBtn) toggleMoreBtn.className = 'px-4 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 font-bold text-xs transition border border-teal-200/80 flex items-center gap-1.5 shadow-soft-sm';
-            } else if (currentcolumnViewMode === 'all') {
+            } else if (currentColumnViewMode === 'all') {
                 displayList = COLUMN_ARTICLES;
                 if (rangeText) rangeText.textContent = '전체 10편 모두';
                 if (pageIndicator) pageIndicator.textContent = '1-2 / 2 (전체)';
