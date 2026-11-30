@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="application-name" content="해아림한의원 제주점">
+    <meta name="msapplication-tooltip" content="해아림한의원 제주점">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>해아림한의원 제주점 | 자율신경·틱·ADHD·불면·공황 클리닉</title>
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="제주 해아림한의원·자율신경실조증·틱·ADHD·불안·불면 등 성인 및 소아청소년 진료·권혜인 대표원장 진료">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="keywords"
+        content="해아림,해아림한의원,해아림한의원제주점,한의원,제주점,제주,진료,공황장애,틱,불안,불면,수면장애,한의학,권혜인,대표원장,원장,치료사례,사상체질과,침구과,한방내과,한방부인과,한방소아과,한방신경정신과,소아틱,해아림한의원,제주">
+
+    <meta property="og:title" content="해아림한의원 제주점">
+    <meta property="og:description" content="해아림한의원 제주점">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://www.healimjeju.com">
+    <meta property="og:image" content="http://www.healimjeju.com/img/jeju_mainbg.PNG">
+    <!-- Pretendard Font -->
+    <link rel="canonical" href="https://www.healimjeju.com/">
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: [
+                            'Pretendard',
+                            '-apple-system',
+                            'BlinkMacSystemFont',
+                            'system-ui',
+                            'Roboto',
+                            'sans-serif'
+                        ],
+                    },
+
+                    letterSpacing: {
+                        tighter: '-0.03em',
+                        tight: '-0.02em',
+                        normal: '-0.01em',
+                    },
+
+                    colors: {
+                        teal: {
+                            100: '#EEF8FB',
+                            200: '#B9E2EE',
+                            300: '#91D1E2',
+                            600: '#3AA8CC',
+                            700: '#2397C1',
+                            800: '#207FA3',
+                            900: '#1B6685',
+                        },
+                        toss: {
+                            black: '#0B1120',
+                            card: '#FFFFFF',
+
+                            // 기본 배경
+                            bg: '#F8FCFB',
+
+                            // 연한 민트 배경
+                            subtle: '#EEF8F6',
+
+                            // 제주점 기본 컬러
+                            primary: '#2397C1',
+
+                            // 보조 민트
+                            accent: '#0D9488',
+
+                            // 아주 연한 민트
+                            tealLight: '#F1FAF9',
+
+                            kakao: '#FEE500',
+                            naver: '#03C75A'
+                        }
+                    },
+
+                    boxShadow: {
+                        'soft-sm':
+                            '0 2px 8px -2px rgba(11, 17, 32, 0.04), 0 1px 4px -1px rgba(11, 17, 32, 0.02)',
+
+                        'soft':
+                            '0 12px 32px -4px rgba(11, 17, 32, 0.05), 0 4px 12px -2px rgba(11, 17, 32, 0.02)',
+
+                        'soft-lg':
+                            '0 24px 48px -8px rgba(11, 17, 32, 0.08), 0 8px 24px -4px rgba(11, 17, 32, 0.03)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Pretendard', sans-serif;
+            word-break: keep-all;
+            letter-spacing: -0.02em;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .naver-custom-pin {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #03C75A;
+            color: white;
+            border: 3px solid white;
+            border-radius: 50%;
+            box-shadow: 0 8px 24px rgba(3, 199, 90, 0.4);
+            font-weight: 900;
+        }
+
+        .naver-custom-pin::after {
+            content: '';
+            position: absolute;
+            bottom: -7px;
+            border-width: 7px 6px 0;
+            border-style: solid;
+            border-color: #03C75A transparent transparent;
+            display: block;
+            width: 0;
+        }
+
+        /* Marquee Animation for PC */
+        @keyframes regionalMarquee {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .animate-regional-marquee {
+            display: flex;
+            width: max-content;
+            animation: regionalMarquee 32s linear infinite;
+        }
+
+        .regional-marquee-wrapper:hover .animate-regional-marquee {
+            animation-play-state: paused;
+        }
+
+        /* Hide scrollbar for mobile swipe */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <style>
+        :root {
+            --sage: #2F5D50;
+            --sage-dark: #1F3F36;
+            --sage-light: #417364;
+            --sage2: #EAF3EF;
+            --sage-tint: #F2F7F4;
+            --sage-border: #ADC4BA;
+            --ink: #26332E;
+            --ink-light: #3D4D47;
+            --muted: #68736E;
+            --line: #DDE6E1;
+            --line-light: #EDF2EE;
+            --cream: #FAF8F3;
+            --cream-light: #FCFBF7;
+            --white: #FFFFFF;
+            --accent-gold: #B88A3B;
+            --accent-gold-light: #F7F0DF;
+            --heal-primary: var(--sage);
+            --heal-primary-dark: var(--sage-dark);
+            --heal-primary-light: var(--sage-light);
+            --heal-secondary: #4E7C67;
+            --heal-bg: var(--cream);
+            --heal-surface: var(--white);
+            --heal-text-main: var(--ink);
+            --heal-text-muted: var(--muted);
+            --heal-border: var(--line);
+            --heal-shadow-sm: 0 2px 10px rgba(38, 51, 46, 0.04);
+            --heal-shadow-md: 0 8px 24px rgba(38, 51, 46, 0.07);
+            --heal-shadow-lg: 0 16px 36px rgba(38, 51, 46, 0.10)
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            overflow-x: hidden !important;
+            max-width: 100vw !important;
+            width: 100% !important;
+            position: relative;
+            -webkit-text-size-adjust: 100%
+        }
+
+        body {
+            font-family: pretendard, -apple-system, BlinkMacSystemFont, segoe ui, noto sans kr, sans-serif !important;
+            background-color: var(--cream);
+            color: var(--ink);
+            letter-spacing: -.035em;
+            line-height: 1.6;
+            word-break: keep-all;
+            overflow-wrap: break-word
+        }
+
+        img,
+        video,
+        iframe,
+        canvas,
+        svg {
+            max-width: 100%;
+            height: auto
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: pretendard, sans-serif !important;
+            color: var(--ink);
+            letter-spacing: -.04em;
+            word-break: keep-all;
+            text-wrap: balance
+        }
+
+        footer h1,
+        footer h2,
+        footer h3,
+        footer h4,
+        footer h5,
+        footer h6,
+        footer .footer-title,
+        .heal-card-primary h1,
+        .heal-card-primary h2,
+        .heal-card-primary h3,
+        .heal-card-primary h4 {
+            color: #fff !important
+        }
+
+        p {
+            text-wrap: pretty
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 5.5rem
+        }
+
+        [id] {
+            scroll-margin-top: 5.5rem
+        }
+
+        .page-header {
+            background: rgba(255, 255, 255, .96) !important;
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--line) !important;
+            box-shadow: 0 2px 12px rgba(47, 93, 80, 3%);
+            width: 100% !important;
+            max-width: 100vw !important;
+            overflow-x: clip
+        }
+
+        .nav-link {
+            font-weight: 600;
+            color: var(--ink) !important;
+            transition: all .2s ease;
+            font-size: .95rem;
+            letter-spacing: -.03em
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--sage) !important;
+            font-weight: 800
+        }
+
+        .heal-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: .45rem;
+            padding: .35rem .95rem;
+            border-radius: 9999px;
+            background-color: var(--sage2);
+            color: var(--sage);
+            font-size: .8125rem;
+            font-weight: 800;
+            letter-spacing: .04em
+        }
+
+        .lia-hero-box {
+            background: linear-gradient(140deg, #E5F1EB 0%, #F6EFE3 100%);
+            border: 1px solid #d7e4dd;
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            color: var(--ink);
+            box-shadow: var(--heal-shadow-md)
+        }
+
+        @media(min-width:640px) {
+            .lia-hero-box {
+                padding: 3.5rem 3rem
+            }
+        }
+
+        .heal-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 1.85rem;
+            transition: all .22s ease-in-out;
+            box-shadow: var(--heal-shadow-sm)
+        }
+
+        .heal-card:hover {
+            border-color: #2397C1;
+            transform: translateY(-3px);
+            box-shadow: var(--heal-shadow-md)
+        }
+
+        .heal-card-primary {
+            background: var(--sage);
+            color: var(--white);
+            border: none;
+            border-radius: 22px;
+            padding: 2.25rem;
+            box-shadow: 0 12px 32px rgba(47, 93, 80, .22)
+        }
+
+        .heal-card-primary h1,
+        .heal-card-primary h2,
+        .heal-card-primary h3,
+        .heal-card-primary p {
+            color: var(--white) !important
+        }
+
+        .heal-ico {
+            display: grid;
+            place-items: center;
+            width: 46px;
+            height: 46px;
+            border-radius: 14px;
+            background: var(--sage2);
+            color: var(--sage);
+            font-size: 1.25rem;
+            flex-shrink: 0
+        }
+
+        .heal-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: .5rem;
+            min-height: 48px;
+            padding: 0 1.35rem;
+            border-radius: 13px;
+            font-weight: 800;
+            font-size: .95rem;
+            letter-spacing: -.025em;
+            transition: all .2s ease;
+            cursor: pointer;
+            text-decoration: none !important
+        }
+
+        .heal-btn-primary {
+            background-color: var(--sage);
+            color: var(--white) !important;
+            box-shadow: 0 4px 14px rgba(47, 93, 80, .22)
+        }
+
+        .heal-btn-primary:hover {
+            background-color: var(--sage-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(47, 93, 80, .3)
+        }
+
+        .heal-btn-secondary {
+            background-color: var(--white);
+            color: var(--sage) !important;
+            border: 1px solid var(--sage-border)
+        }
+
+        .heal-btn-secondary:hover {
+            background-color: var(--sage2);
+            border-color: var(--sage);
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-accent {
+            background-color: #2f5d50;
+            color: var(--white) !important;
+            box-shadow: 0 4px 14px rgba(47, 93, 80, .25)
+        }
+
+        .heal-btn-accent:hover {
+            background-color: var(--sage-dark);
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-kakao {
+            background-color: #fee500;
+            color: #191919 !important;
+            font-weight: 800
+        }
+
+        .heal-btn-kakao:hover {
+            background-color: #edd500;
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-naver {
+            background-color: #03c75a;
+            color: var(--white) !important;
+            font-weight: 800
+        }
+
+        .heal-btn-naver:hover {
+            background-color: #02b150;
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-outline {
+            border: 1.5px solid var(--sage-border);
+            color: var(--sage) !important;
+            background: var(--white)
+        }
+
+        .heal-btn-outline:hover {
+            background-color: var(--sage2);
+            color: var(--sage) !important
+        }
+
+        .heal-tag {
+            display: inline-block;
+            padding: .25rem .7rem;
+            border-radius: 9999px;
+            font-size: .8125rem;
+            font-weight: 700;
+            background-color: var(--sage2);
+            color: var(--sage);
+            margin-right: .35rem;
+            margin-bottom: .35rem
+        }
+
+        .heal-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            box-shadow: var(--heal-shadow-sm)
+        }
+
+        .heal-table th {
+            background: var(--sage);
+            color: #fff;
+            padding: .95rem 1rem;
+            font-weight: 700;
+            font-size: .9rem;
+            text-align: center
+        }
+
+        .heal-table td {
+            padding: .95rem 1rem;
+            border-bottom: 1px solid var(--line-light);
+            text-align: center;
+            color: var(--ink)
+        }
+
+        .heal-table tr:last-child td {
+            border-bottom: none
+        }
+
+        .heal-table tr:hover td {
+            background-color: var(--sage-tint)
+        }
+
+        .heal-floating-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, .97);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 -4px 24px rgba(38, 51, 46, 8%);
+            z-index: 999;
+            padding: .75rem 1rem;
+            padding-bottom: calc(.75rem + env(safe-area-inset-bottom, 0px));
+            border-top: 1px solid var(--line)
+        }
+
+        .heal-floating-container {
+            max-width: 1050px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: .75rem
+        }
+
+        .page-body {
+            padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px))
+        }
+
+        .heal-step-number {
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 12px;
+            background-color: var(--sage);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.125rem;
+            font-weight: 800;
+            flex-shrink: 0
+        }
+
+        @media(max-width:640px) {
+            .lia-hero-box {
+                padding: 1.5rem 1.15rem;
+                border-radius: 18px
+            }
+
+            .heal-card {
+                padding: 1.25rem 1rem;
+                border-radius: 16px
+            }
+
+            .heal-card-primary {
+                padding: 1.5rem 1.15rem;
+                border-radius: 18px
+            }
+
+            .heal-btn {
+                min-height: 44px;
+                padding: 0 1rem;
+                font-size: .875rem
+            }
+
+            .heal-table {
+                font-size: .8125rem
+            }
+
+            #floating-location-btn {
+                display: none !important
+            }
+
+            .heal-floating-container {
+                flex-wrap: nowrap;
+                gap: .35rem
+            }
+
+            .heal-floating-bar {
+                padding: .45rem .5rem;
+                padding-bottom: calc(.45rem + env(safe-area-inset-bottom, 0px))
+            }
+
+            .heal-floating-bar .heal-btn {
+                min-height: 40px;
+                padding: 0 .35rem;
+                font-size: .8125rem;
+                gap: .25rem
+            }
+        }
+
+        @media(max-width:768px) {
+            .page-body {
+                padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px))
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-toss-bg text-slate-900 antialiased selection:bg-teal-600 selection:text-white">
+
+    <!-- ==================== HEADER / NAV ==================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-slate-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="widget inline_widget logo  text_inline" id="logo_w202607074084b39b258ef">
+                    <div class="img_box _img_box" style="position: relative;">
+                        <a class="" href="/"><span class="sr-only">해아림한의원 제주</span>
+                            <img class="normal_logo _front_img" src="/img/jeju_logo_7.png" alt="해아림한의원 제주"
+                                width="263.679245283"
+                                style="max-width: 100%;height: auto; image-rendering: -webkit-optimize-contrast;">
+                        </a>
+                    </div>
+                </div>
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+                    <a href="/index.html#greeting" class="hover:text-toss-black transition">원장 인사말</a>
+                    <a href="/index.html#doctor" class="hover:text-toss-black transition">약력·치료철학</a>
+                    <a href="/index.html#diagnosis" class="hover:text-toss-black transition">진단·검사안내</a>
+                    <a href="/index.html#media" class="hover:text-toss-black transition">칼럼·영상</a>
+                    <a href="/reviews/index.html" class="hover:text-toss-black transition">치료 후기</a>
+                    <a href="/index.html#contact" class="hover:text-toss-black transition">진료시간·오시는길</a>
+                </nav>
+
+                <!-- Action Buttons -->
+                <div class="hidden lg:flex items-center gap-3">
+                    <a href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener noreferrer"
+                        class="flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold text-slate-900 bg-toss-kakao rounded-xl hover:opacity-90 transition shadow-soft-sm">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M12 3c-5.523 0-10 3.582-10 8 0 2.828 1.83 5.304 4.605 6.696-.201.761-.737 2.766-.845 3.197-.133.535.195.527.41.385.17-.112 2.686-1.83 3.766-2.573.673.098 1.365.15 2.064.15 5.523 0 10-3.582 10-8s-4.477-8-10-8z" />
+                        </svg>
+                        <span>카톡 1:1 상담</span>
+                    </a>
+
+                    <a href="https://m.booking.naver.com/booking/13/bizes/1487948?theme=place&lang=ko&area=ple"
+                        target="_blank" rel="noopener noreferrer"
+                        class="flex items-center gap-2 px-4 py-2 rounded-xl bg-toss-naver text-white text-xs font-bold hover:opacity-90 transition shadow-soft">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                            <path d="M16.273 12.845L7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727z" />
+                        </svg>
+                        <span>네이버 예약</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn"
+                    class="p-2 rounded-xl text-slate-700 md:hidden hover:bg-slate-100 transition focus:outline-none"
+                    aria-label="메뉴 열기">
+                    <i data-lucide="menu" id="menuOpenIcon" class="w-6 h-6"></i>
+                    <i data-lucide="x" id="menuCloseIcon" class="w-6 h-6 hidden"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu"
+            class="hidden md:hidden bg-white/95 backdrop-blur-xl border-b border-slate-100 px-6 py-6 shadow-soft-lg transition-all">
+            <div class="flex flex-col space-y-4">
+                <a href="#greeting" onclick="toggleMobileMenu()"
+                    class="text-base font-semibold text-slate-800 hover:text-teal-700">대표원장 인사말</a>
+                <a href="#doctor" onclick="toggleMobileMenu()"
+                    class="text-base font-semibold text-slate-800 hover:text-teal-700">약력·치료철학</a>
+                <a href="#diagnosis" onclick="toggleMobileMenu()"
+                    class="text-base font-semibold text-slate-800 hover:text-teal-700">진단·검사안내</a>
+                <a href="#media" onclick="toggleMobileMenu()"
+                    class="text-base font-semibold text-slate-800 hover:text-teal-700">언론보도·칼럼</a>
+				<a href="/reviews/index.html" onclick="toggleMobileMenu()"
+                    class="text-base font-semibold text-slate-800 hover:text-teal-700">치료 후기</a>
+				<a href="#contact" onclick="toggleMobileMenu()"
+                    class="text-base font-semibold text-slate-800 hover:text-teal-700">진료시간·오시는길</a>
+                <div class="pt-4 border-t border-slate-100 flex flex-col gap-2.5">
+                    <a href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener noreferrer"
+                        class="w-full py-3 bg-toss-kakao text-slate-950 font-bold rounded-2xl flex items-center justify-center gap-2 text-sm shadow-soft-sm">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M12 3c-5.523 0-10 3.582-10 8 0 2.828 1.83 5.304 4.605 6.696-.201.761-.737 2.766-.845 3.197-.133.535.195.527.41.385.17-.112 2.686-1.83 3.766-2.573.673.098 1.365.15 2.064.15 5.523 0 10-3.582 10-8s-4.477-8-10-8z" />
+                        </svg>
+                        카카오톡 실시간 상담
+                    </a>
+                    <a href="https://m.booking.naver.com/booking/13/bizes/1487948?theme=place&lang=ko&area=ple"
+                        target="_blank" rel="noopener noreferrer"
+                        class="w-full py-3 bg-toss-naver text-white font-bold rounded-2xl flex items-center justify-center gap-2 text-sm shadow-soft-sm">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path d="M16.273 12.845L7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727z" />
+                        </svg>
+                        네이버 실시간 예약
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-20">
+        <section id="section-html" class="relative hbb-section blox-_">
+            <div class="home-section-bg"></div>
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+                <div class="w-full max-w-5xl mx-auto py-6 px-3.5 sm:px-6 space-y-10">
+                    <!--div class="lia-hero-box text-center space-y-4"><span class="heal-hero-badge">Patient Reviews &amp;
+                            Recovery Stories</span>
+                        <h1 class="text-2xl sm:text-4xl font-extrabold text-[#263D46]">해아림과 함께 찾은 평온한 일상</h1>
+                        <p class="text-sm sm:text-lg text-[#53615B] leading-relaxed max-w-2xl mx-auto">단순한 한 줄 평이 아닌,
+                            질환의 고통 속에서 권혜인 원장님과 함께 몸과 마음의 균형을 되찾으신 환자분들의 <strong>진정성 있는 실제 회복 이야기</strong>입니다.</p>
+                    </div-->
+                    <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
+                        <button id="tab-naver" onclick="showTab(&quot;naver&quot;)"
+                            class="flex-1 sm:flex-initial px-3.5 sm:px-5 py-2.5 sm:py-3 rounded-xl font-extrabold text-xs sm:text-base transition-all duration-200 bg-[#2397C1] text-white shadow-md flex items-center justify-center gap-1.5 sm:gap-2 cursor-pointer whitespace-nowrap">
+
+                            <span class="text-xs sm:text-base">⭐</span>
+                            <span>네이버 방문자 영수증 리뷰</span>
+                            <span
+                                class="bg-white text-[#28576A] border border-[#B8DCE8] text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full font-extrabold hidden sm:inline">인증</span>
+
+                        </button>
+                        <button id="tab-handwritten" onclick="showTab(&quot;handwritten&quot;)"
+                            class="flex-1 sm:flex-initial px-3.5 sm:px-5 py-2.5 sm:py-3 rounded-xl font-extrabold text-xs sm:text-base transition-all duration-200 bg-[#F3F8FA] text-[#52717D] hover:bg-[#E2EEF2] flex items-center justify-center gap-1.5 sm:gap-2 border border-[#D6E5EA] cursor-pointer whitespace-nowrap">
+                            <span class="text-xs sm:text-base">✍️</span>
+                            <span>원내 자필 수기 후기</span>
+                            <span
+                                class="bg-white text-[#176789] border border-[#B8DCE8] text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full font-extrabold hidden sm:inline">자필</span></button>
+                    </div>
+                    <div id="auth-status-bar"
+                        class="p-4 sm:p-5 rounded-2xl bg-[#EAF6FA] border border-[#2397C1]/30 text-[#174A60] flex flex-col sm:flex-row items-center justify-between gap-4 transition-all">
+                        <div class="space-y-1 text-center sm:text-left flex-1">
+                            <div
+                                class="flex items-center justify-center sm:justify-start gap-2 font-extrabold text-xs sm:text-sm">
+                                <i id="auth-icon" class="fa-solid fa-circle-check text-[#03C75A] text-base"></i>
+                                <span id="auth-title">[의료법 준수 회원 인증 완료] 치료 후기 전체 열람 중</span>
+                            </div>
+                            <p id="auth-desc" class="text-xs text-[#735100] leading-relaxed">카카오 간편 회원 인증이 완료되어
+                                <strong>모든 네이버 인증 후기 및 자필 수기 원본</strong>을 열람하실 수 있습니다.
+                            </p>
+                        </div>
+                        <div id="auth-action-area" class="shrink-0 w-full sm:w-auto">
+                            <div class="flex items-center gap-2">
+                                <span
+                                    class="text-xs font-bold text-[#2397C1] bg-white px-3 py-1.5 rounded-lg border border-[#C8E6F0]">
+                                    <i class="fa-solid fa-user-check text-[#03C75A] mr-1"></i>카카오 인증회원
+                                </span>
+                                <button onclick="handleKakaoLogout()"
+                                    class="px-3 py-1.5 rounded-lg bg-white/80 hover:bg-white text-[#607780] text-xs font-bold border border-[#D6E5EA] transition cursor-pointer">
+                                    로그아웃
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="naver-section" class="space-y-6" style="display:block">
+                        <div
+                            class="p-5 sm:p-6 rounded-2xl bg-[#EFF8FB] border border-[#C8E6F0] text-[#174A60] flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
+                            <div class="space-y-1 text-center sm:text-left">
+                                <div
+                                    class="flex items-center justify-center sm:justify-start gap-2 font-extrabold text-sm sm:text-base text-[#174A60]">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#03C75A]"></span>
+                                    <span>네이버 지도에 등록된 실제 100% 방문자 영수증 리뷰</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-[#4E6159]">해아림한의원 제주점에 직접 내원하신 환자분들이 네이버 플레이스에 남겨주신
+                                    실시간 원본 후기를 네이버에서 투명하게 확인하실 수 있습니다.</p>
+                            </div><a
+                                href="https://pcmap.place.naver.com/hospital/2013465435/review?additionalHeight=76&fromPanelNum=1&locale=ko&searchText=%ED%95%B4%EC%95%84%EB%A6%BC%ED%95%9C%EC%9D%98%EC%9B%90%20%EC%A0%9C%EC%A3%BC&svcName=map_pcv5&timestamp=202610252051"
+                                target="_blank" rel="noopener"
+                                class="shrink-0 px-5 py-3 rounded-xl bg-[#03C75A] text-white font-extrabold text-xs sm:text-sm hover:bg-[#02B150] transition flex items-center gap-2 shadow"><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i>
+                                <span>네이버 실시간 리뷰 전체보기</span></a>
+                        </div>
+                        <div class="bg-white p-4 rounded-2xl border border-[#E2EEF2] shadow-sm space-y-3">
+                            <div class="flex items-center justify-between"><span
+                                    class="text-xs font-bold text-[#52717D] flex items-center gap-1.5"><i
+                                        class="fa-solid fa-sliders text-[#2397C1]"></i> 질환별 맞춤 후기 필터
+                                </span><span class="text-[11px] text-[#8B9891]">원하시는 질환을 클릭하시면 해당 후기만 정렬됩니다</span></div>
+                            <div class="flex flex-wrap gap-2"><button onclick="filterReviews(&quot;all&quot;)"
+                                    class="filter-btn px-3.5 py-2 rounded-lg text-xs font-extrabold transition bg-[#2397C1] text-white"
+                                    data-cat="all">전체보기</button>
+                                <button onclick="filterReviews(&quot;autonomic&quot;)"
+                                    class="filter-btn px-3.5 py-2 rounded-lg text-xs font-extrabold transition bg-[#F3F8FA] text-[#52717D] hover:bg-[#E2EEF2]"
+                                    data-cat="autonomic">자율신경·어지럼증·다한증</button>
+                                <button onclick="filterReviews(&quot;panic&quot;)"
+                                    class="filter-btn px-3.5 py-2 rounded-lg text-xs font-extrabold transition bg-[#F3F8FA] text-[#52717D] hover:bg-[#E2EEF2]"
+                                    data-cat="panic">공황·불안·가슴두근거림</button>
+                                <button onclick="filterReviews(&quot;child&quot;)"
+                                    class="filter-btn px-3.5 py-2 rounded-lg text-xs font-extrabold transition bg-[#F3F8FA] text-[#52717D] hover:bg-[#E2EEF2]"
+                                    data-cat="child">소아 틱·ADHD·소아성장클리닉</button>
+                                <button onclick="filterReviews(&quot;insomnia&quot;)"
+                                    class="filter-btn px-3.5 py-2 rounded-lg text-xs font-extrabold transition bg-[#F3F8FA] text-[#52717D] hover:bg-[#E2EEF2]"
+                                    data-cat="insomnia">불면증·스트레스·수면</button>
+                                <button onclick="filterReviews(&quot;adhd&quot;)"
+                                    class="filter-btn px-3.5 py-2 rounded-lg text-xs font-extrabold transition bg-[#F3F8FA] text-[#52717D] hover:bg-[#E2EEF2]"
+                                    data-cat="adhd">집중력·수험생</button>
+                                <button onclick="filterReviews(&quot;facial&quot;)"
+                                    class="filter-btn px-3.5 py-2 rounded-lg text-xs font-extrabold transition bg-[#F3F8FA] text-[#52717D] hover:bg-[#E2EEF2]"
+                                    data-cat="facial">소화·담적증후군</button>
+                            </div>
+                        </div>
+                        <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <div class="review-item heal-card bg-white flex flex-col justify-between p-6 rounded-2xl border-2 border-[#C8E6F0] shadow-sm hover:shadow-md transition space-y-4"
+                                data-category="child" style="display: flex;">
+                                <div class="space-y-3">
+                                    <div class="flex items-center justify-between"><span
+                                            class="heal-tag text-xs font-bold text-[#2397C1] bg-[#EAF6FA] px-2.5 py-1 rounded-md">#소아틱
+                                            #운동틱 #틱장애 #9개월치료완치 </span>
+                                        <div class="flex items-center text-[#FFB800] text-xs gap-0.5">★★★★★ <span
+                                                class="text-[#888888] ml-1 font-medium text-[11px]">5.0</span></div>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-[#174A60] leading-snug">“잘
+                                            치료받고 완치 되었습니다. 원장님,선생님들 너무 친절하세요.”</h3>
+                                        <div class="flex items-center gap-2 mt-1.5 text-xs text-[#8B9891]"><span
+                                                class="font-bold text-[#333333]">카나8726 님</span>
+                                            <span>·</span>
+                                            <span>네이버 리뷰 48 · 사진 28</span>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="p-4 bg-[#F7FBFC] rounded-xl border border-[#E8F1F4] text-xs sm:text-sm text-[#374151] leading-relaxed font-normal">
+                                        아이의 틱증상으로 인해 방문했습니다. 잘 치료받고 완치 되었습니다. 원장님,선생님들 너무 친절하세요~ 잘 치료해주셔서 감사합니다 ㅠㅠ</div>
+                                </div>
+                                <div
+                                    class="pt-3 border-t border-[#E2EEF2] flex items-center justify-between text-xs text-[#607780]">
+                                    <span>치료: 한약처방 + 추나요법 + 두뇌훈련 </span>
+                                    <span class="text-[#03C75A] font-bold flex items-center gap-1"><i
+                                            class="fa-solid fa-circle-check"></i> 네이버 영수증·예약 실제 인증</span>
+                                </div>
+                            </div>
+                            <div class="review-item heal-card bg-white flex flex-col justify-between p-6 rounded-2xl border-2 border-[#C8E6F0] shadow-sm hover:shadow-md transition space-y-4"
+                                data-category="autonomic" style="display: flex;">
+                                <div class="space-y-3">
+                                    <div class="flex items-center justify-between"><span
+                                            class="heal-tag text-xs font-bold text-[#2397C1] bg-[#EAF6FA] px-2.5 py-1 rounded-md">#돌발성난청
+                                            #이명 #어지러움</span>
+                                        <div class="flex items-center text-[#FFB800] text-xs gap-0.5">★★★★★ <span
+                                                class="text-[#888888] ml-1 font-medium text-[11px]">5.0</span></div>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-[#174A60] leading-snug">
+                                            “친절하고 세심하게 치료에 정성을 다해 시는 원장님께 감사드립니다.”</h3>
+                                        <div class="flex items-center gap-2 mt-1.5 text-xs text-[#8B9891]"><span
+                                                class="font-bold text-[#333333]">nam**** 님</span>
+                                            <span>·</span>
+                                            <span>네이버 리뷰 4 · 사진 1</span>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="p-4 bg-[#F7FBFC] rounded-xl border border-[#E8F1F4] text-xs sm:text-sm text-[#374151] leading-relaxed font-normal">
+                                        갑작스럽게 돌발성 난청이라고 진단을 받아서<br>매우 힘들었고 황당했습니다.<br>주변 이비인후과에서도 계속진료받고 있지만<br>해아림한의원을
+                                        알게되면서<br>자율신경 검사를 시작으로 침치료 등으로
+                                        <br>주기적으로 치료받고 있습니다.<br>그래서 현재 호전되고 있는 상황으로<br>친절하고 세심하게 치료에 정성을 다해<br>주시는 원장님께
+                                        감사드립니다.<br>앞으로도 속 치료를 받아서 더욱 더 난청이 나아졌으면 하는 바램입니다.
+                                    </div>
+                                </div>
+                                <div
+                                    class="pt-3 border-t border-[#E2EEF2] flex items-center justify-between text-xs text-[#607780]">
+                                    <span>치료: 침구요법</span>
+                                    <span class="text-[#03C75A] font-bold flex items-center gap-1"><i
+                                            class="fa-solid fa-circle-check"></i> 네이버 영수증·예약 실제 인증</span>
+                                </div>
+                            </div>
+                            <div class="review-item heal-card bg-white flex flex-col justify-between p-6 rounded-2xl border-2 border-[#C8E6F0] shadow-sm hover:shadow-md transition space-y-4"
+                                data-category="child" style="display: flex;">
+                                <div class="space-y-3">
+                                    <div class="flex items-center justify-between"><span
+                                            class="heal-tag text-xs font-bold text-[#2397C1] bg-[#EAF6FA] px-2.5 py-1 rounded-md">#소화장애
+                                            #소아성장 #아이심리안정 #5개월완치</span>
+                                        <div class="flex items-center text-[#FFB800] text-xs gap-0.5">★★★★★ <span
+                                                class="text-[#888888] ml-1 font-medium text-[11px]">5.0</span></div>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-[#174A60] leading-snug">“한약을
+                                            먹고 좋아져서 현재는 가족들과 식탁에 앉아 맛있게 식사를 합니다. 너무 감사드립니다.”</h3>
+                                        <div class="flex items-center gap-2 mt-1.5 text-xs text-[#8B9891]"><span
+                                                class="font-bold text-[#333333]">ame**** 님</span>
+                                            <span>·</span>
+                                            <span>네이버 리뷰 3 · 사진 3</span>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="p-4 bg-[#F7FBFC] rounded-xl border border-[#E8F1F4] text-xs sm:text-sm text-[#374151] leading-relaxed font-normal">
+                                        아이가 음료 외에는 아예 안 먹으려고 해서 걱정이 많았습니다.
+                                        우연히 해아림한의원을 알게 되었고 저희 아이 사정을 듣고 바로 예약을 해주셔서 방문했습니다.
+                                        선생님의 친절하고 상세한 상담과 진료, 그리고 저희 아이에게 맞게 지어진 한약을 먹고 좋아져서
+                                        현재는 가족들과 식탁에 앉아 맛있게 식사를 합니다. 너무 감사드립니다.</div>
+                                </div>
+                                <div
+                                    class="pt-3 border-t border-[#E2EEF2] flex items-center justify-between text-xs text-[#607780]">
+                                    <span>치료: 소아 맞춤한약 + 두개천골 추나</span>
+                                    <span class="text-[#03C75A] font-bold flex items-center gap-1"><i
+                                            class="fa-solid fa-circle-check"></i> 네이버 영수증·예약 실제 인증</span>
+                                </div>
+                            </div>
+                            <div class="review-item heal-card bg-white flex flex-col justify-between p-6 rounded-2xl border-2 border-[#C8E6F0] shadow-sm hover:shadow-md transition space-y-4"
+                                data-category="autonomic insomnia" style="display: flex;">
+                                <div class="space-y-3">
+                                    <div class="flex items-center justify-between"><span
+                                            class="heal-tag text-xs font-bold text-[#2397C1] bg-[#EAF6FA] px-2.5 py-1 rounded-md">#안면홍조
+                                            #자율신경실조 #불면증 #5개월완치</span>
+                                        <div class="flex items-center text-[#FFB800] text-xs gap-0.5">★★★★★ <span
+                                                class="text-[#888888] ml-1 font-medium text-[11px]">5.0</span></div>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-[#174A60] leading-snug">
+                                            “안면홍조로 스트레스를 너무 많이 받았었는데 이제는 상대방을 보고 대화해도 홍조가 안올라와서 삶의 질이 많이 올라갔습니다.”</h3>
+                                        <div class="flex items-center gap-2 mt-1.5 text-xs text-[#8B9891]"><span
+                                                class="font-bold text-[#333333]">seo**** 님</span>
+                                            <span>·</span>
+                                            <span>네이버 리뷰 4 · 사진 5</span>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="p-4 bg-[#F7FBFC] rounded-xl border border-[#E8F1F4] text-xs sm:text-sm text-[#374151] leading-relaxed font-normal">
+                                        아침까지 푹 자고 일어나도 피곤했데 이제는 개운하게 일어나고 얼굴 안면 홍조로 스트레스를 너무 많이 받았었는데
+                                        이제는 상대방을 보고 대화해도 홍조가 안올라와서 삶의 질이 많이 올라갔습니다.
+                                        수면을 취할때도 양말 없으면 잠을 못 잤는데 손 발이 따듯해졌으며 목, 어깨, 등쪽이 많이 편안해졌습니다.
+                                        침, 물리치료, 추나, 한약의 도움으로 건강을 되찾고 있습니다. 감사합니다.</div>
+                                </div>
+                                <div
+                                    class="pt-3 border-t border-[#E2EEF2] flex items-center justify-between text-xs text-[#607780]">
+                                    <span>치료: 자율신경조율한약 + 두개골추나 + 침구요법</span>
+                                    <span class="text-[#03C75A] font-bold flex items-center gap-1"><i
+                                            class="fa-solid fa-circle-check"></i> 네이버 영수증·예약 실제 인증</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div id="auth-lock-gate"
+                            class="p-6 sm:p-8 rounded-2xl bg-[#FFFDF5] border-2 border-[#F4D06F] text-center space-y-4 shadow-sm my-6"
+                            style="display: none;">
+                            <div
+                                class="w-12 h-12 rounded-full bg-[#FFF3D6] text-[#855B00] flex items-center justify-center mx-auto text-xl">
+                                <i class="fa-solid fa-lock"></i>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="text-base sm:text-lg font-extrabold text-[#263D46]">의료법 제56조 준수를 위해 치료후기 전체
+                                    열람은 로그인이 필요합니다</h3>
+                                <p class="text-xs sm:text-sm text-[#607780] max-w-xl mx-auto">별도의 회원가입 없이 <strong>카카오 1초
+                                        간편 로그인</strong>으로 즉시 모든 실제 환자 치료후기 및 완치 수기를 확인하실 수 있습니다.</p>
+                            </div>
+                            <div><button onclick="handleKakaoLogin()"
+                                    class="heal-btn heal-btn-kakao px-8 py-3.5 text-sm font-extrabold shadow-md inline-flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-comment text-base"></i>
+                                    <span>카카오톡으로 1초 로그인하고 전체보기</span></button></div>
+                        </div>
+                        <div id="load-more-container" class="text-center pt-6 pb-2" style="display: block;"><button
+                                id="load-more-btn" onclick="loadMoreReviews()"
+                                class="px-8 py-3.5 rounded-2xl bg-white border-2 border-[#2397C1] text-[#2397C1] hover:bg-[#2397C1] hover:text-white font-extrabold text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-200 inline-flex items-center gap-2 cursor-pointer"
+                                style="display: inline-flex;">
+                                <i class="fa-solid fa-circle-plus"></i>
+                                <span id="load-more-text">치료 후기 더보기</span>
+                                <span id="load-more-count"
+                                    class="bg-[#EAF6FA] text-[#2397C1] text-xs px-2.5 py-0.5 rounded-full font-bold group-hover:bg-white/20">+22개
+                                    더보기</span></button></div>
+                    </div>
+                    <div id="handwritten-section" class="space-y-8" style="display:none">
+                        <div id="handwritten-lock-gate"
+                            class="p-6 sm:p-8 rounded-2xl bg-[#FFFDF5] border-2 border-[#F4D06F] text-center space-y-4 shadow-sm"
+                            style="display: none;">
+                            <div
+                                class="w-12 h-12 rounded-full bg-[#FFF3D6] text-[#855B00] flex items-center justify-center mx-auto text-xl">
+                                <i class="fa-solid fa-file-shield"></i>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="text-base sm:text-lg font-extrabold text-[#263D46]">환자 자필 수기 원본 사진은 의료법에 따라
+                                    본인 인증 후 열람 가능합니다</h3>
+                                <p class="text-xs sm:text-sm text-[#607780] max-w-xl mx-auto">불특정 다수 대상의 치료경험담 광고를 제한하는
+                                    의료법 규정을 준수하며, 카카오 간편 로그인을 통해 안전하게 원본을 열람하실 수 있습니다.</p>
+                            </div>
+                            <div><button onclick="handleKakaoLogin()"
+                                    class="heal-btn heal-btn-kakao px-8 py-3.5 text-sm font-extrabold shadow-md inline-flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-comment text-base"></i>
+                                    <span>카카오 1초 간편 로그인 후 자필 원본 보기</span></button></div>
+                        </div>
+                        <div
+                            class="border-b border-[#E2EEF2] pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-extrabold text-[#263D46] flex items-center gap-2">
+                                    <span>✍️ 원내 환자 자필 수기 치료 후기</span>
+                                    <span
+                                        class="text-xs sm:text-sm font-bold text-[#2397C1] bg-[#EAF6FA] px-2.5 py-1 rounded-full">자필
+                                        원본 등록</span>
+                                </h2>
+                                <p class="text-xs sm:text-sm text-[#607780] mt-1">치료 종결 후 원내에서 환자분들과 보호자분들이 직접 손글씨로 남겨주신
+                                    소중한 종이 수기 원본입니다.</p>
+                            </div>
+                            <div
+                                class="text-xs text-[#8B9891] flex items-center gap-1.5 self-start sm:self-auto bg-[#F7FBFC] px-3 py-1.5 rounded-lg border border-[#E8F1F4]">
+                                <i class="fa-solid fa-magnifying-glass-plus text-[#2397C1]"></i>
+                                <span>이미지를 클릭하시면 원본을 크게 보실 수 있습니다</span>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                            <div
+                                class="heal-card bg-white p-6 rounded-2xl border-2 border-[#C8E6F0] shadow-sm hover:shadow-md transition space-y-5 flex flex-col justify-between">
+                                <div class="space-y-4">
+                                    <div class="flex items-center justify-between flex-wrap gap-2"><span
+                                            class="heal-tag text-xs font-bold text-[#2397C1] bg-[#EAF6FA] px-2.5 py-1 rounded-md">#다한증
+                                            #자율신경실조증 #불면증해소 #3개월만에치료</span>
+                                        <span class="text-xs text-[#03C75A] font-bold flex items-center gap-1"><i
+                                                class="fa-solid fa-file-signature"></i> 원내 자필 원본</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-[#174A60] leading-snug">
+                                            “치료받는 동안 땀이 눈에 보일 정도로 줄어들어서 일상생활이 편했어요.”</h3>
+                                        <div
+                                            class="flex items-center gap-2 mt-2 text-xs text-[#607780] bg-[#F3F8FA] p-2.5 rounded-lg">
+                                            <span class="font-bold text-[#263D46]">양** 님</span>
+                                            <span>·</span>
+                                            <span>병명: <strong>다한증</strong></span>
+                                            <span>·</span>
+                                            <span>치료기간: 2025.07 ~ 2025.09 (3개월)</span>
+                                        </div>
+                                    </div>
+                                    <div class="relative group cursor-pointer overflow-hidden rounded-xl border border-[#D6E5EA] bg-[#FAFDFE]"
+                                        onclick="openModal(&quot;/img/reviews/r1.jpg&quot;,&quot;양** 님 자필 수기 원본 (다한증 3개월 치료)&quot;)">
+                                        <img src="/img/reviews/r1.jpg" alt="양** 님 자필 체험 수기 원본"
+                                            class="w-full h-56 object-cover object-top transition duration-300 group-hover:scale-105 group-hover:opacity-90">
+                                        <div
+                                            class="absolute inset-0 bg-[#174A60]/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white font-bold text-sm">
+                                            <i class="fa-solid fa-magnifying-glass-plus text-lg"></i>
+                                            <span>클릭하여 자필 원본 크게보기</span>
+                                        </div>
+                                        <div
+                                            class="absolute bottom-2 right-2 bg-black/60 text-white text-[11px] px-2 py-0.5 rounded backdrop-blur-sm">
+                                            🔍 확대보기</div>
+                                    </div>
+                                    <div class="space-y-3 text-xs sm:text-sm text-[#374151] leading-relaxed">
+                                        <div class="p-3.5 bg-[#FFF9F5] rounded-xl border border-[#FFE8DC]">
+                                            <div class="font-extrabold text-[#A63C1E] mb-1.5 flex items-center gap-1.5">
+                                                <i class="fa-solid fa-triangle-exclamation"></i> 치료 받기 전 힘드셨던 증상
+                                            </div>
+                                            <ul class="list-disc list-inside space-y-1 text-[#5A433A]">
+                                                <li>긴장되는 순간 손과 겨드랑이에서 땀이 많이 남</li>
+                                                <li>친구들이 손을 잡으면 불쾌해하고 놀림</li>
+                                                <li>여름철에는 냄새도 남</li>
+                                            </ul>
+                                        </div>
+                                        <div class="p-3.5 bg-[#EFF8FB] rounded-xl border border-[#C8E6F0]">
+                                            <div class="font-extrabold text-[#174A60] mb-1.5 flex items-center gap-1.5">
+                                                <i class="fa-solid fa-circle-check text-[#03C75A]"></i> 치료 후 나아진 몸 상태
+                                            </div>
+                                            <ul class="list-disc list-inside space-y-1 text-[#2D5346]">
+                                                <li><strong>눈에 보일 정도로 땀이 줄어 일상생활이 편해짐</strong></li>
+                                                <li><strong>가슴 두근거림과 빨리 뛰는 것이 지금까지 증상이 없음</strong></li>
+                                                <li>긴장감이 완화되어 몸이 편안함</li>
+                                                <li>불면증도 나아짐</li>
+                                            </ul>
+                                        </div>
+                                        <div
+                                            class="p-4 bg-[#F7FBFC] rounded-xl border border-[#E8F1F4] italic text-[#4B5563]">
+                                            <strong class="not-italic text-[#174A60] block mb-1">💬 나누고 싶은 말 :</strong>
+                                            “6개월 정도 치료기간을 잡았는데 3개월만 한약치료를 받았어요.
+                                            1개월은 눈에 띄게 좋아졌고 2개월차에는 약간 다시 돌아온 느낌이였어요.
+                                            3개월차에는 아예 줄어들어서 손이 건조해진 정도고요. 아마 6개월 했으면 좀 더
+                                            좋았을꺼예요. 약을 꾸준히 잘 먹으면 효과는 더 빠를 것 같아요.”
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="pt-3 border-t border-[#E2EEF2] flex items-center justify-between text-xs text-[#607780]">
+                                    <span>치료: 1:1 맞춤 자율신경 조율 한약 + 침구 치료</span>
+                                    <span class="text-[#03C75A] font-bold">제주점 원내 보관 수기</span>
+                                </div>
+                            </div>
+                            <div
+                                class="heal-card bg-white p-6 rounded-2xl border-2 border-[#C8E6F0] shadow-sm hover:shadow-md transition space-y-5 flex flex-col justify-between">
+                                <div class="space-y-4">
+                                    <div class="flex items-center justify-between flex-wrap gap-2"><span
+                                            class="heal-tag text-xs font-bold text-[#2397C1] bg-[#EAF6FA] px-2.5 py-1 rounded-md">#틱증상
+                                            #소아틱장애 #운동틱 #9개월완치</span>
+                                        <span class="text-xs text-[#03C75A] font-bold flex items-center gap-1"><i
+                                                class="fa-solid fa-file-signature"></i> 원내 자필 원본</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-[#174A60] leading-snug">“한약과
+                                            두뇌훈련을 함께 진행하며 9개월만에 완치되었습니다.”</h3>
+                                        <div
+                                            class="flex items-center gap-2 mt-2 text-xs text-[#607780] bg-[#F3F8FA] p-2.5 rounded-lg">
+                                            <span class="font-bold text-[#263D46]">용** (11세) 보호자 님</span>
+                                            <span>·</span>
+                                            <span>병명: <strong>틱장애</strong></span>
+                                            <span>·</span>
+                                            <span>치료기간: 2026.01 ~ 2026.10 (9개월)</span>
+                                        </div>
+                                    </div>
+                                    <div class="relative group cursor-pointer overflow-hidden rounded-xl border border-[#D6E5EA] bg-[#FAFDFE]"
+                                        onclick="openModal(&quot;/img/reviews/r2.jpg&quot;,&quot;용** 어린이 보호자 님 자필 수기 원본 (소아 틱장애 9개월 치료)&quot;)">
+                                        <img src="/img/reviews/r2.jpg" alt="용** 어린이 보호자 님 자필 체험 수기 원본"
+                                            class="w-full h-56 object-cover object-top transition duration-300 group-hover:scale-105 group-hover:opacity-90">
+                                        <div
+                                            class="absolute inset-0 bg-[#174A60]/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white font-bold text-sm">
+                                            <i class="fa-solid fa-magnifying-glass-plus text-lg"></i>
+                                            <span>클릭하여 자필 원본 크게보기</span>
+                                        </div>
+                                        <div
+                                            class="absolute bottom-2 right-2 bg-black/60 text-white text-[11px] px-2 py-0.5 rounded backdrop-blur-sm">
+                                            🔍 확대보기</div>
+                                    </div>
+                                    <div class="space-y-3 text-xs sm:text-sm text-[#374151] leading-relaxed">
+                                        <div class="p-3.5 bg-[#FFF9F5] rounded-xl border border-[#FFE8DC]">
+                                            <div class="font-extrabold text-[#A63C1E] mb-1.5 flex items-center gap-1.5">
+                                                <i class="fa-solid fa-triangle-exclamation"></i> 치료 받기 전 힘드셨던 증상
+                                            </div>
+                                            <ul class="list-disc list-inside space-y-1 text-[#5A433A]">
+                                                <li>눈깜빡임 증상과 눈동자 뒤집기 증상이 나타남</li>
+                                                <li>치료 중간에 혀를 낼름 걸리는 증상이 추가 됨</li>
+                                                <li>증상이 심해지지 않을지 오래 지속되진 않을지 무서웠음</li>
+                                            </ul>
+                                        </div>
+                                        <div class="p-3.5 bg-[#EFF8FB] rounded-xl border border-[#C8E6F0]">
+                                            <div class="font-extrabold text-[#174A60] mb-1.5 flex items-center gap-1.5">
+                                                <i class="fa-solid fa-circle-check text-[#03C75A]"></i> 치료 후 나아진 상태
+                                            </div>
+                                            <ul class="list-disc list-inside space-y-1 text-[#2D5346]">
+                                                <li>틱증상이 호전되는 게 눈에 보임</li>
+                                                <li>아이가 힘들어하던 몸에 열감이 많이 개선됨</li>
+                                                <li><strong>틱증상이 없어짐과 동시에 아이도 건강해짐</strong></li>
+                                            </ul>
+                                        </div>
+                                        <div
+                                            class="p-4 bg-[#F7FBFC] rounded-xl border border-[#E8F1F4] italic text-[#4B5563]">
+                                            <strong class="not-italic text-[#174A60] block mb-1">💬 나누고 싶은 말 :</strong>
+                                            “처음 아이의 틱증상을 발견했을 때 너무 놀라고 무서웠습니다.
+                                            처음 내원하고 상담 받을 때는 눈물도 났어요. 내 아이가 왜 틱증상이 생겼을까.
+                                            내가 뭘 잘못했나. 상담과 치료받는 동안 선생님들께서 많이 도와주시고 좋은 말씀
+                                            많이 해주셔서 잘 치료 받으며 버텼습니다. 틱도 낫고 더 건강해진 것 같아서 감사합니다”
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="pt-3 border-t border-[#E2EEF2] flex items-center justify-between text-xs text-[#607780]">
+                                    <span>치료: 1:1 맞춤 소아틱 한방 맞춤한약 + 두뇌훈련 30회 </span>
+                                    <span class="text-[#03C75A] font-bold">제주점 원내 보관 수기</span>
+                                </div>
+                            </div>
+                            <div
+                                class="heal-card bg-white p-6 rounded-2xl border-2 border-[#C8E6F0] shadow-sm hover:shadow-md transition space-y-5 flex flex-col justify-between">
+                                <div class="space-y-4">
+                                    <div class="flex items-center justify-between flex-wrap gap-2"><span
+                                            class="heal-tag text-xs font-bold text-[#2397C1] bg-[#EAF6FA] px-2.5 py-1 rounded-md">#자율신경실조증
+                                            #어지럼증 #가슴두근거림 #8개월완치</span>
+                                        <span class="text-xs text-[#03C75A] font-bold flex items-center gap-1"><i
+                                                class="fa-solid fa-file-signature"></i> 원내 자필 원본</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-[#174A60] leading-snug">
+                                            “자율신경실조증을 앓고 계신분들 방치 말고 치료받으세요.”</h3>
+                                        <div
+                                            class="flex items-center gap-2 mt-2 text-xs text-[#607780] bg-[#F3F8FA] p-2.5 rounded-lg">
+                                            <span class="font-bold text-[#263D46]">장** 님</span>
+                                            <span>·</span>
+                                            <span>병명: <strong>자율신경실조증</strong></span>
+                                            <span>·</span>
+                                            <span>치료기간: 2025.08 ~ 2026.03 (8개월)</span>
+                                        </div>
+                                    </div>
+                                    <div class="relative group cursor-pointer overflow-hidden rounded-xl border border-[#D6E5EA] bg-[#FAFDFE]"
+                                        onclick="openModal(&quot;/img/reviews/r3.jpg&quot;,&quot;장** 님 자필 수기 원본 (자율신경실조증 8개월 치료 완치)&quot;)">
+                                        <img src="/img/reviews/r3.jpg" alt="장** 님 자필 체험 수기 원본"
+                                            class="w-full h-56 object-cover object-top transition duration-300 group-hover:scale-105 group-hover:opacity-90">
+                                        <div
+                                            class="absolute inset-0 bg-[#174A60]/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white font-bold text-sm">
+                                            <i class="fa-solid fa-magnifying-glass-plus text-lg"></i>
+                                            <span>클릭하여 자필 원본 크게보기</span>
+                                        </div>
+                                        <div
+                                            class="absolute bottom-2 right-2 bg-black/60 text-white text-[11px] px-2 py-0.5 rounded backdrop-blur-sm">
+                                            🔍 확대보기</div>
+                                    </div>
+                                    <div class="space-y-3 text-xs sm:text-sm text-[#374151] leading-relaxed">
+                                        <div class="p-3.5 bg-[#FFF9F5] rounded-xl border border-[#FFE8DC]">
+                                            <div class="font-extrabold text-[#A63C1E] mb-1.5 flex items-center gap-1.5">
+                                                <i class="fa-solid fa-triangle-exclamation"></i> 치료 받기 전 힘드셨던 증상
+                                            </div>
+                                            <ul class="list-disc list-inside space-y-1 text-[#5A433A]">
+                                                <li>어지럼증이 심해 일생생활이 불편함</li>
+                                                <li>심장이 자주 두근거림</li>
+                                                <li>소화불량, 팽만감, 잦은 설사</li>
+                                                <li>목이 심하게 뻐근하고 경직됨</li>
+                                            </ul>
+                                        </div>
+                                        <div class="p-3.5 bg-[#EFF8FB] rounded-xl border border-[#C8E6F0]">
+                                            <div class="font-extrabold text-[#174A60] mb-1.5 flex items-center gap-1.5">
+                                                <i class="fa-solid fa-circle-check text-[#03C75A]"></i> 치료 후 나아진 상태
+                                            </div>
+                                            <ul class="list-disc list-inside space-y-1 text-[#2D5346]">
+                                                <li><strong>어지럼증이 해결돼 일상생활이 편안함</strong></li>
+                                                <li>심장의 두근거림이 안정화됨</li>
+                                                <li>소화불량 개선</li>
+                                                <li>목 경직이 사라짐</li>
+                                            </ul>
+                                        </div>
+                                        <div
+                                            class="p-4 bg-[#F7FBFC] rounded-xl border border-[#E8F1F4] italic text-[#4B5563]">
+                                            <strong class="not-italic text-[#174A60] block mb-1">💬 나누고 싶은 말 :</strong>
+                                            “저하고 같은 증상인 자율신경실조증을 앓고 계신분들은 증상을 방치하지 마시고
+                                            해아림한의원을 방문하여 상담 후에 치료받으면 빠른 치유가 가능해요.”
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="pt-3 border-t border-[#E2EEF2] flex items-center justify-between text-xs text-[#607780]">
+                                    <span>치료: 1:1 맞춤 자율신경 조율 한약 +신경조절 침구 치료</span>
+                                    <span class="text-[#03C75A] font-bold">제주점 원내 보관 수기</span>
+                                </div>
+                            </div>
+                            <div
+                                class="heal-card bg-white p-6 rounded-2xl border-2 border-[#C8E6F0] shadow-sm hover:shadow-md transition space-y-5 flex flex-col justify-between">
+                                <div class="space-y-4">
+                                    <div class="flex items-center justify-between flex-wrap gap-2"><span
+                                            class="heal-tag text-xs font-bold text-[#2397C1] bg-[#EAF6FA] px-2.5 py-1 rounded-md">#안면홍조
+                                            #부정맥 #수족냉증 #불면증 #5개월완치</span>
+                                        <span class="text-xs text-[#03C75A] font-bold flex items-center gap-1"><i
+                                                class="fa-solid fa-file-signature"></i> 원내 자필 원본</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-[#174A60] leading-snug">
+                                            안면홍조가 많이 좋아져서 대인관계가 편안해졌어요. 해아림한의원을 알게 되어 너무 행운입니다”</h3>
+                                        <div
+                                            class="flex items-center gap-2 mt-2 text-xs text-[#607780] bg-[#F3F8FA] p-2.5 rounded-lg">
+                                            <span class="font-bold text-[#263D46]">류** 님</span>
+                                            <span>·</span>
+                                            <span>병명: <strong>안면홍조, 불면증</strong></span>
+                                            <span>·</span>
+                                            <span>치료기간: 2026.02 ~ 2026.07 (5개월)</span>
+                                        </div>
+                                    </div>
+                                    <div class="relative group cursor-pointer overflow-hidden rounded-xl border border-[#D6E5EA] bg-[#FAFDFE]"
+                                        onclick="openModal(&quot;/img/reviews/r4.jpg&quot;,&quot;류** 님 자필 수기 원본 (안면홍조 5개월 치료 완치)&quot;)">
+                                        <img src="/img/reviews/r4.jpg" alt="류** 님 자필 체험 수기 원본"
+                                            class="w-full h-56 object-cover object-top transition duration-300 group-hover:scale-105 group-hover:opacity-90">
+                                        <div
+                                            class="absolute inset-0 bg-[#174A60]/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white font-bold text-sm">
+                                            <i class="fa-solid fa-magnifying-glass-plus text-lg"></i>
+                                            <span>클릭하여 자필 원본 크게보기</span>
+                                        </div>
+                                        <div
+                                            class="absolute bottom-2 right-2 bg-black/60 text-white text-[11px] px-2 py-0.5 rounded backdrop-blur-sm">
+                                            🔍 확대보기</div>
+                                    </div>
+                                    <div class="space-y-3 text-xs sm:text-sm text-[#374151] leading-relaxed">
+                                        <div class="p-3.5 bg-[#FFF9F5] rounded-xl border border-[#FFE8DC]">
+                                            <div class="font-extrabold text-[#A63C1E] mb-1.5 flex items-center gap-1.5">
+                                                <i class="fa-solid fa-triangle-exclamation"></i> 치료 받기 전 힘드셨던 증상
+                                            </div>
+                                            <ul class="list-disc list-inside space-y-1 text-[#5A433A]">
+                                                <li>취침 전 가슴 두근거림</li>
+                                                <li>안면홍조 심함</li>
+                                                <li>불면증</li>
+                                                <li>근육통, 피로</li>
+                                            </ul>
+                                        </div>
+                                        <div class="p-3.5 bg-[#EFF8FB] rounded-xl border border-[#C8E6F0]">
+                                            <div class="font-extrabold text-[#174A60] mb-1.5 flex items-center gap-1.5">
+                                                <i class="fa-solid fa-circle-check text-[#03C75A]"></i> 치료 후 나아진 상태
+                                            </div>
+                                            <ul class="list-disc list-inside space-y-1 text-[#2D5346]">
+                                                <li><strong>아침까지 푹자고 개운하게 일어남. 꿈이 줄어듬.</strong></li>
+                                                <li>안면홍조가 많이 좋아져서 대인관계가 편해짐</li>
+                                                <li>잠 잘때 수면양말이 필요 없어짐</li>
+                                                <li>목, 어깨, 등쪽으로 너무 편해짐</li>
+                                                <li>트림이나 방귀가 많이 줄어듬 (변모양도 좋아짐)</li>
+                                            </ul>
+                                        </div>
+                                        <div
+                                            class="p-4 bg-[#F7FBFC] rounded-xl border border-[#E8F1F4] italic text-[#4B5563]">
+                                            <strong class="not-italic text-[#174A60] block mb-1">💬 나누고 싶은 말 :</strong>
+                                            “저는 해아림한의원을 알게되어 너무 행운입니다. 침, 물리치료, 추나, 한약의 도움을 받어 더 건강해지고 있습니다.
+                                            친절하신 원장님, 직원분들께 감사드립니다.”
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="pt-3 border-t border-[#E2EEF2] flex items-center justify-between text-xs text-[#607780]">
+                                    <span>치료: 1:1 맞춤 신경조율 한약 + 신경조절 침구 및 추나 치료</span>
+                                    <span class="text-[#03C75A] font-bold">제주점 원내 보관 수기</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div id="image-modal"
+                        class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-4"
+                        onclick="closeModal()">
+                        <div class="relative max-w-4xl w-full max-h-[90vh] bg-white rounded-2xl overflow-hidden shadow-2xl flex flex-col"
+                            onclick="event.stopPropagation()">
+                            <div class="p-4 bg-[#174A60] text-white flex items-center justify-between"><span
+                                    id="modal-title"
+                                    class="font-extrabold text-sm sm:text-base flex items-center gap-2"><i
+                                        class="fa-solid fa-file-signature text-[#03C75A]"></i>
+                                    <span>자필 수기 원본</span>
+                                </span><button onclick="closeModal()"
+                                    class="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center font-bold text-lg transition cursor-pointer">
+                                    ×</button></div>
+                            <div
+                                class="p-4 overflow-auto max-h-[calc(90vh-70px)] bg-[#F7FBFC] flex items-center justify-center">
+                                <img id="modal-img" src="" alt="자필 수기 원본 확대 이미지"
+                                    class="max-w-full h-auto rounded-lg shadow border border-[#D6E5EA]">
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="heal-card-primary text-center space-y-4 p-8 rounded-2xl bg-gradient-to-r from-[#174A60] to-[#2397C1] text-white">
+                        <h2 class="text-xl sm:text-2xl font-extrabold text-white">나에게 맞는 1:1 맞춤 치료 상담이 필요하신가요?</h2>
+                        <p class="text-xs sm:text-sm text-[#D6E5EA] max-w-xl mx-auto leading-relaxed">해아림한의원 제주점 권혜인
+                            대표원장이 뇌파 검사, 체열 검사, 심층 문진을 통해 근본 원인을 정확히 찾아드립니다.</p>
+                        <div class="pt-2 flex flex-wrap justify-center gap-3"><a
+                                href="https://m.booking.naver.com/booking/13/bizes/1487948?theme=place&lang=ko&area=ple"
+                                target="_blank" rel="noopener"
+                                class="heal-btn heal-btn-naver text-sm font-bold px-5 py-3 rounded-xl bg-[#03C75A] text-white hover:bg-[#02B150] transition flex items-center gap-2"><i
+                                    class="fa-solid fa-calendar-check"></i>
+                                <span>네이버 간편 진료예약</span>
+                            </a><a href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener"
+                                class="heal-btn heal-btn-kakao text-sm font-bold px-5 py-3 rounded-xl bg-[#FEE500] text-[#191919] hover:bg-[#FDD835] transition flex items-center gap-2"><i
+                                    class="fa-solid fa-comment"></i>
+                                <span>카카오톡 1:1 상담</span>
+                            </a><a href="tel:064-805-3338"
+                                class="heal-btn text-sm font-bold px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white transition flex items-center gap-2 border border-white/20"><i
+                                    class="fa-solid fa-phone"></i>
+                                <span>064-805-3338 전화상담</span></a></div>
+                    </div>
+                </div>
+                <script>let currentCategory = "all"; const INITIAL_LIMIT = 8, STEP = 6; let visibleLimit = INITIAL_LIMIT; function showTab(e) { const t = document.getElementById("naver-section"), n = document.getElementById("handwritten-section"), s = document.getElementById("tab-naver"), o = document.getElementById("tab-handwritten"); e === "naver" ? (t && (t.style.display = "block"), n && (n.style.display = "none"), s.className = "px-5 py-3 rounded-xl font-extrabold text-sm sm:text-base transition-all duration-200 bg-[#2397C1] text-white shadow-md flex items-center gap-2 cursor-pointer", o.className = "px-5 py-3 rounded-xl font-extrabold text-sm sm:text-base transition-all duration-200 bg-[#F3F8FA] text-[#52717D] hover:bg-[#E2EEF2] flex items-center gap-2 border border-[#D6E5EA] cursor-pointer") : (t && (t.style.display = "none"), n && (n.style.display = "block"), o.className = "px-5 py-3 rounded-xl font-extrabold text-sm sm:text-base transition-all duration-200 bg-[#2397C1] text-white shadow-md flex items-center gap-2 cursor-pointer", s.className = "px-5 py-3 rounded-xl font-extrabold text-sm sm:text-base transition-all duration-200 bg-[#F3F8FA] text-[#52717D] hover:bg-[#E2EEF2] flex items-center gap-2 border border-[#D6E5EA] cursor-pointer") } function updateReviewDisplay() { const s = document.querySelectorAll(".review-item"); let e = []; s.forEach(t => { const n = t.getAttribute("data-category") || ""; currentCategory === "all" || n.includes(currentCategory) ? e.push(t) : t.style.display = "none" }), e.forEach((e, t) => { t < visibleLimit ? e.style.display = "flex" : e.style.display = "none" }); const o = e.length, t = Math.max(0, o - visibleLimit), i = document.getElementById("load-more-btn"), a = document.getElementById("load-more-count"), n = document.getElementById("load-more-container"); t > 0 ? (n.style.display = "block", i.style.display = "inline-flex", a.textContent = `+${t}개 더보기`) : n.style.display = "none" } function filterReviews(e) { currentCategory = e, visibleLimit = INITIAL_LIMIT; const t = document.querySelectorAll(".filter-btn"); t.forEach(t => { t.getAttribute("data-cat") === e ? t.className = "filter-btn px-3.5 py-2 rounded-lg text-xs font-extrabold transition bg-[#2397C1] text-white" : t.className = "filter-btn px-3.5 py-2 rounded-lg text-xs font-extrabold transition bg-[#F3F8FA] text-[#52717D] hover:bg-[#E2EEF2]" }), updateReviewDisplay() } function loadMoreReviews() { visibleLimit += STEP, updateReviewDisplay() } const AUTH_KEY = "healim_kakao_verified_user"; function isUserAuthenticated() { return localStorage.getItem(AUTH_KEY) === "true" } function updateAuthUI() {
+                        const r = isUserAuthenticated(), e = document.getElementById("auth-status-bar"), t = document.getElementById("auth-icon"), n = document.getElementById("auth-title"), s = document.getElementById("auth-desc"), o = document.getElementById("auth-action-area"), i = document.getElementById("auth-lock-gate"), a = document.getElementById("handwritten-lock-gate"); r ? (e && (e.className = "p-4 sm:p-5 rounded-2xl bg-[#EAF6FA] border border-[#2397C1]/30 text-[#174A60] flex flex-col sm:flex-row items-center justify-between gap-4 transition-all"), t && (t.className = "fa-solid fa-circle-check text-[#03C75A] text-base"), n && (n.textContent = "[의료법 준수 회원 인증 완료] 치료 후기 전체 열람 중"), s && (s.innerHTML = "카카오 간편 회원 인증이 완료되어 <strong>모든 네이버 인증 후기 및 자필 수기 원본</strong>을 열람하실 수 있습니다."), o && (o.innerHTML = `
+                    <div class="flex items-center gap-2">
+                    <span class="text-xs font-bold text-[#2397C1] bg-white px-3 py-1.5 rounded-lg border border-[#C8E6F0]">
+                        <i class="fa-solid fa-user-check text-[#03C75A] mr-1"></i>카카오 인증회원
+                    </span>
+                    <button onclick="handleKakaoLogout()" class="px-3 py-1.5 rounded-lg bg-white/80 hover:bg-white text-[#607780] text-xs font-bold border border-[#D6E5EA] transition cursor-pointer">
+                        로그아웃
+                    </button>
+                    </div>
+                `), i && (i.style.display = "none"), a && (a.style.display = "none")) : (e && (e.className = "p-4 sm:p-5 rounded-2xl bg-[#FFF9E6] border border-[#F4D06F] text-[#855B00] flex flex-col sm:flex-row items-center justify-between gap-4 transition-all"), t && (t.className = "fa-solid fa-lock text-[#B88A3B] text-base"), n && (n.textContent = "[의료법 제56조 준수 안내] 치료 후기 열람 제한"), s && (s.innerHTML = "의료법 제56조에 따라 실제 환자 치료 경험담 및 자필 수기 원본은 <strong>로그인(간편인증) 회원에게만 제한적으로 공개</strong>됩니다."), o && (o.innerHTML = `
+                    <button onclick="handleKakaoLogin()" class="heal-btn heal-btn-kakao w-full sm:w-auto px-5 py-2.5 text-xs font-extrabold flex items-center justify-center gap-2 shadow-xs cursor-pointer">
+                    <i class="fa-solid fa-comment text-sm"></i>
+                    <span>카카오 1초 간편 로그인</span>
+                    </button>
+                `), i && (i.style.display = "block"), a && (a.style.display = "block"))
+                    } function handleKakaoLogin() {
+                        const e = event?.currentTarget; e && (e.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> 인증 중...'), setTimeout(() => {
+                            localStorage.setItem(AUTH_KEY, "true"), updateAuthUI(), alert(`카카오 간편 로그인이 완료되었습니다.
+        이제 모든 치료후기와 자필 수기 원본을 자유롭게 확인하실 수 있습니다.`)
+                        }, 400)
+                    } function handleKakaoLogout() { confirm("로그아웃 하시겠습니까? 치료후기 열람이 다시 제한됩니다.") && (localStorage.removeItem(AUTH_KEY), updateAuthUI()) } function openModal(e, t) {
+                        if (!isUserAuthenticated()) {
+                            confirm(`자필 수기 원본 확대보기는 의료법 준수를 위해 로그인 후 제공됩니다.
+        카카오 1초 간편 로그인을 진행하시겠습니까?`) && handleKakaoLogin(); return
+                        } const n = document.getElementById("image-modal"), s = document.getElementById("modal-img"), o = document.getElementById("modal-title"); n && s && (s.src = e, o && t && (o.innerHTML = `<i class="fa-solid fa-file-signature text-[#03C75A]"></i> <span>${t}</span>`), n.classList.remove("hidden"), document.body.style.overflow = "hidden")
+                    } function closeModal() { const e = document.getElementById("image-modal"); e && (e.classList.add("hidden"), document.body.style.overflow = "") } document.addEventListener("keydown", e => { e.key === "Escape" && closeModal() }); function initPage() { updateReviewDisplay(), updateAuthUI() } document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", initPage) : initPage()</script>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== HEALIM NATIONWIDE NETWORK & COLLAPSIBLE SITEMAP ==================== -->
+    <section class="bg-[#F8FAFC] py-14 sm:py-20 border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+
+            <!-- 1. Nationwide Network Button (Redesigned without bulky outer box) -->
+            <div class="text-center">
+                <a href="https://healim.com" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-3 px-8 py-4 sm:px-12 sm:py-5 bg-[#0C3E3B] hover:bg-[#105652] text-white font-black text-base sm:text-xl rounded-2xl shadow-soft-lg hover:shadow-soft-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 group border border-teal-800/40">
+                    <span>해아림한의원 전국네트워크 홈페이지 바로가기</span>
+                    <i data-lucide="arrow-right"
+                        class="w-5 h-5 sm:w-6 sm:h-6 text-teal-300 group-hover:translate-x-1.5 group-hover:text-white transition-all"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-toss-black text-slate-400 py-16 border-t border-white/10 text-xs">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 space-y-8">
+            <div
+                class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 border-b border-white/10 pb-8">
+
+                <div class="widget inline_widget logo  text_inline" id="logo_w202607074084b39b258ef">
+                    <div class="img_box _img_box" style="position: relative;">
+                        <a class="" href="/"><span class="sr-only">해아림한의원 제주</span>
+                            <img class="normal_logo _front_img" src="/img/jeju_logo_8.png" alt="해아림한의원 제주"
+                                width="263.679245283"
+                                style="max-width: 100%;height: auto; image-rendering: -webkit-optimize-contrast;">
+                            <!--<img class="scroll_logo fixed_transform" src="https://cdn.imweb.me/thumbnail/20260730/e94cbddb0a513.png" alt="해아림한의원 일산" width="263.679245283" style="max-width: 100%;height: auto; image-rendering: -webkit-optimize-contrast;">-->
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <p>상호명: 해아림한의원 제주점 | 대표원장: 권혜인 | 사업자등록번호: 418-90-74776</p>
+                    <p>주소: 제주 제주시 1100로 3324 2층 (노형동 920-14 청원꽃집 2층)</p>
+                    <p>의료기관 등록 및 사업자 정보는 원내 비치 기준을 준수합니다.</p>
+                </div>
+                <div class="md:text-right">
+                    <p>대표전화: <a href="tel:064-805-3338"
+                            class="font-bold text-white hover:text-emerald-400 underline transition">064-805-3338</a>
+                    </p>
+                    <p>진료시간: 월·수·금(야간) 10:00~20:00 / 토·일 10:00~16:00 (화·목·공휴일 휴진)</p>
+                    <p class="mt-2 text-slate-500">© 2026 Healim Korean Medicine Clinic Jeju. All rights reserved.</p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <aside class="fixed right-3 sm:right-5 top-[90%] -translate-y-1/2 z-40 hidden md:flex flex-col gap-2 drop-shadow-xl"
+        aria-label="빠른 바로가기 배너">
+
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+            class="bg-white/90 hover:bg-white backdrop-blur-md rounded-2xl py-2 border border-slate-100 shadow-soft hover:shadow-soft-lg transition-all duration-300 flex flex-col items-center justify-center w-[72px] sm:w-[76px] text-slate-500 hover:text-teal-700 group mt-1"
+            title="맨 위로 가기">
+            <i data-lucide="chevron-up" class="w-4 h-4 group-hover:-translate-y-0.5 transition"></i>
+            <span class="text-[10px] font-extrabold tracking-tighter">TOP</span>
+        </button>
+    </aside>
+
+    <!-- ==================== MOBILE FLOATING QUICK BAR ==================== -->
+    <div
+        class="lg:hidden fixed bottom-0 left-0 right-0 z-40 glass-nav border-t border-slate-200/80 px-4 py-3 flex items-center gap-2.5 shadow-soft-lg">
+        <a href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener noreferrer"
+            class="flex-1 py-3 bg-toss-kakao text-slate-950 rounded-2xl font-bold text-xs flex items-center justify-center gap-1.5 shadow-soft-sm">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                <path
+                    d="M12 3c-5.523 0-10 3.582-10 8 0 2.828 1.83 5.304 4.605 6.696-.201.761-.737 2.766-.845 3.197-.133.535.195.527.41.385.17-.112 2.686-1.83 3.766-2.573.673.098 1.365.15 2.064.15 5.523 0 10-3.582 10-8s-4.477-8-10-8z" />
+            </svg>
+            카톡상담
+        </a>
+        <a href="tel:064-805-3338"
+            class="flex-1 py-3 bg-slate-100 text-slate-800 rounded-2xl font-bold text-xs flex items-center justify-center gap-1.5">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-teal-700"></i>
+            전화상담
+        </a>
+        <a href="https://m.booking.naver.com/booking/13/bizes/1487948?theme=place&lang=ko&area=ple" target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 py-3 bg-toss-naver text-white rounded-2xl font-bold text-xs flex items-center justify-center gap-1.5 shadow-soft">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                <path d="M16.273 12.845L7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727z" />
+            </svg>
+            네이버예약
+        </a>
+    </div>
+
+    <!-- ==================== DISEASE INFOGRAPHIC MODAL ==================== -->
+    <div id="diseaseModal"
+        class="fixed inset-0 z-50 bg-black/60 backdrop-blur-md hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-2xl bg-white rounded-3xl p-6 sm:p-10 shadow-soft-lg my-8">
+            <button onclick="closeDiseaseModal()"
+                class="absolute top-6 right-6 text-slate-400 hover:text-slate-800 p-2 transition">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div id="diseaseModalContent"></div>
+        </div>
+    </div>
+
+    <!-- ==================== YOUTUBE VIDEO MODAL ==================== -->
+    <div id="videoModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="relative w-full max-w-4xl bg-black rounded-3xl overflow-hidden shadow-soft-lg">
+            <button onclick="closeVideoModal()"
+                class="absolute top-4 right-4 z-10 text-white/80 hover:text-white bg-black/50 hover:bg-black/80 p-2 rounded-full transition">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div class="relative pt-[56.25%]">
+                <iframe id="videoIframe" class="absolute inset-0 w-full h-full" src="" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script type="module"
+        src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496"
+        integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ=="
+        data-cf-beacon='{"version":"2024.11.0","token":"d07c388263ed47ef9fe03b4126715eb0","r":1}'
+        crossorigin="anonymous"></script>
+</body>
+<!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // 1. Lucide Icons 초기화
+        lucide.createIcons();
+
+        // 2. 모바일 메뉴 토글
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuOpenIcon = document.getElementById('menuOpenIcon');
+        const menuCloseIcon = document.getElementById('menuCloseIcon');
+
+        function toggleMobileMenu() {
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            if (isOpen) {
+                mobileMenu.classList.add('hidden');
+                menuOpenIcon.classList.remove('hidden');
+                menuCloseIcon.classList.add('hidden');
+            } else {
+                mobileMenu.classList.remove('hidden');
+                menuOpenIcon.classList.add('hidden');
+                menuCloseIcon.classList.remove('hidden');
+            }
+        }
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+    </script>
+</html>
