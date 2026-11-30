@@ -597,19 +597,19 @@
 	
 	<style>
 		/* 제주점 칼럼 영역 전용 스타일 */
-		#jeju-column-section{--jc-green:#2F5D50;--jc-green-dark:#1F3F36;--jc-green-soft:#EAF3EF;--jc-ink:#26332E;--jc-muted:#68736E;--jc-line:#DDE6E1;--jc-cream:#FAF8F3;width:100%;padding:76px 0 88px;background:linear-gradient(180deg,#FCFBF7 0%,#F4F8F5 100%);color:var(--jc-ink);font-family:inherit}
+		#jeju-column-section{--jc-green:#2397C1;--jc-green-dark:#16779C;--jc-green-soft:#EAF6FA;--jc-ink:#0B1120;--jc-muted:#526273;--jc-line:#DCE8EC;--jc-cream:#F8FCFB;width:100%;padding:76px 0 88px;background:linear-gradient(180deg,#F8FCFB 0%,#EEF8F6 100%);color:var(--jc-ink);font-family:inherit}
 		#jeju-column-section *{box-sizing:border-box}
 		#jeju-column-section .jeju-column-inner{width:min(1120px,calc(100% - 40px));margin:0 auto}
 		#jeju-column-section .jeju-column-heading{text-align:center;margin:0 auto 56px}
-		#jeju-column-section .jeju-column-eyebrow{display:block;color:#648575;font-size:11px;font-weight:800;letter-spacing:.16em;margin-bottom:9px}
+		#jeju-column-section .jeju-column-eyebrow{display:block;color:#2397C1;font-size:11px;font-weight:800;letter-spacing:.16em;margin-bottom:9px}
 		#jeju-column-section .jeju-column-heading h2{font-size:clamp(28px,4vw,40px);font-weight:850;line-height:1.2;margin:0;color:var(--jc-ink)}
 		#jeju-column-section .jeju-column-heading p{margin:13px 0 0;color:var(--jc-muted);font-size:15px}
 		#jeju-column-section .jeju-column-section-title{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
 		#jeju-column-section .jeju-column-section-title h2{font-size:25px;line-height:1.25;font-weight:850;margin:0;color:var(--jc-ink)}
 		#jeju-column-section .jeju-column-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-		#jeju-column-section .jeju-column-feature{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#fff;border:1px solid var(--jc-line);border-radius:22px;box-shadow:0 8px 26px rgba(38,51,46,.055);transition:transform .2s ease,box-shadow .2s ease}
-		#jeju-column-section .jeju-column-feature:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(38,51,46,.10)}
-		#jeju-column-section .jeju-column-feature-image{display:block;aspect-ratio:16/9;overflow:hidden;background:#e9efeb}
+		#jeju-column-section .jeju-column-feature{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#fff;border:1px solid var(--jc-line);border-radius:22px;box-shadow:0 8px 26px rgba(11,17,32,.055);transition:transform .2s ease,box-shadow .2s ease}
+		#jeju-column-section .jeju-column-feature:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,17,32,.10)}
+		#jeju-column-section .jeju-column-feature-image{display:block;aspect-ratio:16/9;overflow:hidden;background:#EEF8F6}
 		#jeju-column-section .jeju-column-feature-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
 		#jeju-column-section .jeju-column-feature:hover .jeju-column-feature-image img{transform:scale(1.035)}
 		#jeju-column-section .jeju-column-feature-content{padding:24px 25px 25px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
@@ -625,29 +625,29 @@
 		#jeju-column-section .jeju-column-total strong{font-size:18px;color:var(--jc-green)}
 		#jeju-column-section .jeju-column-tools{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin:0 0 20px}
 		#jeju-column-section .jeju-column-categories{display:flex;flex-wrap:wrap;gap:8px}
-		#jeju-column-section .jeju-column-categories button{appearance:none;border:1px solid var(--jc-line);background:#fff;color:#596760;border-radius:999px;padding:9px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:all .18s}
-		#jeju-column-section .jeju-column-categories button:hover{border-color:#8EAA9B;color:var(--jc-green)}
+		#jeju-column-section .jeju-column-categories button{appearance:none;border:1px solid var(--jc-line);background:#fff;color:#526273;border-radius:999px;padding:9px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:all .18s}
+		#jeju-column-section .jeju-column-categories button:hover{border-color:#2397C1;color:var(--jc-green)}
 		#jeju-column-section .jeju-column-categories button.is-active{background:var(--jc-green);border-color:var(--jc-green);color:#fff}
-		#jeju-column-section .jeju-column-search{display:flex;align-items:center;gap:8px;flex:0 0 230px;max-width:100%;height:42px;padding:0 13px;border:1px solid var(--jc-line);border-radius:12px;background:#fff;color:#87938c}
+		#jeju-column-section .jeju-column-search{display:flex;align-items:center;gap:8px;flex:0 0 230px;max-width:100%;height:42px;padding:0 13px;border:1px solid var(--jc-line);border-radius:12px;background:#fff;color:#718096}
 		#jeju-column-section .jeju-column-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--jc-ink);font:inherit;font-size:13px;font-weight:500}
 		#jeju-column-section .jeju-column-table-wrap{width:100%;overflow-x:auto}
 		#jeju-column-section .jeju-column-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px}
-		#jeju-column-section .jeju-column-table th{padding:14px 12px;background:#F2F7F4;color:#52675C;font-size:12px;font-weight:850;text-align:center;border-top:1px solid var(--jc-line);border-bottom:1px solid var(--jc-line)}
-		#jeju-column-section .jeju-column-table td{padding:15px 12px;border-bottom:1px solid #EDF2EE;color:#68736E;text-align:center;vertical-align:middle}
-		#jeju-column-section .jeju-column-table tbody tr:hover td{background:#FAFCFA}
+		#jeju-column-section .jeju-column-table th{padding:14px 12px;background:#EEF8F6;color:#36566A;font-size:12px;font-weight:850;text-align:center;border-top:1px solid var(--jc-line);border-bottom:1px solid var(--jc-line)}
+		#jeju-column-section .jeju-column-table td{padding:15px 12px;border-bottom:1px solid #E7F0F3;color:#526273;text-align:center;vertical-align:middle}
+		#jeju-column-section .jeju-column-table tbody tr:hover td{background:#F8FCFB}
 		#jeju-column-section .jeju-column-table .jeju-col-no{width:72px}
 		#jeju-column-section .jeju-column-table .jeju-col-cat{width:180px}
 		#jeju-column-section .jeju-column-table .jeju-col-date{width:112px}
 		#jeju-column-section .jeju-column-table .jeju-title-cell{text-align:left}
 		#jeju-column-section .jeju-column-table .jeju-title-cell a{display:block;color:var(--jc-ink);font-weight:750;text-decoration:none;line-height:1.5}
 		#jeju-column-section .jeju-column-table .jeju-title-cell a:hover{color:var(--jc-green);text-decoration:underline;text-underline-offset:3px}
-		#jeju-column-section .jeju-column-table .jeju-cat-badge{display:inline-block;padding:5px 9px;border-radius:7px;background:#F0F5F1;color:#557363;font-size:11px;font-weight:750;white-space:nowrap}
+		#jeju-column-section .jeju-column-table .jeju-cat-badge{display:inline-block;padding:5px 9px;border-radius:7px;background:#EAF6FA;color:#16779C;font-size:11px;font-weight:750;white-space:nowrap}
 		#jeju-column-section .jeju-column-empty{text-align:center;color:var(--jc-muted);padding:35px 10px}
 		#jeju-column-section .jeju-column-pagination{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin:25px 0 0}
-		#jeju-column-section .jeju-column-pagination button{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--jc-line);border-radius:9px;background:#fff;color:#66736b;font-size:13px;font-weight:750;cursor:pointer}
+		#jeju-column-section .jeju-column-pagination button{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--jc-line);border-radius:9px;background:#fff;color:#526273;font-size:13px;font-weight:750;cursor:pointer}
 		#jeju-column-section .jeju-column-pagination button.is-active{background:var(--jc-green);border-color:var(--jc-green);color:#fff}
 		#jeju-column-section .jeju-column-pagination button:disabled{opacity:.35;cursor:default}
-		#jeju-column-section .jeju-column-source-note{margin:18px 0 0;text-align:center;color:#89948d;font-size:11px}
+		#jeju-column-section .jeju-column-source-note{margin:18px 0 0;text-align:center;color:#718096;font-size:11px}
 		@media(max-width:800px){
 		 #jeju-column-section{padding:56px 0 68px}
 		 #jeju-column-section .jeju-column-inner{width:min(100% - 30px,620px)}
