@@ -31,7 +31,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.7.2/css/all.css">
 
-
+        
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -600,8 +600,7 @@
             }
         }
     </style>
-
-    <style>
+	<style>
         /* =========================================
    해아림 제주점 - 돌발성난청 칼럼
 ========================================= */
@@ -930,7 +929,6 @@
             }
         }
     </style>
-
 </head>
 
 <body class="bg-toss-bg text-slate-900 antialiased selection:bg-teal-600 selection:text-white">
@@ -1001,9 +999,9 @@
                     class="text-base font-semibold text-slate-800 hover:text-teal-700">진단·검사안내</a>
                 <a href="#media" onclick="toggleMobileMenu()"
                     class="text-base font-semibold text-slate-800 hover:text-teal-700">언론보도·칼럼</a>
-                <a href="/reviews/index.html" onclick="toggleMobileMenu()"
+				<a href="/reviews/index.html" onclick="toggleMobileMenu()"
                     class="text-base font-semibold text-slate-800 hover:text-teal-700">치료 후기</a>
-                <a href="#contact" onclick="toggleMobileMenu()"
+				<a href="#contact" onclick="toggleMobileMenu()"
                     class="text-base font-semibold text-slate-800 hover:text-teal-700">진료시간·오시는길</a>
                 <div class="pt-4 border-t border-slate-100 flex flex-col gap-2.5">
                     <a href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener noreferrer"
@@ -1399,6 +1397,7 @@
             </div>
         </section>
     </main>
+
     <!-- ==================== HEALIM NATIONWIDE NETWORK & COLLAPSIBLE SITEMAP ==================== -->
     <section class="bg-[#F8FAFC] py-14 sm:py-20 border-t border-slate-200/70">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
@@ -1406,18 +1405,21 @@
             <!-- 1. Nationwide Network Button (Redesigned without bulky outer box) -->
             <div class="text-center">
                 <a href="https://healim.com" target="_blank" rel="noopener noreferrer"
-                    class="inline-flex items-center justify-center gap-3 px-8 py-4 sm:px-12 sm:py-5 bg-[#2397C1] hover:bg-[#16779C] text-white font-black text-base sm:text-xl rounded-2xl shadow-soft-lg hover:shadow-soft-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 group border border-[#16779C]/40">
+				   class="inline-flex items-center justify-center gap-3 px-8 py-4 sm:px-12 sm:py-5 bg-[#2397C1] hover:bg-[#16779C] text-white font-black text-base sm:text-xl rounded-2xl shadow-soft-lg hover:shadow-soft-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 group border border-[#16779C]/40">
 
-                    <span>해아림한의원 전국네트워크 홈페이지 바로가기</span>
+					<span>해아림한의원 전국네트워크 홈페이지 바로가기</span>
 
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                        aria-hidden="true"
-                        class="lucide lucide-arrow-right w-5 h-5 sm:w-6 sm:h-6 text-[#DDF4FC] group-hover:translate-x-1.5 group-hover:text-white transition-all">
-                        <path d="M5 12h14"></path>
-                        <path d="m12 5 7 7-7 7"></path>
-                    </svg>
-                </a>
+					<svg xmlns="http://www.w3.org/2000/svg"
+						 width="24" height="24" viewBox="0 0 24 24"
+						 fill="none" stroke="currentColor"
+						 stroke-width="2" stroke-linecap="round"
+						 stroke-linejoin="round"
+						 aria-hidden="true"
+						 class="lucide lucide-arrow-right w-5 h-5 sm:w-6 sm:h-6 text-[#DDF4FC] group-hover:translate-x-1.5 group-hover:text-white transition-all">
+						<path d="M5 12h14"></path>
+						<path d="m12 5 7 7-7 7"></path>
+					</svg>
+				</a>
             </div>
 
         </div>
@@ -1526,34 +1528,33 @@
         integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ=="
         data-cf-beacon='{"version":"2024.11.0","token":"d07c388263ed47ef9fe03b4126715eb0","r":1}'
         crossorigin="anonymous"></script>
-
-
+		
+	
 
 </body>
 <!-- ==================== JAVASCRIPT LOGIC ==================== -->
-<script>
-    // 1. Lucide Icons 초기화
-    lucide.createIcons();
+    <script>
+        // 1. Lucide Icons 초기화
+        lucide.createIcons();
 
-    // 2. 모바일 메뉴 토글
-    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    const menuOpenIcon = document.getElementById('menuOpenIcon');
-    const menuCloseIcon = document.getElementById('menuCloseIcon');
+        // 2. 모바일 메뉴 토글
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuOpenIcon = document.getElementById('menuOpenIcon');
+        const menuCloseIcon = document.getElementById('menuCloseIcon');
 
-    function toggleMobileMenu() {
-        const isOpen = !mobileMenu.classList.contains('hidden');
-        if (isOpen) {
-            mobileMenu.classList.add('hidden');
-            menuOpenIcon.classList.remove('hidden');
-            menuCloseIcon.classList.add('hidden');
-        } else {
-            mobileMenu.classList.remove('hidden');
-            menuOpenIcon.classList.add('hidden');
-            menuCloseIcon.classList.remove('hidden');
+        function toggleMobileMenu() {
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            if (isOpen) {
+                mobileMenu.classList.add('hidden');
+                menuOpenIcon.classList.remove('hidden');
+                menuCloseIcon.classList.add('hidden');
+            } else {
+                mobileMenu.classList.remove('hidden');
+                menuOpenIcon.classList.add('hidden');
+                menuCloseIcon.classList.remove('hidden');
+            }
         }
-    }
-    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
-</script>
-
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+    </script>
 </html>
