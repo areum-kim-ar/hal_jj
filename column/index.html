@@ -594,89 +594,487 @@
             }
         }
     </style>
-	
-	<style>
-		/* 제주점 칼럼 영역 전용 스타일 */
-		#jeju-column-section{--jc-green:#2397C1;--jc-green-dark:#16779C;--jc-green-soft:#EAF6FA;--jc-ink:#0B1120;--jc-muted:#526273;--jc-line:#DCE8EC;--jc-cream:#F8FCFB;width:100%;padding:76px 0 88px;background:linear-gradient(180deg,#F8FCFB 0%,#EEF8F6 100%);color:var(--jc-ink);font-family:inherit}
-		#jeju-column-section *{box-sizing:border-box}
-		#jeju-column-section .jeju-column-inner{width:min(1120px,calc(100% - 40px));margin:0 auto}
-		#jeju-column-section .jeju-column-heading{text-align:center;margin:0 auto 56px}
-		#jeju-column-section .jeju-column-eyebrow{display:block;color:#2397C1;font-size:11px;font-weight:800;letter-spacing:.16em;margin-bottom:9px}
-		#jeju-column-section .jeju-column-heading h2{font-size:clamp(28px,4vw,40px);font-weight:850;line-height:1.2;margin:0;color:var(--jc-ink)}
-		#jeju-column-section .jeju-column-heading p{margin:13px 0 0;color:var(--jc-muted);font-size:15px}
-		#jeju-column-section .jeju-column-section-title{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
-		#jeju-column-section .jeju-column-section-title h2{font-size:25px;line-height:1.25;font-weight:850;margin:0;color:var(--jc-ink)}
-		#jeju-column-section .jeju-column-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-		#jeju-column-section .jeju-column-feature{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#fff;border:1px solid var(--jc-line);border-radius:22px;box-shadow:0 8px 26px rgba(11,17,32,.055);transition:transform .2s ease,box-shadow .2s ease}
-		#jeju-column-section .jeju-column-feature:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,17,32,.10)}
-		#jeju-column-section .jeju-column-feature-image{display:block;aspect-ratio:16/9;overflow:hidden;background:#EEF8F6}
-		#jeju-column-section .jeju-column-feature-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
-		#jeju-column-section .jeju-column-feature:hover .jeju-column-feature-image img{transform:scale(1.035)}
-		#jeju-column-section .jeju-column-feature-content{padding:24px 25px 25px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
-		#jeju-column-section .jeju-column-tag{display:inline-flex;padding:6px 11px;border-radius:999px;background:var(--jc-green-soft);color:var(--jc-green);font-size:12px;font-weight:800}
-		#jeju-column-section .jeju-column-feature h3{font-size:20px;line-height:1.45;font-weight:850;margin:14px 0 9px;color:var(--jc-ink)}
-		#jeju-column-section .jeju-column-feature h3 a{color:inherit;text-decoration:none}
-		#jeju-column-section .jeju-column-feature h3 a:hover{color:var(--jc-green)}
-		#jeju-column-section .jeju-column-feature-content>p{font-size:14px;line-height:1.75;color:var(--jc-muted);margin:0 0 18px}
-		#jeju-column-section .jeju-column-read{margin-top:auto;display:inline-flex;align-items:center;gap:8px;color:var(--jc-green);font-size:14px;font-weight:850;text-decoration:none}
-		#jeju-column-section .jeju-column-read:hover{color:var(--jc-green-dark)}
-		#jeju-column-section .jeju-column-board{margin-top:78px;padding:38px;background:#fff;border:1px solid var(--jc-line);border-radius:24px;box-shadow:0 8px 26px rgba(38,51,46,.045)}
-		#jeju-column-section .jeju-column-total{font-size:13px;color:var(--jc-muted);white-space:nowrap}
-		#jeju-column-section .jeju-column-total strong{font-size:18px;color:var(--jc-green)}
-		#jeju-column-section .jeju-column-tools{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin:0 0 20px}
-		#jeju-column-section .jeju-column-categories{display:flex;flex-wrap:wrap;gap:8px}
-		#jeju-column-section .jeju-column-categories button{appearance:none;border:1px solid var(--jc-line);background:#fff;color:#526273;border-radius:999px;padding:9px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:all .18s}
-		#jeju-column-section .jeju-column-categories button:hover{border-color:#2397C1;color:var(--jc-green)}
-		#jeju-column-section .jeju-column-categories button.is-active{background:var(--jc-green);border-color:var(--jc-green);color:#fff}
-		#jeju-column-section .jeju-column-search{display:flex;align-items:center;gap:8px;flex:0 0 230px;max-width:100%;height:42px;padding:0 13px;border:1px solid var(--jc-line);border-radius:12px;background:#fff;color:#718096}
-		#jeju-column-section .jeju-column-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--jc-ink);font:inherit;font-size:13px;font-weight:500}
-		#jeju-column-section .jeju-column-table-wrap{width:100%;overflow-x:auto}
-		#jeju-column-section .jeju-column-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px}
-		#jeju-column-section .jeju-column-table th{padding:14px 12px;background:#EEF8F6;color:#36566A;font-size:12px;font-weight:850;text-align:center;border-top:1px solid var(--jc-line);border-bottom:1px solid var(--jc-line)}
-		#jeju-column-section .jeju-column-table td{padding:15px 12px;border-bottom:1px solid #E7F0F3;color:#526273;text-align:center;vertical-align:middle}
-		#jeju-column-section .jeju-column-table tbody tr:hover td{background:#F8FCFB}
-		#jeju-column-section .jeju-column-table .jeju-col-no{width:72px}
-		#jeju-column-section .jeju-column-table .jeju-col-cat{width:180px}
-		#jeju-column-section .jeju-column-table .jeju-col-date{width:112px}
-		#jeju-column-section .jeju-column-table .jeju-title-cell{text-align:left}
-		#jeju-column-section .jeju-column-table .jeju-title-cell a{display:block;color:var(--jc-ink);font-weight:750;text-decoration:none;line-height:1.5}
-		#jeju-column-section .jeju-column-table .jeju-title-cell a:hover{color:var(--jc-green);text-decoration:underline;text-underline-offset:3px}
-		#jeju-column-section .jeju-column-table .jeju-cat-badge{display:inline-block;padding:5px 9px;border-radius:7px;background:#EAF6FA;color:#16779C;font-size:11px;font-weight:750;white-space:nowrap}
-		#jeju-column-section .jeju-column-empty{text-align:center;color:var(--jc-muted);padding:35px 10px}
-		#jeju-column-section .jeju-column-pagination{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin:25px 0 0}
-		#jeju-column-section .jeju-column-pagination button{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--jc-line);border-radius:9px;background:#fff;color:#526273;font-size:13px;font-weight:750;cursor:pointer}
-		#jeju-column-section .jeju-column-pagination button.is-active{background:var(--jc-green);border-color:var(--jc-green);color:#fff}
-		#jeju-column-section .jeju-column-pagination button:disabled{opacity:.35;cursor:default}
-		#jeju-column-section .jeju-column-source-note{margin:18px 0 0;text-align:center;color:#718096;font-size:11px}
-		@media(max-width:800px){
-		 #jeju-column-section{padding:56px 0 68px}
-		 #jeju-column-section .jeju-column-inner{width:min(100% - 30px,620px)}
-		 #jeju-column-section .jeju-column-feature-grid{gap:15px}
-		 #jeju-column-section .jeju-column-feature-content{padding:19px}
-		 #jeju-column-section .jeju-column-feature h3{font-size:18px}
-		 #jeju-column-section .jeju-column-board{margin-top:58px;padding:25px 20px;border-radius:20px}
-		 #jeju-column-section .jeju-column-tools{flex-direction:column}
-		 #jeju-column-section .jeju-column-search{flex:0 0 42px;width:100%}
-		}
-		@media(max-width:560px){
-		 #jeju-column-section .jeju-column-feature-grid{grid-template-columns:1fr;gap:16px}
-		 #jeju-column-section .jeju-column-feature{border-radius:18px}
-		 #jeju-column-section .jeju-column-feature-image{aspect-ratio:16/9}
-		 #jeju-column-section .jeju-column-feature-content{padding:18px}
-		 #jeju-column-section .jeju-column-feature h3{font-size:18px}
-		 #jeju-column-section .jeju-column-board{padding:22px 13px;margin-top:48px}
-		 #jeju-column-section .jeju-column-section-title h2{font-size:22px}
-		 #jeju-column-section .jeju-column-table{font-size:12px;min-width:570px}
-		 #jeju-column-section .jeju-column-table th,#jeju-column-section .jeju-column-table td{padding:12px 9px}
-		 #jeju-column-section .jeju-column-table .jeju-col-no{width:48px}
-		 #jeju-column-section .jeju-column-table .jeju-col-cat{width:142px}
-		 #jeju-column-section .jeju-column-table .jeju-col-date{width:92px}
-		 #jeju-column-section .jeju-column-table .jeju-title-cell a{font-size:12px}
-		}
-		@media(prefers-reduced-motion:reduce){
-		 #jeju-column-section *,#jeju-column-section *::before,#jeju-column-section *::after{scroll-behavior:auto!important;transition:none!important}
-		}
-	</style>
+
+    <style>
+        /* 제주점 칼럼 영역 전용 스타일 */
+        #jeju-column-section {
+            --jc-green: #2397C1;
+            --jc-green-dark: #16779C;
+            --jc-green-soft: #EAF6FA;
+            --jc-ink: #0B1120;
+            --jc-muted: #526273;
+            --jc-line: #DCE8EC;
+            --jc-cream: #F8FCFB;
+            width: 100%;
+            padding: 76px 0 88px;
+            background: linear-gradient(180deg, #F8FCFB 0%, #EEF8F6 100%);
+            color: var(--jc-ink);
+            font-family: inherit
+        }
+
+        #jeju-column-section * {
+            box-sizing: border-box
+        }
+
+        #jeju-column-section .jeju-column-inner {
+            width: min(1120px, calc(100% - 40px));
+            margin: 0 auto
+        }
+
+        #jeju-column-section .jeju-column-heading {
+            text-align: center;
+            margin: 0 auto 56px
+        }
+
+        #jeju-column-section .jeju-column-eyebrow {
+            display: block;
+            color: #2397C1;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: .16em;
+            margin-bottom: 9px
+        }
+
+        #jeju-column-section .jeju-column-heading h2 {
+            font-size: clamp(28px, 4vw, 40px);
+            font-weight: 850;
+            line-height: 1.2;
+            margin: 0;
+            color: var(--jc-ink)
+        }
+
+        #jeju-column-section .jeju-column-heading p {
+            margin: 13px 0 0;
+            color: var(--jc-muted);
+            font-size: 15px
+        }
+
+        #jeju-column-section .jeju-column-section-title {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 22px
+        }
+
+        #jeju-column-section .jeju-column-section-title h2 {
+            font-size: 25px;
+            line-height: 1.25;
+            font-weight: 850;
+            margin: 0;
+            color: var(--jc-ink)
+        }
+
+        #jeju-column-section .jeju-column-feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px
+        }
+
+        #jeju-column-section .jeju-column-feature {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            overflow: hidden;
+            background: #fff;
+            border: 1px solid var(--jc-line);
+            border-radius: 22px;
+            box-shadow: 0 8px 26px rgba(11, 17, 32, .055);
+            transition: transform .2s ease, box-shadow .2s ease
+        }
+
+        #jeju-column-section .jeju-column-feature:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 34px rgba(11, 17, 32, .10)
+        }
+
+        #jeju-column-section .jeju-column-feature-image {
+            display: block;
+            aspect-ratio: 16/9;
+            overflow: hidden;
+            background: #EEF8F6
+        }
+
+        #jeju-column-section .jeju-column-feature-image img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .35s ease
+        }
+
+        #jeju-column-section .jeju-column-feature:hover .jeju-column-feature-image img {
+            transform: scale(1.035)
+        }
+
+        #jeju-column-section .jeju-column-feature-content {
+            padding: 24px 25px 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            flex: 1
+        }
+
+        #jeju-column-section .jeju-column-tag {
+            display: inline-flex;
+            padding: 6px 11px;
+            border-radius: 999px;
+            background: var(--jc-green-soft);
+            color: var(--jc-green);
+            font-size: 12px;
+            font-weight: 800
+        }
+
+        #jeju-column-section .jeju-column-feature h3 {
+            font-size: 20px;
+            line-height: 1.45;
+            font-weight: 850;
+            margin: 14px 0 9px;
+            color: var(--jc-ink)
+        }
+
+        #jeju-column-section .jeju-column-feature h3 a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        #jeju-column-section .jeju-column-feature h3 a:hover {
+            color: var(--jc-green)
+        }
+
+        #jeju-column-section .jeju-column-feature-content>p {
+            font-size: 14px;
+            line-height: 1.75;
+            color: var(--jc-muted);
+            margin: 0 0 18px
+        }
+
+        #jeju-column-section .jeju-column-read {
+            margin-top: auto;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--jc-green);
+            font-size: 14px;
+            font-weight: 850;
+            text-decoration: none
+        }
+
+        #jeju-column-section .jeju-column-read:hover {
+            color: var(--jc-green-dark)
+        }
+
+        #jeju-column-section .jeju-column-board {
+            margin-top: 78px;
+            padding: 38px;
+            background: #fff;
+            border: 1px solid var(--jc-line);
+            border-radius: 24px;
+            box-shadow: 0 8px 26px rgba(38, 51, 46, .045)
+        }
+
+        #jeju-column-section .jeju-column-total {
+            font-size: 13px;
+            color: var(--jc-muted);
+            white-space: nowrap
+        }
+
+        #jeju-column-section .jeju-column-total strong {
+            font-size: 18px;
+            color: var(--jc-green)
+        }
+
+        #jeju-column-section .jeju-column-tools {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 18px;
+            margin: 0 0 20px
+        }
+
+        #jeju-column-section .jeju-column-categories {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px
+        }
+
+        #jeju-column-section .jeju-column-categories button {
+            appearance: none;
+            border: 1px solid var(--jc-line);
+            background: #fff;
+            color: #526273;
+            border-radius: 999px;
+            padding: 9px 14px;
+            font: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all .18s
+        }
+
+        #jeju-column-section .jeju-column-categories button:hover {
+            border-color: #2397C1;
+            color: var(--jc-green)
+        }
+
+        #jeju-column-section .jeju-column-categories button.is-active {
+            background: var(--jc-green);
+            border-color: var(--jc-green);
+            color: #fff
+        }
+
+        #jeju-column-section .jeju-column-search {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex: 0 0 230px;
+            max-width: 100%;
+            height: 42px;
+            padding: 0 13px;
+            border: 1px solid var(--jc-line);
+            border-radius: 12px;
+            background: #fff;
+            color: #718096
+        }
+
+        #jeju-column-section .jeju-column-search input {
+            width: 100%;
+            min-width: 0;
+            border: 0;
+            outline: 0;
+            background: transparent;
+            color: var(--jc-ink);
+            font: inherit;
+            font-size: 13px;
+            font-weight: 500
+        }
+
+        #jeju-column-section .jeju-column-table-wrap {
+            width: 100%;
+            overflow-x: auto
+        }
+
+        #jeju-column-section .jeju-column-table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            font-size: 14px
+        }
+
+        #jeju-column-section .jeju-column-table th {
+            padding: 14px 12px;
+            background: #EEF8F6;
+            color: #36566A;
+            font-size: 12px;
+            font-weight: 850;
+            text-align: center;
+            border-top: 1px solid var(--jc-line);
+            border-bottom: 1px solid var(--jc-line)
+        }
+
+        #jeju-column-section .jeju-column-table td {
+            padding: 15px 12px;
+            border-bottom: 1px solid #E7F0F3;
+            color: #526273;
+            text-align: center;
+            vertical-align: middle
+        }
+
+        #jeju-column-section .jeju-column-table tbody tr:hover td {
+            background: #F8FCFB
+        }
+
+        #jeju-column-section .jeju-column-table .jeju-col-no {
+            width: 72px
+        }
+
+        #jeju-column-section .jeju-column-table .jeju-col-cat {
+            width: 180px
+        }
+
+        #jeju-column-section .jeju-column-table .jeju-col-date {
+            width: 112px
+        }
+
+        #jeju-column-section .jeju-column-table .jeju-title-cell {
+            text-align: left
+        }
+
+        #jeju-column-section .jeju-column-table .jeju-title-cell a {
+            display: block;
+            color: var(--jc-ink);
+            font-weight: 750;
+            text-decoration: none;
+            line-height: 1.5
+        }
+
+        #jeju-column-section .jeju-column-table .jeju-title-cell a:hover {
+            color: var(--jc-green);
+            text-decoration: underline;
+            text-underline-offset: 3px
+        }
+
+        #jeju-column-section .jeju-column-table .jeju-cat-badge {
+            display: inline-block;
+            padding: 5px 9px;
+            border-radius: 7px;
+            background: #EAF6FA;
+            color: #16779C;
+            font-size: 11px;
+            font-weight: 750;
+            white-space: nowrap
+        }
+
+        #jeju-column-section .jeju-column-empty {
+            text-align: center;
+            color: var(--jc-muted);
+            padding: 35px 10px
+        }
+
+        #jeju-column-section .jeju-column-pagination {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin: 25px 0 0
+        }
+
+        #jeju-column-section .jeju-column-pagination button {
+            min-width: 36px;
+            height: 36px;
+            padding: 0 10px;
+            border: 1px solid var(--jc-line);
+            border-radius: 9px;
+            background: #fff;
+            color: #526273;
+            font-size: 13px;
+            font-weight: 750;
+            cursor: pointer
+        }
+
+        #jeju-column-section .jeju-column-pagination button.is-active {
+            background: var(--jc-green);
+            border-color: var(--jc-green);
+            color: #fff
+        }
+
+        #jeju-column-section .jeju-column-pagination button:disabled {
+            opacity: .35;
+            cursor: default
+        }
+
+        #jeju-column-section .jeju-column-source-note {
+            margin: 18px 0 0;
+            text-align: center;
+            color: #718096;
+            font-size: 11px
+        }
+
+        @media(max-width:800px) {
+            #jeju-column-section {
+                padding: 56px 0 68px
+            }
+
+            #jeju-column-section .jeju-column-inner {
+                width: min(100% - 30px, 620px)
+            }
+
+            #jeju-column-section .jeju-column-feature-grid {
+                gap: 15px
+            }
+
+            #jeju-column-section .jeju-column-feature-content {
+                padding: 19px
+            }
+
+            #jeju-column-section .jeju-column-feature h3 {
+                font-size: 18px
+            }
+
+            #jeju-column-section .jeju-column-board {
+                margin-top: 58px;
+                padding: 25px 20px;
+                border-radius: 20px
+            }
+
+            #jeju-column-section .jeju-column-tools {
+                flex-direction: column
+            }
+
+            #jeju-column-section .jeju-column-search {
+                flex: 0 0 42px;
+                width: 100%
+            }
+        }
+
+        @media(max-width:560px) {
+            #jeju-column-section .jeju-column-feature-grid {
+                grid-template-columns: 1fr;
+                gap: 16px
+            }
+
+            #jeju-column-section .jeju-column-feature {
+                border-radius: 18px
+            }
+
+            #jeju-column-section .jeju-column-feature-image {
+                aspect-ratio: 16/9
+            }
+
+            #jeju-column-section .jeju-column-feature-content {
+                padding: 18px
+            }
+
+            #jeju-column-section .jeju-column-feature h3 {
+                font-size: 18px
+            }
+
+            #jeju-column-section .jeju-column-board {
+                padding: 22px 13px;
+                margin-top: 48px
+            }
+
+            #jeju-column-section .jeju-column-section-title h2 {
+                font-size: 22px
+            }
+
+            #jeju-column-section .jeju-column-table {
+                font-size: 12px;
+                min-width: 570px
+            }
+
+            #jeju-column-section .jeju-column-table th,
+            #jeju-column-section .jeju-column-table td {
+                padding: 12px 9px
+            }
+
+            #jeju-column-section .jeju-column-table .jeju-col-no {
+                width: 48px
+            }
+
+            #jeju-column-section .jeju-column-table .jeju-col-cat {
+                width: 142px
+            }
+
+            #jeju-column-section .jeju-column-table .jeju-col-date {
+                width: 92px
+            }
+
+            #jeju-column-section .jeju-column-table .jeju-title-cell a {
+                font-size: 12px
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+
+            #jeju-column-section *,
+            #jeju-column-section *::before,
+            #jeju-column-section *::after {
+                scroll-behavior: auto !important;
+                transition: none !important
+            }
+        }
+    </style>
 </head>
 
 <body class="bg-toss-bg text-slate-900 antialiased selection:bg-teal-600 selection:text-white">
@@ -747,9 +1145,9 @@
                     class="text-base font-semibold text-slate-800 hover:text-teal-700">진단·검사안내</a>
                 <a href="#media" onclick="toggleMobileMenu()"
                     class="text-base font-semibold text-slate-800 hover:text-teal-700">언론보도·칼럼</a>
-				<a href="/reviews/index.html" onclick="toggleMobileMenu()"
+                <a href="/reviews/index.html" onclick="toggleMobileMenu()"
                     class="text-base font-semibold text-slate-800 hover:text-teal-700">치료 후기</a>
-				<a href="#contact" onclick="toggleMobileMenu()"
+                <a href="#contact" onclick="toggleMobileMenu()"
                     class="text-base font-semibold text-slate-800 hover:text-teal-700">진료시간·오시는길</a>
                 <div class="pt-4 border-t border-slate-100 flex flex-col gap-2.5">
                     <a href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener noreferrer"
@@ -778,73 +1176,102 @@
             <div class="home-section-bg"></div>
             <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
 
-				<section id="jeju-column-section" class="jeju-column-section">
-				  <div class="jeju-column-inner">
-					<div class="jeju-column-heading">
-					  <span class="jeju-column-eyebrow">HEALIM COLUMN</span>
-					  <h2>조성환 원장 칼럼</h2>
-					  <p>뇌신경 한의사 조성환 원장이 전하는 건강 이야기</p>
-					</div>
+                <section id="jeju-column-section" class="jeju-column-section">
+                    <div class="jeju-column-inner">
+                        <div class="jeju-column-heading">
+                            <span class="jeju-column-eyebrow">HEALIM COLUMN</span>
+                            <h2>조성환 원장 칼럼</h2>
+                            <p>뇌신경 한의사 조성환 원장이 전하는 건강 이야기</p>
+                        </div>
 
-					<div class="jeju-column-latest">
-					  <div class="jeju-column-section-title">
-						<div><span class="jeju-column-eyebrow">LATEST</span><h2>최신 칼럼</h2></div>
-					  </div>
-					  <div class="jeju-column-feature-grid">
-						
-					  <article class="jeju-column-feature">
-						<a class="jeju-column-feature-image" href="https://healimcentum.com/column/tic-vs-ocd-repetitive-behavior/" target="_blank" rel="noopener noreferrer">
-						  <img src="https://healimcentum.com/img/column/tic-vs-ocd-repetitive-behavior-thumb.jpg" alt="아이가 같은 행동을 반복하는데 틱인지 강박인지 어떻게 구분하나요? 썸네일" loading="lazy">
-						</a>
-						<div class="jeju-column-feature-content">
-						  <span class="jeju-column-tag">틱 · ADHD</span>
-						  <h3><a href="https://healimcentum.com/column/tic-vs-ocd-repetitive-behavior/" target="_blank" rel="noopener noreferrer">아이가 같은 행동을 반복하는데 틱인지 강박인지 어떻게 구분하나요?</a></h3>
-						  <p>틱과 강박은 둘 다 반복 행동으로 보이지만 행동 전에 느끼는 것이 다릅니다. 틱은 몸의 근질거림을 풀기 위해, 강박은 불안한 생각을 덮기 위해 반복합니다. 아이에게 직접 물어보는 질문 3가지와 진료에서 확인하는 내용 …</p>
-						  <a class="jeju-column-read" href="https://healimcentum.com/column/tic-vs-ocd-repetitive-behavior/" target="_blank" rel="noopener noreferrer">칼럼 읽기 <span aria-hidden="true">→</span></a>
-						</div>
-					  </article>
-					
-					  <article class="jeju-column-feature">
-						<a class="jeju-column-feature-image" href="https://healimcentum.com/column/autonomic-gut-heart-sleep/" target="_blank" rel="noopener noreferrer">
-						  <img src="https://healimcentum.com/img/column/autonomic-gut-heart-sleep-thumb.jpg" alt="소화불량, 두근거림, 불면이 함께 나타나는 이유는? 썸네일" loading="lazy">
-						</a>
-						<div class="jeju-column-feature-content">
-						  <span class="jeju-column-tag">자율신경실조증</span>
-						  <h3><a href="https://healimcentum.com/column/autonomic-gut-heart-sleep/" target="_blank" rel="noopener noreferrer">소화불량, 두근거림, 불면이 함께 나타나는 이유는?</a></h3>
-						  <p>소화불량, 두근거림, 불면은 자율신경이 함께 조절해 한꺼번에 흔들릴 수 있습니다. 세 증상이 같은 바탕인지 구분하는 법, 국내외 연구, 상담이 필요한 신호와 집에서 할 일을 조성환 원장이 정리했습니다.</p>
-						  <a class="jeju-column-read" href="https://healimcentum.com/column/autonomic-gut-heart-sleep/" target="_blank" rel="noopener noreferrer">칼럼 읽기 <span aria-hidden="true">→</span></a>
-						</div>
-					  </article>
-					
-					  </div>
-					</div>
+                        <div class="jeju-column-latest">
+                            <div class="jeju-column-section-title">
+                                <div><span class="jeju-column-eyebrow">LATEST</span>
+                                    <h2>최신 칼럼</h2>
+                                </div>
+                            </div>
+                            <div class="jeju-column-feature-grid">
 
-					<div class="jeju-column-board" id="jeju-column-board">
-					  <div class="jeju-column-section-title jeju-column-board-title">
-						<div><span class="jeju-column-eyebrow">ALL ARTICLES</span><h2>칼럼 전체 보기</h2></div>
-						<span class="jeju-column-total">총 <strong>58</strong>개</span>
-					  </div>
-					  <div class="jeju-column-tools">
-						<div class="jeju-column-categories" role="group" aria-label="칼럼 분류 필터"></div>
-						<label class="jeju-column-search">
-						  <span aria-hidden="true">⌕</span>
-						  <input type="search" id="jejuColumnSearch" placeholder="칼럼 제목 검색" aria-label="칼럼 제목 검색">
-						</label>
-					  </div>
-					  <div class="jeju-column-table-wrap">
-						<table class="jeju-column-table">
-						  <thead><tr><th class="jeju-col-no">번호</th><th class="jeju-col-cat">분류</th><th>제목</th><th class="jeju-col-date">날짜</th></tr></thead>
-						  <tbody id="jejuColumnRows"></tbody>
-						</table>
-					  </div>
-					  <p class="jeju-column-empty" id="jejuColumnEmpty" hidden>검색 결과가 없습니다.</p>
-					  <nav class="jeju-column-pagination" id="jejuColumnPagination" aria-label="칼럼 페이지 이동"></nav>
-					  <p class="jeju-column-source-note">※ 칼럼을 선택하면 해아림한의원 부산센텀점의 원문 페이지로 이동합니다.</p>
-					</div>
-				  </div>
-				</section>
+                                <article class="jeju-column-feature">
+                                    <a class="jeju-column-feature-image" href="/column/sudden_hearing_loss_jeju.html"
+                                        target="_blank" rel="noopener noreferrer">
+                                        <img src="/column/img/sudden_hearing_loss_jeju.png"
+                                            alt="제주 돌발성난청 치료, 스테로이드 치료 후에도 청력이 회복되지 않는다면?" loading="lazy">
+                                    </a>
+                                    <div class="jeju-column-feature-content">
+                                        <span class="jeju-column-tag">틱 · ADHD</span>
+                                        <h3><a href="https://healimcentum.com/column/tic-vs-ocd-repetitive-behavior/"
+                                                target="_blank" rel="noopener noreferrer">아이가 같은 행동을 반복하는데 틱인지 강박인지 어떻게
+                                                구분하나요?</a></h3>
+                                        <p>틱과 강박은 둘 다 반복 행동으로 보이지만 행동 전에 느끼는 것이 다릅니다. 틱은 몸의 근질거림을 풀기 위해, 강박은 불안한 생각을 덮기
+                                            위해 반복합니다. 아이에게 직접 물어보는 질문 3가지와 진료에서 확인하는 내용 …</p>
+                                        <a class="jeju-column-read"
+                                            href="https://healimcentum.com/column/tic-vs-ocd-repetitive-behavior/"
+                                            target="_blank" rel="noopener noreferrer">칼럼 읽기 <span
+                                                aria-hidden="true">→</span></a>
+                                    </div>
+                                </article>
 
-			</div>
+                                <article class="jeju-column-feature">
+                                    <a class="jeju-column-feature-image"
+                                        href="https://healimcentum.com/column/autonomic-gut-heart-sleep/"
+                                        target="_blank" rel="noopener noreferrer">
+                                        <img src="https://healimcentum.com/img/column/autonomic-gut-heart-sleep-thumb.jpg"
+                                            alt="소화불량, 두근거림, 불면이 함께 나타나는 이유는? 썸네일" loading="lazy">
+                                    </a>
+                                    <div class="jeju-column-feature-content">
+                                        <span class="jeju-column-tag">자율신경실조증</span>
+                                        <h3><a href="https://healimcentum.com/column/autonomic-gut-heart-sleep/"
+                                                target="_blank" rel="noopener noreferrer">소화불량, 두근거림, 불면이 함께 나타나는
+                                                이유는?</a></h3>
+                                        <p>소화불량, 두근거림, 불면은 자율신경이 함께 조절해 한꺼번에 흔들릴 수 있습니다. 세 증상이 같은 바탕인지 구분하는 법, 국내외 연구,
+                                            상담이 필요한 신호와 집에서 할 일을 조성환 원장이 정리했습니다.</p>
+                                        <a class="jeju-column-read"
+                                            href="https://healimcentum.com/column/autonomic-gut-heart-sleep/"
+                                            target="_blank" rel="noopener noreferrer">칼럼 읽기 <span
+                                                aria-hidden="true">→</span></a>
+                                    </div>
+                                </article>
+
+                            </div>
+                        </div>
+
+                        <div class="jeju-column-board" id="jeju-column-board">
+                            <div class="jeju-column-section-title jeju-column-board-title">
+                                <div><span class="jeju-column-eyebrow">ALL ARTICLES</span>
+                                    <h2>칼럼 전체 보기</h2>
+                                </div>
+                                <span class="jeju-column-total">총 <strong>58</strong>개</span>
+                            </div>
+                            <div class="jeju-column-tools">
+                                <div class="jeju-column-categories" role="group" aria-label="칼럼 분류 필터"></div>
+                                <label class="jeju-column-search">
+                                    <span aria-hidden="true">⌕</span>
+                                    <input type="search" id="jejuColumnSearch" placeholder="칼럼 제목 검색"
+                                        aria-label="칼럼 제목 검색">
+                                </label>
+                            </div>
+                            <div class="jeju-column-table-wrap">
+                                <table class="jeju-column-table">
+                                    <thead>
+                                        <tr>
+                                            <th class="jeju-col-no">번호</th>
+                                            <th class="jeju-col-cat">분류</th>
+                                            <th>제목</th>
+                                            <th class="jeju-col-date">날짜</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="jejuColumnRows"></tbody>
+                                </table>
+                            </div>
+                            <p class="jeju-column-empty" id="jejuColumnEmpty" hidden>검색 결과가 없습니다.</p>
+                            <nav class="jeju-column-pagination" id="jejuColumnPagination" aria-label="칼럼 페이지 이동"></nav>
+                            <p class="jeju-column-source-note">※ 칼럼을 선택하면 해아림한의원 부산센텀점의 원문 페이지로 이동합니다.</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
         </section>
 
     </main>
@@ -856,21 +1283,18 @@
             <!-- 1. Nationwide Network Button (Redesigned without bulky outer box) -->
             <div class="text-center">
                 <a href="https://healim.com" target="_blank" rel="noopener noreferrer"
-				   class="inline-flex items-center justify-center gap-3 px-8 py-4 sm:px-12 sm:py-5 bg-[#2397C1] hover:bg-[#16779C] text-white font-black text-base sm:text-xl rounded-2xl shadow-soft-lg hover:shadow-soft-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 group border border-[#16779C]/40">
+                    class="inline-flex items-center justify-center gap-3 px-8 py-4 sm:px-12 sm:py-5 bg-[#2397C1] hover:bg-[#16779C] text-white font-black text-base sm:text-xl rounded-2xl shadow-soft-lg hover:shadow-soft-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 group border border-[#16779C]/40">
 
-					<span>해아림한의원 전국네트워크 홈페이지 바로가기</span>
+                    <span>해아림한의원 전국네트워크 홈페이지 바로가기</span>
 
-					<svg xmlns="http://www.w3.org/2000/svg"
-						 width="24" height="24" viewBox="0 0 24 24"
-						 fill="none" stroke="currentColor"
-						 stroke-width="2" stroke-linecap="round"
-						 stroke-linejoin="round"
-						 aria-hidden="true"
-						 class="lucide lucide-arrow-right w-5 h-5 sm:w-6 sm:h-6 text-[#DDF4FC] group-hover:translate-x-1.5 group-hover:text-white transition-all">
-						<path d="M5 12h14"></path>
-						<path d="m12 5 7 7-7 7"></path>
-					</svg>
-				</a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true"
+                        class="lucide lucide-arrow-right w-5 h-5 sm:w-6 sm:h-6 text-[#DDF4FC] group-hover:translate-x-1.5 group-hover:text-white transition-all">
+                        <path d="M5 12h14"></path>
+                        <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                </a>
             </div>
 
         </div>
@@ -979,167 +1403,168 @@
         integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ=="
         data-cf-beacon='{"version":"2024.11.0","token":"d07c388263ed47ef9fe03b4126715eb0","r":1}'
         crossorigin="anonymous"></script>
-		
-	<script>
-		(function() {
-		  const categories = [{"name": "", "label": "전체", "count": "58"}, {"name": "틱 · ADHD", "label": "틱 · ADHD", "count": "21"}, {"name": "자율신경실조증", "label": "자율신경실조증", "count": "6"}, {"name": "공황 · 불안", "label": "공황 · 불안", "count": "11"}, {"name": "불면증", "label": "불면증", "count": "3"}, {"name": "이명 · 어지럼증 · 삼차신경통", "label": "이명 · 어지럼증 · 삼차신경통", "count": "15"}];
-		  /*const posts = [{"no": "58", "category": "틱 · ADHD", "title": "아이가 같은 행동을 반복하는데 틱인지 강박인지 어떻게 구분하나요?", "date": "2026.11.30", "href": "https://healimcentum.com/column/tic-vs-ocd-repetitive-behavior/"}
-		  , {"no": "57", "category": "자율신경실조증", "title": "소화불량, 두근거림, 불면이 함께 나타나는 이유는?", "date": "2026.11.30", "href": "https://healimcentum.com/column/autonomic-gut-heart-sleep/"}
-		  , {"no": "56", "category": "틱 · ADHD", "title": "아이 틱, 지켜봐도 되는 경우와 치료가 필요한 경우는?", "date": "2026.11.29", "href": "https://healimcentum.com/column/tic-watch-or-treat/"}
-		  , {"no": "55", "category": "불면증", "title": "새벽 3시만 되면 눈이 떠지고 다시 잠들지 못하는 이유는 무엇일까요?", "date": "2026.11.29", "href": "https://healimcentum.com/column/insomnia-waking-at-3am/"}
-		  , {"no": "54", "category": "틱 · ADHD", "title": "제가 아이에게 스트레스를 많이 줘서 틱이 생긴 걸까요?", "date": "2026.11.28", "href": "https://healimcentum.com/column/tic-parent-stress-cause/"}
-		  , {"no": "53", "category": "자율신경실조증", "title": "검사는 다 정상인데 왜 몸이 내 마음대로 안 될까요?", "date": "2026.11.28", "href": "https://healimcentum.com/column/autonomic-four-axes/"}
-		  , {"no": "52", "category": "틱 · ADHD", "title": "그만하라면 멈추는 눈 깜빡임, 틱이 아닌가요?", "date": "2026.11.27", "href": "https://healimcentum.com/column/tic-blink-hold/"}
-		  , {"no": "51", "category": "공황 · 불안", "title": "원래 걱정이 많은 성격인데, 걱정이 멈추지 않는 것도 치료가 필요할까요?", "date": "2026.11.27", "href": "https://healimcentum.com/column/anxiety-worry-wont-stop/"}
-		  , {"no": "50", "category": "틱 · ADHD", "title": "국어 지문만 막히는 아이, ADHD인가요 학습장애인가요?", "date": "2026.11.26", "href": "https://healimcentum.com/column/adhd-reading-difficulty/"}
-		  , {"no": "49", "category": "공황 · 불안", "title": "두근거림이 공황장애인지 어떻게 알 수 있나요?", "date": "2026.11.25", "href": "https://healimcentum.com/column/panic-or-autonomic/"}
-		  , {"no": "48", "category": "틱 · ADHD", "title": "아이 틱, 제가 잘못 키워서 생긴 걸까요?", "date": "2026.11.24", "href": "https://healimcentum.com/column/tic-cause-parenting/"}
-		  , {"no": "47", "category": "이명 · 어지럼증 · 삼차신경통", "title": "이명은 귀 문제가 아닌가요?", "date": "2026.11.23", "href": "https://healimcentum.com/column/tinnitus-not-just-ear/"}
-		  , {"no": "46", "category": "공황 · 불안", "title": "공황발작이 왔을 때 어떻게 해야 하나요?", "date": "2026.11.22", "href": "https://healimcentum.com/column/panic-attack-coping/"}
-		  , {"no": "45", "category": "틱 · ADHD", "title": "손발은 찬데 얼굴이 뜨거운 아이, 틱과 관련 있나요?", "date": "2026.11.21", "href": "https://healimcentum.com/column/tic-cold-hands/"}
-		  , {"no": "44", "category": "이명 · 어지럼증 · 삼차신경통", "title": "메니에르병 한약 치료는 얼마나 걸리나요?", "date": "2026.11.20", "href": "https://healimcentum.com/column/meniere-herbal-duration/"}
-		  , {"no": "43", "category": "이명 · 어지럼증 · 삼차신경통", "title": "메니에르병은 다 나을 수 있나요? 재발을 막을 수 있나요?", "date": "2026.11.19", "href": "https://healimcentum.com/column/meniere-recovery/"}
-		  , {"no": "42", "category": "이명 · 어지럼증 · 삼차신경통", "title": "어지럽고 귀가 먹먹한데 메니에르병인가요?", "date": "2026.11.18", "href": "https://healimcentum.com/column/meniere-ear-fullness/"}
-		  , {"no": "41", "category": "이명 · 어지럼증 · 삼차신경통", "title": "만성 어지럼증 한약 치료는 얼마나 걸리나요?", "date": "2026.11.17", "href": "https://healimcentum.com/column/dizziness-herbal-duration/"}, {"no": "40", "category": "이명 · 어지럼증 · 삼차신경통", "title": "어지럼증은 왜 계속 재발하나요? 원인을 못 찾는 경우도 있나요?", "date": "2026.11.16", "href": "https://healimcentum.com/column/dizziness-recurrence/"}, {"no": "39", "category": "이명 · 어지럼증 · 삼차신경통", "title": "머리가 어지럽고 붕 뜨는 느낌이 드는데 왜 그럴까요?", "date": "2026.11.15", "href": "https://healimcentum.com/column/dizziness-floating/"}, {"no": "38", "category": "이명 · 어지럼증 · 삼차신경통", "title": "이명 한약 치료는 얼마나 걸리나요?", "date": "2026.11.14", "href": "https://healimcentum.com/column/tinnitus-herbal-duration/"}, {"no": "37", "category": "이명 · 어지럼증 · 삼차신경통", "title": "이명은 다 나을 수 있나요? 평생 소리를 듣고 살아야 하나요?", "date": "2026.11.13", "href": "https://healimcentum.com/column/tinnitus-recovery/"}, {"no": "36", "category": "이명 · 어지럼증 · 삼차신경통", "title": "귀에서 삐 소리가 계속 나는데 이명인가요?", "date": "2026.11.12", "href": "https://healimcentum.com/column/tinnitus-beep/"}, {"no": "35", "category": "공황 · 불안", "title": "불안장애 한약 치료는 얼마나 걸리나요?", "date": "2026.11.11", "href": "https://healimcentum.com/column/anxiety-herbal-duration/"}, {"no": "34", "category": "공황 · 불안", "title": "불안장애는 다 나을 수 있나요?", "date": "2026.11.10", "href": "https://healimcentum.com/column/anxiety-recovery/"}, {"no": "33", "category": "자율신경실조증", "title": "자율신경 이상은 저절로 좋아지기도 하나요?", "date": "2026.11.09", "href": "https://healimcentum.com/column/autonomic-natural-course/"}, {"no": "32", "category": "공황 · 불안", "title": "별일 없는데 계속 불안하고 걱정이 많아요. 불안장애인가요?", "date": "2026.11.08", "href": "https://healimcentum.com/column/anxiety-worry/"}, {"no": "31", "category": "자율신경실조증", "title": "자율신경 한약 치료는 얼마나 걸리나요?", "date": "2026.11.07", "href": "https://healimcentum.com/column/autonomic-herbal-duration/"}, {"no": "30", "category": "자율신경실조증", "title": "검사는 정상인데 계속 어지럽고 두근거립니다. 자율신경실조증인가요?", "date": "2026.11.06", "href": "https://healimcentum.com/column/autonomic-dizzy-palpitation/"}, {"no": "29", "category": "공황 · 불안", "title": "공황장애 한약 치료는 얼마나 걸리나요?", "date": "2026.11.05", "href": "https://healimcentum.com/column/panic-herbal-duration/"}, {"no": "28", "category": "공황 · 불안", "title": "공황장애는 다 나을 수 있나요? 재발하지는 않나요?", "date": "2026.11.04", "href": "https://healimcentum.com/column/panic-relapse/"}, {"no": "27", "category": "공황 · 불안", "title": "갑자기 심장이 두근거리고 숨이 막히는데 공황장애인가요?", "date": "2026.11.03", "href": "https://healimcentum.com/column/panic-palpitation/"}, {"no": "26", "category": "틱 · ADHD", "title": "ADHD 한약 치료는 얼마나 걸리나요?", "date": "2026.11.02", "href": "https://healimcentum.com/column/adhd-herbal-duration/"}, {"no": "25", "category": "틱 · ADHD", "title": "ADHD는 크면 저절로 좋아지나요?", "date": "2026.11.01", "href": "https://healimcentum.com/column/adhd-outgrow/"}, {"no": "24", "category": "틱 · ADHD", "title": "아이가 산만하고 집중을 못 하는데 ADHD인가요?", "date": "2026.10.31", "href": "https://healimcentum.com/column/adhd-distracted/"}, {"no": "23", "category": "틱 · ADHD", "title": "틱장애 한약 치료는 얼마나 걸리나요?", "date": "2026.10.30", "href": "https://healimcentum.com/column/tic-herbal-duration/"}, {"no": "22", "category": "틱 · ADHD", "title": "틱은 크면 저절로 없어지나요?", "date": "2026.10.29", "href": "https://healimcentum.com/column/tic-outgrow/"}, {"no": "21", "category": "틱 · ADHD", "title": "아이가 눈을 자꾸 깜빡이는데 틱인가요?", "date": "2026.10.29", "href": "https://healimcentum.com/column/tic-eye-blink/"}, {"no": "20", "category": "건강 정보", "title": "수험생 브레인포그, 공부를 해도 머리가 멍한 이유?", "date": "2026.10.26", "href": "https://healimcentum.com/column/student-brain-fog/"}, {"no": "19", "category": "틱 · ADHD", "title": "ADHD처럼 산만한 아이, 혹시 수면 때문일까요?", "date": "2026.10.26", "href": "https://healimcentum.com/column/adhd-sleep-snoring/"}, {"no": "18", "category": "건강 정보", "title": "한약이 어떻게 뇌신경 질환을 고치나요?", "date": "2026.10.23", "href": "https://healimcentum.com/column/herbal-medicine-brain/"}, {"no": "17", "category": "틱 · ADHD", "title": "틱장애 증상 중, 손발은 차고 얼굴만 뜨겁다면? 체열검사로 보는 몸 상태", "date": "2026.10.19", "href": "https://healimcentum.com/column/tic-cold-hands-hot-face/"}, {"no": "16", "category": "틱 · ADHD", "title": "틱장애 증상, 감기 앓고 나서 더 심해졌다면? 놓치기 쉬운 몸의 신호", "date": "2026.10.18", "href": "https://healimcentum.com/column/tic-after-cold/"}, {"no": "15", "category": "틱 · ADHD", "title": "틱장애 아이, 유독 밥도 잘 안 먹고 변비까지 있다면? 소화와 틱의 숨은 관계 알아보기", "date": "2026.10.17", "href": "https://healimcentum.com/column/tic-digestion-constipation/"}, {"no": "14", "category": "틱 · ADHD", "title": "회사에서 마감을 자꾸 놓치는 30대, 성인 ADHD 증상 사례로 본 확인할 점", "date": "2026.10.12", "href": "https://healimcentum.com/column/adult-adhd-deadlines/"}, {"no": "13", "category": "이명 · 어지럼증 · 삼차신경통", "title": "검사에는 이상이 없는데 반복된 어지럼증, 30대 직장인 사례로 본 원인 찾기", "date": "2026.10.11", "href": "https://healimcentum.com/column/dizziness-normal-tests/"}, {"no": "12", "category": "불면증", "title": "8시간을 자도 하루 종일 피곤했던 40대 직장인, 자주 깨는 불면증 증상 사례", "date": "2026.10.10", "href": "https://healimcentum.com/column/insomnia-unrefreshed/"}, {"no": "11", "category": "틱 · ADHD", "title": "킁킁거리는 소리가 1년째인 11살 아이, 음성틱 사례로 보는 틱장애 치료 시작 시기", "date": "2026.10.09", "href": "https://healimcentum.com/column/tic-vocal-sniffing/"}, {"no": "10", "category": "이명 · 어지럼증 · 삼차신경통", "title": "세수할 때마다 얼굴에 전기가 온다면, 삼차신경통의 신호와 대처법", "date": "2026.10.08", "href": "https://healimcentum.com/column/trigeminal-pain/"}, {"no": "9", "category": "자율신경실조증", "title": "검사는 정상인데 몸은 계속 신호를 보낸다면, 자율신경실조증을 살펴보세요", "date": "2026.10.07", "href": "https://healimcentum.com/column/autonomic-signals/"}, {"no": "8", "category": "공황 · 불안", "title": "걱정을 멈출 수 없을 때, 몸으로 먼저 오는 불안의 신호", "date": "2026.10.04", "href": "https://healimcentum.com/column/anxiety-body/"}, {"no": "7", "category": "이명 · 어지럼증 · 삼차신경통", "title": "어지럼 발작과 귀 먹먹함이 반복된다면, 메니에르병의 신호와 생활 관리", "date": "2026.10.03", "href": "https://healimcentum.com/column/meniere-attack/"}, {"no": "6", "category": "공황 · 불안", "title": "갑자기 심장이 뛰고 숨이 막힐 때, 공황발작과 ‘또 올까 봐’의 두려움", "date": "2026.10.02", "href": "https://healimcentum.com/column/panic-attack/"}, {"no": "5", "category": "이명 · 어지럼증 · 삼차신경통", "title": "귀에서 들리는 소리, 왜 밤만 되면 더 커질까요? 이명이 괴로워지는 이유", "date": "2026.10.01", "href": "https://healimcentum.com/column/tinnitus-night/"}, {"no": "4", "category": "불면증", "title": "잠을 자려고 애쓸수록 잠이 달아나는 이유, ‘과각성’을 아시나요?", "date": "2026.09.29", "href": "https://healimcentum.com/column/insomnia-hyperarousal/"}
-		  , {"no": "3", "category": "이명 · 어지럼증 · 삼차신경통", "title": "‘어지럽다’는 말 속 네 가지 어지럼, 바로 병원에 가야 할 신호는?", "date": "2026.09.22", "href": "https://healimcentum.com/column/dizziness-types/"}
-		  , {"no": "2", "category": "틱 · ADHD", "title": "“집중해”라는 말이 통하지 않는 아이, ADHD를 살펴봐야 할 때", "date": "2026.09.15", "href": "https://healimcentum.com/column/adhd-focus/"}
-		  , {"no": "1", "category": "틱 · ADHD", "title": "아이의 틱, 지적하면 더 심해질까요? 부모가 알아두면 좋은 5가지", "date": "2026.09.08", "href": "https://healimcentum.com/column/tic-parents-guide/"}];
-		  */
-		  const posts = [{"no": "3", "category": "이명 · 어지럼증 · 삼차신경통", "title": "‘어지럽다’는 말 속 네 가지 어지럼, 바로 병원에 가야 할 신호는?", "date": "2026.09.22", "href": "https://healimcentum.com/column/dizziness-types/"}
-		  , {"no": "2", "category": "틱 · ADHD", "title": "“집중해”라는 말이 통하지 않는 아이, ADHD를 살펴봐야 할 때", "date": "2026.09.15", "href": "https://healimcentum.com/column/adhd-focus/"}
-		  , {"no": "1", "category": "틱 · ADHD", "title": "아이의 틱, 지적하면 더 심해질까요? 부모가 알아두면 좋은 5가지", "date": "2026.09.08", "href": "https://healimcentum.com/column/tic-parents-guide/"}]; 
-		  
-		  const perPage = 10;
-		  let activeCategory = "";
-		  let currentPage = 1;
-		  let keyword = "";
 
-		  const categoryBox = document.querySelector("#jeju-column-section .jeju-column-categories");
-		  const rowsBox = document.getElementById("jejuColumnRows");
-		  const pagination = document.getElementById("jejuColumnPagination");
-		  const searchInput = document.getElementById("jejuColumnSearch");
-		  const emptyMessage = document.getElementById("jejuColumnEmpty");
+    <script>
+            (function () {
+                const categories = [{ "name": "", "label": "전체", "count": "58" }, { "name": "틱 · ADHD", "label": "틱 · ADHD", "count": "21" }, { "name": "자율신경실조증", "label": "자율신경실조증", "count": "6" }, { "name": "공황 · 불안", "label": "공황 · 불안", "count": "11" }, { "name": "불면증", "label": "불면증", "count": "3" }, { "name": "이명 · 어지럼증 · 삼차신경통", "label": "이명 · 어지럼증 · 삼차신경통", "count": "15" }];
+                /*const posts = [{"no": "58", "category": "틱 · ADHD", "title": "아이가 같은 행동을 반복하는데 틱인지 강박인지 어떻게 구분하나요?", "date": "2026.11.30", "href": "https://healimcentum.com/column/tic-vs-ocd-repetitive-behavior/"}
+                , {"no": "57", "category": "자율신경실조증", "title": "소화불량, 두근거림, 불면이 함께 나타나는 이유는?", "date": "2026.11.30", "href": "https://healimcentum.com/column/autonomic-gut-heart-sleep/"}
+                , {"no": "56", "category": "틱 · ADHD", "title": "아이 틱, 지켜봐도 되는 경우와 치료가 필요한 경우는?", "date": "2026.11.29", "href": "https://healimcentum.com/column/tic-watch-or-treat/"}
+                , {"no": "55", "category": "불면증", "title": "새벽 3시만 되면 눈이 떠지고 다시 잠들지 못하는 이유는 무엇일까요?", "date": "2026.11.29", "href": "https://healimcentum.com/column/insomnia-waking-at-3am/"}
+                , {"no": "54", "category": "틱 · ADHD", "title": "제가 아이에게 스트레스를 많이 줘서 틱이 생긴 걸까요?", "date": "2026.11.28", "href": "https://healimcentum.com/column/tic-parent-stress-cause/"}
+                , {"no": "53", "category": "자율신경실조증", "title": "검사는 다 정상인데 왜 몸이 내 마음대로 안 될까요?", "date": "2026.11.28", "href": "https://healimcentum.com/column/autonomic-four-axes/"}
+                , {"no": "52", "category": "틱 · ADHD", "title": "그만하라면 멈추는 눈 깜빡임, 틱이 아닌가요?", "date": "2026.11.27", "href": "https://healimcentum.com/column/tic-blink-hold/"}
+                , {"no": "51", "category": "공황 · 불안", "title": "원래 걱정이 많은 성격인데, 걱정이 멈추지 않는 것도 치료가 필요할까요?", "date": "2026.11.27", "href": "https://healimcentum.com/column/anxiety-worry-wont-stop/"}
+                , {"no": "50", "category": "틱 · ADHD", "title": "국어 지문만 막히는 아이, ADHD인가요 학습장애인가요?", "date": "2026.11.26", "href": "https://healimcentum.com/column/adhd-reading-difficulty/"}
+                , {"no": "49", "category": "공황 · 불안", "title": "두근거림이 공황장애인지 어떻게 알 수 있나요?", "date": "2026.11.25", "href": "https://healimcentum.com/column/panic-or-autonomic/"}
+                , {"no": "48", "category": "틱 · ADHD", "title": "아이 틱, 제가 잘못 키워서 생긴 걸까요?", "date": "2026.11.24", "href": "https://healimcentum.com/column/tic-cause-parenting/"}
+                , {"no": "47", "category": "이명 · 어지럼증 · 삼차신경통", "title": "이명은 귀 문제가 아닌가요?", "date": "2026.11.23", "href": "https://healimcentum.com/column/tinnitus-not-just-ear/"}
+                , {"no": "46", "category": "공황 · 불안", "title": "공황발작이 왔을 때 어떻게 해야 하나요?", "date": "2026.11.22", "href": "https://healimcentum.com/column/panic-attack-coping/"}
+                , {"no": "45", "category": "틱 · ADHD", "title": "손발은 찬데 얼굴이 뜨거운 아이, 틱과 관련 있나요?", "date": "2026.11.21", "href": "https://healimcentum.com/column/tic-cold-hands/"}
+                , {"no": "44", "category": "이명 · 어지럼증 · 삼차신경통", "title": "메니에르병 한약 치료는 얼마나 걸리나요?", "date": "2026.11.20", "href": "https://healimcentum.com/column/meniere-herbal-duration/"}
+                , {"no": "43", "category": "이명 · 어지럼증 · 삼차신경통", "title": "메니에르병은 다 나을 수 있나요? 재발을 막을 수 있나요?", "date": "2026.11.19", "href": "https://healimcentum.com/column/meniere-recovery/"}
+                , {"no": "42", "category": "이명 · 어지럼증 · 삼차신경통", "title": "어지럽고 귀가 먹먹한데 메니에르병인가요?", "date": "2026.11.18", "href": "https://healimcentum.com/column/meniere-ear-fullness/"}
+                , {"no": "41", "category": "이명 · 어지럼증 · 삼차신경통", "title": "만성 어지럼증 한약 치료는 얼마나 걸리나요?", "date": "2026.11.17", "href": "https://healimcentum.com/column/dizziness-herbal-duration/"}, {"no": "40", "category": "이명 · 어지럼증 · 삼차신경통", "title": "어지럼증은 왜 계속 재발하나요? 원인을 못 찾는 경우도 있나요?", "date": "2026.11.16", "href": "https://healimcentum.com/column/dizziness-recurrence/"}, {"no": "39", "category": "이명 · 어지럼증 · 삼차신경통", "title": "머리가 어지럽고 붕 뜨는 느낌이 드는데 왜 그럴까요?", "date": "2026.11.15", "href": "https://healimcentum.com/column/dizziness-floating/"}, {"no": "38", "category": "이명 · 어지럼증 · 삼차신경통", "title": "이명 한약 치료는 얼마나 걸리나요?", "date": "2026.11.14", "href": "https://healimcentum.com/column/tinnitus-herbal-duration/"}, {"no": "37", "category": "이명 · 어지럼증 · 삼차신경통", "title": "이명은 다 나을 수 있나요? 평생 소리를 듣고 살아야 하나요?", "date": "2026.11.13", "href": "https://healimcentum.com/column/tinnitus-recovery/"}, {"no": "36", "category": "이명 · 어지럼증 · 삼차신경통", "title": "귀에서 삐 소리가 계속 나는데 이명인가요?", "date": "2026.11.12", "href": "https://healimcentum.com/column/tinnitus-beep/"}, {"no": "35", "category": "공황 · 불안", "title": "불안장애 한약 치료는 얼마나 걸리나요?", "date": "2026.11.11", "href": "https://healimcentum.com/column/anxiety-herbal-duration/"}, {"no": "34", "category": "공황 · 불안", "title": "불안장애는 다 나을 수 있나요?", "date": "2026.11.10", "href": "https://healimcentum.com/column/anxiety-recovery/"}, {"no": "33", "category": "자율신경실조증", "title": "자율신경 이상은 저절로 좋아지기도 하나요?", "date": "2026.11.09", "href": "https://healimcentum.com/column/autonomic-natural-course/"}, {"no": "32", "category": "공황 · 불안", "title": "별일 없는데 계속 불안하고 걱정이 많아요. 불안장애인가요?", "date": "2026.11.08", "href": "https://healimcentum.com/column/anxiety-worry/"}, {"no": "31", "category": "자율신경실조증", "title": "자율신경 한약 치료는 얼마나 걸리나요?", "date": "2026.11.07", "href": "https://healimcentum.com/column/autonomic-herbal-duration/"}, {"no": "30", "category": "자율신경실조증", "title": "검사는 정상인데 계속 어지럽고 두근거립니다. 자율신경실조증인가요?", "date": "2026.11.06", "href": "https://healimcentum.com/column/autonomic-dizzy-palpitation/"}, {"no": "29", "category": "공황 · 불안", "title": "공황장애 한약 치료는 얼마나 걸리나요?", "date": "2026.11.05", "href": "https://healimcentum.com/column/panic-herbal-duration/"}, {"no": "28", "category": "공황 · 불안", "title": "공황장애는 다 나을 수 있나요? 재발하지는 않나요?", "date": "2026.11.04", "href": "https://healimcentum.com/column/panic-relapse/"}, {"no": "27", "category": "공황 · 불안", "title": "갑자기 심장이 두근거리고 숨이 막히는데 공황장애인가요?", "date": "2026.11.03", "href": "https://healimcentum.com/column/panic-palpitation/"}, {"no": "26", "category": "틱 · ADHD", "title": "ADHD 한약 치료는 얼마나 걸리나요?", "date": "2026.11.02", "href": "https://healimcentum.com/column/adhd-herbal-duration/"}, {"no": "25", "category": "틱 · ADHD", "title": "ADHD는 크면 저절로 좋아지나요?", "date": "2026.11.01", "href": "https://healimcentum.com/column/adhd-outgrow/"}, {"no": "24", "category": "틱 · ADHD", "title": "아이가 산만하고 집중을 못 하는데 ADHD인가요?", "date": "2026.10.31", "href": "https://healimcentum.com/column/adhd-distracted/"}, {"no": "23", "category": "틱 · ADHD", "title": "틱장애 한약 치료는 얼마나 걸리나요?", "date": "2026.10.30", "href": "https://healimcentum.com/column/tic-herbal-duration/"}, {"no": "22", "category": "틱 · ADHD", "title": "틱은 크면 저절로 없어지나요?", "date": "2026.10.29", "href": "https://healimcentum.com/column/tic-outgrow/"}, {"no": "21", "category": "틱 · ADHD", "title": "아이가 눈을 자꾸 깜빡이는데 틱인가요?", "date": "2026.10.29", "href": "https://healimcentum.com/column/tic-eye-blink/"}, {"no": "20", "category": "건강 정보", "title": "수험생 브레인포그, 공부를 해도 머리가 멍한 이유?", "date": "2026.10.26", "href": "https://healimcentum.com/column/student-brain-fog/"}, {"no": "19", "category": "틱 · ADHD", "title": "ADHD처럼 산만한 아이, 혹시 수면 때문일까요?", "date": "2026.10.26", "href": "https://healimcentum.com/column/adhd-sleep-snoring/"}, {"no": "18", "category": "건강 정보", "title": "한약이 어떻게 뇌신경 질환을 고치나요?", "date": "2026.10.23", "href": "https://healimcentum.com/column/herbal-medicine-brain/"}, {"no": "17", "category": "틱 · ADHD", "title": "틱장애 증상 중, 손발은 차고 얼굴만 뜨겁다면? 체열검사로 보는 몸 상태", "date": "2026.10.19", "href": "https://healimcentum.com/column/tic-cold-hands-hot-face/"}, {"no": "16", "category": "틱 · ADHD", "title": "틱장애 증상, 감기 앓고 나서 더 심해졌다면? 놓치기 쉬운 몸의 신호", "date": "2026.10.18", "href": "https://healimcentum.com/column/tic-after-cold/"}, {"no": "15", "category": "틱 · ADHD", "title": "틱장애 아이, 유독 밥도 잘 안 먹고 변비까지 있다면? 소화와 틱의 숨은 관계 알아보기", "date": "2026.10.17", "href": "https://healimcentum.com/column/tic-digestion-constipation/"}, {"no": "14", "category": "틱 · ADHD", "title": "회사에서 마감을 자꾸 놓치는 30대, 성인 ADHD 증상 사례로 본 확인할 점", "date": "2026.10.12", "href": "https://healimcentum.com/column/adult-adhd-deadlines/"}, {"no": "13", "category": "이명 · 어지럼증 · 삼차신경통", "title": "검사에는 이상이 없는데 반복된 어지럼증, 30대 직장인 사례로 본 원인 찾기", "date": "2026.10.11", "href": "https://healimcentum.com/column/dizziness-normal-tests/"}, {"no": "12", "category": "불면증", "title": "8시간을 자도 하루 종일 피곤했던 40대 직장인, 자주 깨는 불면증 증상 사례", "date": "2026.10.10", "href": "https://healimcentum.com/column/insomnia-unrefreshed/"}, {"no": "11", "category": "틱 · ADHD", "title": "킁킁거리는 소리가 1년째인 11살 아이, 음성틱 사례로 보는 틱장애 치료 시작 시기", "date": "2026.10.09", "href": "https://healimcentum.com/column/tic-vocal-sniffing/"}, {"no": "10", "category": "이명 · 어지럼증 · 삼차신경통", "title": "세수할 때마다 얼굴에 전기가 온다면, 삼차신경통의 신호와 대처법", "date": "2026.10.08", "href": "https://healimcentum.com/column/trigeminal-pain/"}, {"no": "9", "category": "자율신경실조증", "title": "검사는 정상인데 몸은 계속 신호를 보낸다면, 자율신경실조증을 살펴보세요", "date": "2026.10.07", "href": "https://healimcentum.com/column/autonomic-signals/"}, {"no": "8", "category": "공황 · 불안", "title": "걱정을 멈출 수 없을 때, 몸으로 먼저 오는 불안의 신호", "date": "2026.10.04", "href": "https://healimcentum.com/column/anxiety-body/"}, {"no": "7", "category": "이명 · 어지럼증 · 삼차신경통", "title": "어지럼 발작과 귀 먹먹함이 반복된다면, 메니에르병의 신호와 생활 관리", "date": "2026.10.03", "href": "https://healimcentum.com/column/meniere-attack/"}, {"no": "6", "category": "공황 · 불안", "title": "갑자기 심장이 뛰고 숨이 막힐 때, 공황발작과 ‘또 올까 봐’의 두려움", "date": "2026.10.02", "href": "https://healimcentum.com/column/panic-attack/"}, {"no": "5", "category": "이명 · 어지럼증 · 삼차신경통", "title": "귀에서 들리는 소리, 왜 밤만 되면 더 커질까요? 이명이 괴로워지는 이유", "date": "2026.10.01", "href": "https://healimcentum.com/column/tinnitus-night/"}, {"no": "4", "category": "불면증", "title": "잠을 자려고 애쓸수록 잠이 달아나는 이유, ‘과각성’을 아시나요?", "date": "2026.09.29", "href": "https://healimcentum.com/column/insomnia-hyperarousal/"}
+                , {"no": "3", "category": "이명 · 어지럼증 · 삼차신경통", "title": "‘어지럽다’는 말 속 네 가지 어지럼, 바로 병원에 가야 할 신호는?", "date": "2026.09.22", "href": "https://healimcentum.com/column/dizziness-types/"}
+                , {"no": "2", "category": "틱 · ADHD", "title": "“집중해”라는 말이 통하지 않는 아이, ADHD를 살펴봐야 할 때", "date": "2026.09.15", "href": "https://healimcentum.com/column/adhd-focus/"}
+                , {"no": "1", "category": "틱 · ADHD", "title": "아이의 틱, 지적하면 더 심해질까요? 부모가 알아두면 좋은 5가지", "date": "2026.09.08", "href": "https://healimcentum.com/column/tic-parents-guide/"}];
+                */
+                const posts = [{ "no": "3", "category": "이명 · 어지럼증 · 삼차신경통", "title": "‘어지럽다’는 말 속 네 가지 어지럼, 바로 병원에 가야 할 신호는?", "date": "2026.09.22", "href": "https://healimcentum.com/column/dizziness-types/" }
+                    , { "no": "2", "category": "틱 · ADHD", "title": "“집중해”라는 말이 통하지 않는 아이, ADHD를 살펴봐야 할 때", "date": "2026.09.15", "href": "https://healimcentum.com/column/adhd-focus/" }
+                    , { "no": "1", "category": "틱 · ADHD", "title": "아이의 틱, 지적하면 더 심해질까요? 부모가 알아두면 좋은 5가지", "date": "2026.09.08", "href": "https://healimcentum.com/column/tic-parents-guide/" }];
 
-		  function renderCategories() {
-			categoryBox.innerHTML = "";
-			categories.forEach((cat) => {
-			  const btn = document.createElement("button");
-			  btn.type = "button";
-			  btn.textContent = cat.label + (cat.count ? " " + cat.count : "");
-			  btn.className = cat.name === activeCategory ? "is-active" : "";
-			  btn.setAttribute("aria-pressed", cat.name === activeCategory ? "true" : "false");
-			  btn.addEventListener("click", () => {
-				activeCategory = cat.name;
-				currentPage = 1;
-				render();
-			  });
-			  categoryBox.appendChild(btn);
-			});
-		  }
+                const perPage = 10;
+                let activeCategory = "";
+                let currentPage = 1;
+                let keyword = "";
 
-		  function filteredPosts() {
-			const q = keyword.trim().toLocaleLowerCase();
-			return posts.filter((post) => {
-			  const categoryMatch = !activeCategory || post.category === activeCategory;
-			  const keywordMatch = !q || post.title.toLocaleLowerCase().includes(q);
-			  return categoryMatch && keywordMatch;
-			});
-		  }
+                const categoryBox = document.querySelector("#jeju-column-section .jeju-column-categories");
+                const rowsBox = document.getElementById("jejuColumnRows");
+                const pagination = document.getElementById("jejuColumnPagination");
+                const searchInput = document.getElementById("jejuColumnSearch");
+                const emptyMessage = document.getElementById("jejuColumnEmpty");
 
-		  function renderRows(items) {
-			rowsBox.innerHTML = "";
-			items.forEach((post) => {
-			  const tr = document.createElement("tr");
-			  const safeTitle = post.title.replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-			  const safeCategory = post.category.replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-			  tr.innerHTML =
-				'<td class="jeju-col-no">' + post.no + '</td>' +
-				'<td class="jeju-col-cat"><span class="jeju-cat-badge">' + safeCategory + '</span></td>' +
-				'<td class="jeju-title-cell"><a href="' + post.href + '" target="_blank" rel="noopener noreferrer">' + safeTitle + '</a></td>' +
-				'<td class="jeju-col-date">' + post.date + '</td>';
-			  rowsBox.appendChild(tr);
-			});
-		  }
+                function renderCategories() {
+                    categoryBox.innerHTML = "";
+                    categories.forEach((cat) => {
+                        const btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.textContent = cat.label + (cat.count ? " " + cat.count : "");
+                        btn.className = cat.name === activeCategory ? "is-active" : "";
+                        btn.setAttribute("aria-pressed", cat.name === activeCategory ? "true" : "false");
+                        btn.addEventListener("click", () => {
+                            activeCategory = cat.name;
+                            currentPage = 1;
+                            render();
+                        });
+                        categoryBox.appendChild(btn);
+                    });
+                }
 
-		  function renderPagination(totalPages) {
-			pagination.innerHTML = "";
-			if (totalPages <= 1) return;
+                function filteredPosts() {
+                    const q = keyword.trim().toLocaleLowerCase();
+                    return posts.filter((post) => {
+                        const categoryMatch = !activeCategory || post.category === activeCategory;
+                        const keywordMatch = !q || post.title.toLocaleLowerCase().includes(q);
+                        return categoryMatch && keywordMatch;
+                    });
+                }
 
-			const addButton = (label, page, disabled, active) => {
-			  const btn = document.createElement("button");
-			  btn.type = "button";
-			  btn.textContent = label;
-			  btn.disabled = !!disabled;
-			  if (active) btn.classList.add("is-active");
-			  btn.addEventListener("click", () => {
-				currentPage = page;
-				render();
-				document.getElementById("jeju-column-board").scrollIntoView({behavior:"smooth", block:"start"});
-			  });
-			  pagination.appendChild(btn);
-			};
+                function renderRows(items) {
+                    rowsBox.innerHTML = "";
+                    items.forEach((post) => {
+                        const tr = document.createElement("tr");
+                        const safeTitle = post.title.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+                        const safeCategory = post.category.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+                        tr.innerHTML =
+                            '<td class="jeju-col-no">' + post.no + '</td>' +
+                            '<td class="jeju-col-cat"><span class="jeju-cat-badge">' + safeCategory + '</span></td>' +
+                            '<td class="jeju-title-cell"><a href="' + post.href + '" target="_blank" rel="noopener noreferrer">' + safeTitle + '</a></td>' +
+                            '<td class="jeju-col-date">' + post.date + '</td>';
+                        rowsBox.appendChild(tr);
+                    });
+                }
 
-			addButton("이전", Math.max(1, currentPage - 1), currentPage === 1, false);
-			for (let p = 1; p <= totalPages; p++) {
-			  if (totalPages > 7 && p > 2 && p < totalPages - 1 && Math.abs(p - currentPage) > 1) {
-				if (p === 3 || p === totalPages - 2) {
-				  const dots = document.createElement("span");
-				  dots.textContent = "…";
-				  dots.style.cssText = "align-self:center;padding:0 3px;color:#89948d";
-				  pagination.appendChild(dots);
-				}
-				continue;
-			  }
-			  addButton(String(p), p, false, p === currentPage);
-			}
-			addButton("다음", Math.min(totalPages, currentPage + 1), currentPage === totalPages, false);
-		  }
+                function renderPagination(totalPages) {
+                    pagination.innerHTML = "";
+                    if (totalPages <= 1) return;
 
-		  function render() {
-			renderCategories();
-			const result = filteredPosts();
-			const totalPages = Math.max(1, Math.ceil(result.length / perPage));
-			if (currentPage > totalPages) currentPage = totalPages;
-			const start = (currentPage - 1) * perPage;
-			renderRows(result.slice(start, start + perPage));
-			emptyMessage.hidden = result.length !== 0;
-			renderPagination(totalPages);
-		  }
+                    const addButton = (label, page, disabled, active) => {
+                        const btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.textContent = label;
+                        btn.disabled = !!disabled;
+                        if (active) btn.classList.add("is-active");
+                        btn.addEventListener("click", () => {
+                            currentPage = page;
+                            render();
+                            document.getElementById("jeju-column-board").scrollIntoView({ behavior: "smooth", block: "start" });
+                        });
+                        pagination.appendChild(btn);
+                    };
 
-		  searchInput.addEventListener("input", (event) => {
-			keyword = event.target.value;
-			currentPage = 1;
-			render();
-		  });
+                    addButton("이전", Math.max(1, currentPage - 1), currentPage === 1, false);
+                    for (let p = 1; p <= totalPages; p++) {
+                        if (totalPages > 7 && p > 2 && p < totalPages - 1 && Math.abs(p - currentPage) > 1) {
+                            if (p === 3 || p === totalPages - 2) {
+                                const dots = document.createElement("span");
+                                dots.textContent = "…";
+                                dots.style.cssText = "align-self:center;padding:0 3px;color:#89948d";
+                                pagination.appendChild(dots);
+                            }
+                            continue;
+                        }
+                        addButton(String(p), p, false, p === currentPage);
+                    }
+                    addButton("다음", Math.min(totalPages, currentPage + 1), currentPage === totalPages, false);
+                }
 
-		  render();
-		})();
-		</script>
+                function render() {
+                    renderCategories();
+                    const result = filteredPosts();
+                    const totalPages = Math.max(1, Math.ceil(result.length / perPage));
+                    if (currentPage > totalPages) currentPage = totalPages;
+                    const start = (currentPage - 1) * perPage;
+                    renderRows(result.slice(start, start + perPage));
+                    emptyMessage.hidden = result.length !== 0;
+                    renderPagination(totalPages);
+                }
+
+                searchInput.addEventListener("input", (event) => {
+                    keyword = event.target.value;
+                    currentPage = 1;
+                    render();
+                });
+
+                render();
+            })();
+    </script>
 
 </body>
 <!-- ==================== JAVASCRIPT LOGIC ==================== -->
-    <script>
-        // 1. Lucide Icons 초기화
-        lucide.createIcons();
+<script>
+    // 1. Lucide Icons 초기화
+    lucide.createIcons();
 
-        // 2. 모바일 메뉴 토글
-        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
-        const menuOpenIcon = document.getElementById('menuOpenIcon');
-        const menuCloseIcon = document.getElementById('menuCloseIcon');
+    // 2. 모바일 메뉴 토글
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuOpenIcon = document.getElementById('menuOpenIcon');
+    const menuCloseIcon = document.getElementById('menuCloseIcon');
 
-        function toggleMobileMenu() {
-            const isOpen = !mobileMenu.classList.contains('hidden');
-            if (isOpen) {
-                mobileMenu.classList.add('hidden');
-                menuOpenIcon.classList.remove('hidden');
-                menuCloseIcon.classList.add('hidden');
-            } else {
-                mobileMenu.classList.remove('hidden');
-                menuOpenIcon.classList.add('hidden');
-                menuCloseIcon.classList.remove('hidden');
-            }
+    function toggleMobileMenu() {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        if (isOpen) {
+            mobileMenu.classList.add('hidden');
+            menuOpenIcon.classList.remove('hidden');
+            menuCloseIcon.classList.add('hidden');
+        } else {
+            mobileMenu.classList.remove('hidden');
+            menuOpenIcon.classList.add('hidden');
+            menuCloseIcon.classList.remove('hidden');
         }
-        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
-    </script>
+    }
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+</script>
+
 </html>
