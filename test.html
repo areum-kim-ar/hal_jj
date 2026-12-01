@@ -741,7 +741,7 @@
 							<button id="tabColumnBtn" onclick="switchMediaTab('column')"
                                 class="px-4 sm:px-5 py-2.5 rounded-xl text-xs font-bold transition-all duration-200 text-slate-600 hover:text-toss-black flex items-center gap-2">
                                 <i data-lucide="newspaper" class="w-4 h-4 text-teal-700"></i>
-                                <span>칼럼 (10)</span>
+                                <span>칼럼 (2)</span>
                             </button>
                             <!--button id="tabYoutubeBtn" onclick="switchMediaTab('youtube')"
                                 class="px-4 sm:px-5 py-2.5 rounded-xl text-xs font-bold transition-all duration-200 text-slate-600 hover:text-toss-black flex items-center gap-2">
@@ -1949,36 +1949,25 @@
         const COLUMN_ARTICLES = [
             {
                 id: 1,
-                title: "불면증 동반된 어지럼증·두통, 자율신경실조증 치료로 극복",
-                press: "보건뉴스",
-                badge: "언론보도",
-                category: "불면증 · 어지럼증 · 두통 · 자율신경실조증",
-                date: "2026.09",
-                summary: "전문가들은 불면증과 어지럼증이 함께 반복된다면 단순한 컨디션 저하나 일시적인 스트레스로 넘기지 말아야 한다고 강조한다. 수면장애가 지속될수록 자율신경계의 균형이 흔들리고 증상이 악순환을 반복할 수 있기 때문이다.",
-                url: "http://www.bokuennews.com/news/article.html?no=284771",
-                image: "./img/6img2026.png"
+                title: "제주 돌발성난청 치료, 스테로이드 치료 후에도 청력이 회복되지 않는다면?",
+                press: "COLUMN",
+                badge: "해아림한의원 제주점",
+                category: "이명 · 어지럼증 · 난청",
+                date: "2026.11.09",
+                summary: "돌발성난청 이후에는 여러 가지 형태의 불편함이 남을 수 있습니다.청력이 충분히 회복되지 않은 분도 있고, 청력검사 결과는 좋아졌지만 이명과 귀 먹먹함이 지속되는 분도 있습니다. 이때 청력 손실과 이명으로 인한 불편함을 구분할 필요가 있습니다.",
+                url: "/column/sudden_hearing_loss_jeju.html",
+                image: "/column/img/sudden_hearing_loss_jeju.png"
             },
 			{
                 id: 2,
-                title: "공황장애와 미주신경성 실신 증상, 비슷하면서 달라… 자율신경계 이상 원인 치료 필요",
-                press: "메디컬투데이",
-                badge: "언론보도",
-                category: "공황장애",
-                date: "2026.06",
-                summary: "반복되는 가슴 두근거림, 어지럼증, 식은땀, 호흡곤란, 실신 증상이 있다면 단순한 컨디션 문제로 넘기지 말고 조기에 평가와 치료를 받는 것이 증상 악화를 예방하는 데 도움이 될 수 있습니다.",
-                url: "https://www.mdtoday.co.kr/news/articleView.html?idxno=530524",
-                image: "./img/1img2026.png"
-            },
-            {
-                id: 3,
-                title: "수면제 의존 수면장애·불면증 증가… 우울증 동반 전 원인 치료와 생활관리 중요",
-                press: "메디컬투데이",
-                badge: "언론보도",
-                category: "수면장애 · 불면증",
-                date: "2026.05",
-                summary: "반복되는 수면장애가 있다면 무조건 참거나 수면제에만 의존하기보다 정확한 진단을 통해 원인을 확인하고 조기에 관리하는 것이 중요합니다.",
-                url: "https://www.mdtoday.co.kr/news/articleView.html?idxno=528722",
-                image: "./img/3img2026.png"
+                title: "제주 소아 틱장애 치료, 아이의 눈깜빡임을 그냥 지켜봐도 될까요?",
+                press: "COLUMN",
+                badge: "해아림한의원 제주점",
+                category: "틱 · ADHD",
+                date: "2026.11.29",
+                summary: "아이의 틱 증상이 가볍고 일상생활에 어려움이 없다면 경과를 관찰하는 것도 적절한 선택입니다. 하지만 새로운 틱 증상이 나타나거나 아이가 신체적·정서적 불편함을 경험하고 있다면 전문적인 평가를 받아보는 것이 좋습니다.",
+                url: "/column/tic_jeju.html",
+                image: "/column/img/tic_jeju.png"
             }
         ];
 
@@ -2085,7 +2074,7 @@
           <div class="px-6 pb-6 pt-0">
             <div class="border-t border-slate-100 pt-4 flex items-center justify-between">
               <span class="text-xs font-bold text-teal-700 group-hover:text-teal-800 flex items-center gap-1 transition">
-                기사 전문 보기
+                컬럼 전문 보기
                 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
               </span>
               <span class="text-[11px] text-slate-400 font-medium">${item.press}</span>
