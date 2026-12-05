@@ -64,3 +64,26 @@ document.addEventListener("DOMContentLoaded", async function () {
         console.error("공통 메뉴 로딩 오류:", error);
     }
 });
+
+// 1. Lucide Icons 초기화
+    lucide.createIcons();
+
+    // 2. 모바일 메뉴 토글
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuOpenIcon = document.getElementById('menuOpenIcon');
+    const menuCloseIcon = document.getElementById('menuCloseIcon');
+
+    function toggleMobileMenu() {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        if (isOpen) {
+            mobileMenu.classList.add('hidden');
+            menuOpenIcon.classList.remove('hidden');
+            menuCloseIcon.classList.add('hidden');
+        } else {
+            mobileMenu.classList.remove('hidden');
+            menuOpenIcon.classList.add('hidden');
+            menuCloseIcon.classList.remove('hidden');
+        }
+    }
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
