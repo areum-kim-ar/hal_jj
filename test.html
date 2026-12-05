@@ -2368,7 +2368,7 @@
         }
 
         function renderFallbackTistory() {
-            const fallbackList = [
+            const fallbackTistoryList = [
                 {
                     title: "심장이 뛰고 가슴이 답답한 자율신경실조증, 내과 검사는 정상일 때",
                     snippet: "심장이나 폐의 기질적 질환이 없는데도 나타나는 공황발작과 기립성 빈맥의 실제 원인은 자율신경계 조절 기능 저하에 있습니다...",
@@ -2390,7 +2390,7 @@
             ];
 
             const grid = document.getElementById('tistoryGrid');
-            grid.innerHTML = fallbackList.map(item => `
+            grid.innerHTML = fallbackTistoryList.map(item => `
         <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-3xl p-8 border border-slate-100 shadow-soft hover:shadow-soft-lg hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs text-slate-400 mb-4">
