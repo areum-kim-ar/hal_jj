@@ -16,7 +16,7 @@
     <meta property="og:image" content="http://www.healimjeju.com/img/jeju_mainbg.PNG">
     <meta property="og:title" content="제주 돌발성난청 치료와 관리 | 해아림한의원 제주점" />
     <meta property="og:description" content="돌발성난청의 초기 대응부터 이명, 어지럼증, 이후 관리까지 알아봅니다." />
-    <meta property="og:url" content="https://www.healimjeju.com/column/sudden-hearing-loss.html" />
+    <meta property="og:url" content="https://www.healimjeju.com/column/sudden_hearing_loss.html" />
     <meta property="og:type" content="article" />
 
     <!-- Pretendard Font -->
@@ -26,12 +26,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
         integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
         crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="/css/base.css">
-    <link rel="stylesheet" href="/css/custom.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.7.2/css/all.css">
 
-        
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -600,803 +595,807 @@
             }
         }
     </style>
+	
 	<style>
-        /* =========================================
-   해아림 제주점 - 돌발성난청 칼럼
-========================================= */
-        #jeju-hearing-column {
-            --jc-blue: #2397C1;
-            --jc-teal: #0D9488;
-            --jc-dark: #172B3A;
-            --jc-muted: #64748b;
-            --jc-light: #F2FAFC;
-            color: var(--jc-dark);
-            font-family: 'Pretendard', sans-serif;
-            word-break: keep-all;
-            overflow-wrap: break-word;
-        }
+		/* 제주점 칼럼 영역 전용 스타일 */
+		#jeju-column-section{--jc-green:#2397C1;--jc-green-dark:#16779C;--jc-green-soft:#EAF6FA;--jc-ink:#0B1120;--jc-muted:#526273;--jc-line:#DCE8EC;--jc-cream:#F8FCFB;width:100%;padding:76px 0 88px;background:linear-gradient(180deg,#F8FCFB 0%,#EEF8F6 100%);color:var(--jc-ink);font-family:inherit}
+		#jeju-column-section *{box-sizing:border-box}
+		#jeju-column-section .jeju-column-inner{width:min(1120px,calc(100% - 40px));margin:0 auto}
+		#jeju-column-section .jeju-column-heading{text-align:center;margin:0 auto 56px}
+		#jeju-column-section .jeju-column-eyebrow{display:block;color:#2397C1;font-size:11px;font-weight:800;letter-spacing:.16em;margin-bottom:9px}
+		#jeju-column-section .jeju-column-heading h2{font-size:clamp(28px,4vw,40px);font-weight:850;line-height:1.2;margin:0;color:var(--jc-ink)}
+		#jeju-column-section .jeju-column-heading p{margin:13px 0 0;color:var(--jc-muted);font-size:15px}
+		#jeju-column-section .jeju-column-section-title{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
+		#jeju-column-section .jeju-column-section-title h2{font-size:25px;line-height:1.25;font-weight:850;margin:0;color:var(--jc-ink)}
+		#jeju-column-section .jeju-column-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+		#jeju-column-section .jeju-column-feature{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#fff;border:1px solid var(--jc-line);border-radius:22px;box-shadow:0 8px 26px rgba(11,17,32,.055);transition:transform .2s ease,box-shadow .2s ease}
+		#jeju-column-section .jeju-column-feature:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,17,32,.10)}
+		#jeju-column-section .jeju-column-feature-image{display:block;aspect-ratio:16/9;overflow:hidden;background:#EEF8F6}
+		#jeju-column-section .jeju-column-feature-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+		#jeju-column-section .jeju-column-feature:hover .jeju-column-feature-image img{transform:scale(1.035)}
+		#jeju-column-section .jeju-column-feature-content{padding:24px 25px 25px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+		#jeju-column-section .jeju-column-tag{display:inline-flex;padding:6px 11px;border-radius:999px;background:var(--jc-green-soft);color:var(--jc-green);font-size:12px;font-weight:800}
+		#jeju-column-section .jeju-column-feature h3{font-size:20px;line-height:1.45;font-weight:850;margin:14px 0 9px;color:var(--jc-ink)}
+		#jeju-column-section .jeju-column-feature h3 a{color:inherit;text-decoration:none}
+		#jeju-column-section .jeju-column-feature h3 a:hover{color:var(--jc-green)}
+		#jeju-column-section .jeju-column-feature-content>p{font-size:14px;line-height:1.75;color:var(--jc-muted);margin:0 0 18px}
+		#jeju-column-section .jeju-column-read{margin-top:auto;display:inline-flex;align-items:center;gap:8px;color:var(--jc-green);font-size:14px;font-weight:850;text-decoration:none}
+		#jeju-column-section .jeju-column-read:hover{color:var(--jc-green-dark)}
+		#jeju-column-section .jeju-column-board{margin-top:78px;padding:38px;background:#fff;border:1px solid var(--jc-line);border-radius:24px;box-shadow:0 8px 26px rgba(38,51,46,.045)}
+		#jeju-column-section .jeju-column-total{font-size:13px;color:var(--jc-muted);white-space:nowrap}
+		#jeju-column-section .jeju-column-total strong{font-size:18px;color:var(--jc-green)}
+		#jeju-column-section .jeju-column-tools{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin:0 0 20px}
+		#jeju-column-section .jeju-column-categories{display:flex;flex-wrap:wrap;gap:8px}
+		#jeju-column-section .jeju-column-categories button{appearance:none;border:1px solid var(--jc-line);background:#fff;color:#526273;border-radius:999px;padding:9px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:all .18s}
+		#jeju-column-section .jeju-column-categories button:hover{border-color:#2397C1;color:var(--jc-green)}
+		#jeju-column-section .jeju-column-categories button.is-active{background:var(--jc-green);border-color:var(--jc-green);color:#fff}
+		#jeju-column-section .jeju-column-search{display:flex;align-items:center;gap:8px;flex:0 0 230px;max-width:100%;height:42px;padding:0 13px;border:1px solid var(--jc-line);border-radius:12px;background:#fff;color:#718096}
+		#jeju-column-section .jeju-column-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--jc-ink);font:inherit;font-size:13px;font-weight:500}
+		#jeju-column-section .jeju-column-table-wrap{width:100%;overflow-x:auto}
+		#jeju-column-section .jeju-column-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px}
+		#jeju-column-section .jeju-column-table th{padding:14px 12px;background:#EEF8F6;color:#36566A;font-size:12px;font-weight:850;text-align:center;border-top:1px solid var(--jc-line);border-bottom:1px solid var(--jc-line)}
+		#jeju-column-section .jeju-column-table td{padding:15px 12px;border-bottom:1px solid #E7F0F3;color:#526273;text-align:center;vertical-align:middle}
+		#jeju-column-section .jeju-column-table tbody tr:hover td{background:#F8FCFB}
+		#jeju-column-section .jeju-column-table .jeju-col-no{width:72px}
+		#jeju-column-section .jeju-column-table .jeju-col-cat{width:180px}
+		#jeju-column-section .jeju-column-table .jeju-col-date{width:112px}
+		#jeju-column-section .jeju-column-table .jeju-title-cell{text-align:left}
+		#jeju-column-section .jeju-column-table .jeju-title-cell a{display:block;color:var(--jc-ink);font-weight:750;text-decoration:none;line-height:1.5}
+		#jeju-column-section .jeju-column-table .jeju-title-cell a:hover{color:var(--jc-green);text-decoration:underline;text-underline-offset:3px}
+		#jeju-column-section .jeju-column-table .jeju-cat-badge{display:inline-block;padding:5px 9px;border-radius:7px;background:#EAF6FA;color:#16779C;font-size:11px;font-weight:750;white-space:nowrap}
+		#jeju-column-section .jeju-column-empty{text-align:center;color:var(--jc-muted);padding:35px 10px}
+		#jeju-column-section .jeju-column-pagination{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin:25px 0 0}
+		#jeju-column-section .jeju-column-pagination button{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--jc-line);border-radius:9px;background:#fff;color:#526273;font-size:13px;font-weight:750;cursor:pointer}
+		#jeju-column-section .jeju-column-pagination button.is-active{background:var(--jc-green);border-color:var(--jc-green);color:#fff}
+		#jeju-column-section .jeju-column-pagination button:disabled{opacity:.35;cursor:default}
+		#jeju-column-section .jeju-column-source-note{margin:18px 0 0;text-align:center;color:#718096;font-size:11px}
+		@media(max-width:800px){
+		 #jeju-column-section{padding:56px 0 68px}
+		 #jeju-column-section .jeju-column-inner{width:min(100% - 30px,620px)}
+		 #jeju-column-section .jeju-column-feature-grid{gap:15px}
+		 #jeju-column-section .jeju-column-feature-content{padding:19px}
+		 #jeju-column-section .jeju-column-feature h3{font-size:18px}
+		 #jeju-column-section .jeju-column-board{margin-top:58px;padding:25px 20px;border-radius:20px}
+		 #jeju-column-section .jeju-column-tools{flex-direction:column}
+		 #jeju-column-section .jeju-column-search{flex:0 0 42px;width:100%}
+		}
+		@media(max-width:560px){
+		 #jeju-column-section .jeju-column-feature-grid{grid-template-columns:1fr;gap:16px}
+		 #jeju-column-section .jeju-column-feature{border-radius:18px}
+		 #jeju-column-section .jeju-column-feature-image{aspect-ratio:16/9}
+		 #jeju-column-section .jeju-column-feature-content{padding:18px}
+		 #jeju-column-section .jeju-column-feature h3{font-size:18px}
+		 #jeju-column-section .jeju-column-board{padding:22px 13px;margin-top:48px}
+		 #jeju-column-section .jeju-column-section-title h2{font-size:22px}
+		 #jeju-column-section .jeju-column-table{font-size:12px;min-width:570px}
+		 #jeju-column-section .jeju-column-table th,#jeju-column-section .jeju-column-table td{padding:12px 9px}
+		 #jeju-column-section .jeju-column-table .jeju-col-no{width:48px}
+		 #jeju-column-section .jeju-column-table .jeju-col-cat{width:142px}
+		 #jeju-column-section .jeju-column-table .jeju-col-date{width:92px}
+		 #jeju-column-section .jeju-column-table .jeju-title-cell a{font-size:12px}
+		}
+		@media(prefers-reduced-motion:reduce){
+		 #jeju-column-section *,#jeju-column-section *::before,#jeju-column-section *::after{scroll-behavior:auto!important;transition:none!important}
+		}
+	</style>
+  
+<style>
+/* 제주점 돌발성난청 칼럼 전용 */
+#jeju-sudden-column {
+    --sc-primary: #2397C1;
+    --sc-deep: #16779C;
+    --sc-soft: #EAF6FA;
+    --sc-ink: #0B1120;
+    --sc-muted: #526273;
+    --sc-line: #DCE8EC;
+    background: #F8FCFB;
+    color: var(--sc-ink);
+    font-family: 'Pretendard', sans-serif;
+    padding-bottom: 80px;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+#jeju-sudden-column * { box-sizing: border-box; }
+#jeju-sudden-column a { color: var(--sc-deep); }
+#jeju-sudden-column .sc-inner {
+    width: min(100% - 40px, 900px);
+    margin: 0 auto;
+}
+#jeju-sudden-column .sc-page-head {
+    padding: 55px 0 42px;
+    background: linear-gradient(135deg,#F1FAFC 0%,#EAF6F6 100%);
+    border-bottom: 1px solid var(--sc-line);
+}
+#jeju-sudden-column .sc-crumb {
+    color: #718096;
+    font-size: 13px;
+    margin: 0 0 24px;
+}
+#jeju-sudden-column .sc-crumb a {
+    text-decoration: none;
+    color: #718096;
+}
+#jeju-sudden-column .sc-category {
+    display: inline-flex;
+    padding: 7px 13px;
+    border-radius: 999px;
+    background: #DDF1F7;
+    color: var(--sc-deep);
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 17px;
+}
+#jeju-sudden-column h1 {
+    margin: 0;
+    color: var(--sc-ink);
+    font-size: clamp(27px,4.5vw,42px);
+    line-height: 1.35;
+    letter-spacing: -.045em;
+    font-weight: 850;
+}
+#jeju-sudden-column .sc-subtitle {
+    margin: 18px 0 0;
+    color: var(--sc-muted);
+    font-size: 17px;
+    line-height: 1.7;
+}
+#jeju-sudden-column .sc-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin-top: 24px;
+    color: #718096;
+    font-size: 13px;
+}
+#jeju-sudden-column .sc-article-wrap {
+    padding: 48px 0 0;
+}
+#jeju-sudden-column .sc-article {
+    background: #fff;
+    border: 1px solid var(--sc-line);
+    border-radius: 24px;
+    padding: clamp(22px,5vw,54px);
+    box-shadow: 0 12px 34px rgba(11,17,32,.045);
+}
+#jeju-sudden-column .sc-author {
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: #F5F9FA;
+    color: var(--sc-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+#jeju-sudden-column .sc-author strong { color: var(--sc-ink); }
+#jeju-sudden-column .sc-summary {
+    padding: 25px 27px;
+    margin: 28px 0 38px;
+    border: 1px solid #CDE8F0;
+    border-left: 5px solid var(--sc-primary);
+    border-radius: 16px;
+    background: #F0F9FB;
+    color: #344B59;
+    font-size: 16px;
+    line-height: 1.9;
+}
+#jeju-sudden-column .sc-summary strong { color: var(--sc-deep); }
+#jeju-sudden-column .sc-article h2 {
+    margin: 48px 0 19px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid var(--sc-line);
+    color: var(--sc-ink);
+    font-size: clamp(22px,3vw,28px);
+    line-height: 1.45;
+    font-weight: 850;
+}
+#jeju-sudden-column .sc-article h2:first-of-type { margin-top: 38px; }
+#jeju-sudden-column .sc-article h3 {
+    margin: 27px 0 12px;
+    color: var(--sc-deep);
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 800;
+}
+#jeju-sudden-column .sc-article p {
+    margin: 0 0 17px;
+    color: #40515D;
+    font-size: 16px;
+    line-height: 1.95;
+}
+#jeju-sudden-column .sc-article strong { color: #173D50; }
+#jeju-sudden-column .sc-quote {
+    margin: 28px 0;
+    padding: 20px 24px;
+    border-radius: 14px;
+    background: #F5F9FA;
+    color: #40515D;
+    font-size: 17px;
+    line-height: 1.8;
+    font-weight: 650;
+}
+#jeju-sudden-column .sc-note {
+    margin: 24px 0;
+    padding: 19px 21px;
+    border-radius: 13px;
+    background: #FFF8EA;
+    border: 1px solid #F1E2C2;
+    color: #665333;
+    font-size: 14px;
+    line-height: 1.85;
+}
+#jeju-sudden-column .sc-alert {
+    margin: 25px 0;
+    padding: 21px 23px;
+    border-radius: 14px;
+    background: #FFF4F2;
+    border: 1px solid #F3D6D1;
+    color: #743E36;
+    font-size: 15px;
+    line-height: 1.85;
+}
+#jeju-sudden-column .sc-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 24px 0;
+    border: 1px solid var(--sc-line);
+    border-radius: 14px;
+}
+#jeju-sudden-column .sc-table {
+    width: 100%;
+    min-width: 540px;
+    border-collapse: collapse;
+    background: #fff;
+    font-size: 14px;
+}
+#jeju-sudden-column .sc-table th {
+    padding: 15px 13px;
+    background: #EAF6FA;
+    color: #24566C;
+    font-weight: 800;
+    text-align: center;
+    border-bottom: 1px solid var(--sc-line);
+}
+#jeju-sudden-column .sc-table td {
+    padding: 15px 14px;
+    color: #40515D;
+    line-height: 1.7;
+    border-bottom: 1px solid #EAF0F2;
+    vertical-align: top;
+}
+#jeju-sudden-column .sc-table tr:last-child td { border-bottom: 0; }
+#jeju-sudden-column .sc-list {
+    padding-left: 22px;
+    margin: 18px 0 24px;
+    color: #40515D;
+}
+#jeju-sudden-column .sc-list li {
+    padding-left: 4px;
+    margin: 0 0 11px;
+    font-size: 15px;
+    line-height: 1.85;
+}
+#jeju-sudden-column .sc-faq {
+    margin: 15px 0;
+    border: 1px solid var(--sc-line);
+    border-radius: 13px;
+    background: #fff;
+    overflow: hidden;
+}
+#jeju-sudden-column .sc-faq summary {
+    position: relative;
+    cursor: pointer;
+    list-style: none;
+    padding: 18px 48px 18px 19px;
+    color: var(--sc-ink);
+    font-weight: 800;
+    line-height: 1.6;
+}
+#jeju-sudden-column .sc-faq summary::-webkit-details-marker { display:none; }
+#jeju-sudden-column .sc-faq summary::after {
+    content: "+";
+    position: absolute;
+    right: 19px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--sc-primary);
+    font-size: 22px;
+}
+#jeju-sudden-column .sc-faq[open] summary::after { content: "−"; }
+#jeju-sudden-column .sc-faq .sc-faq-answer {
+    padding: 0 19px 19px;
+    color: var(--sc-muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+#jeju-sudden-column .sc-doctor {
+    margin-top: 42px;
+    padding: 27px;
+    border-radius: 18px;
+    background: linear-gradient(135deg,#EAF6FA,#F3FAF8);
+    border: 1px solid #D6EAF0;
+}
+#jeju-sudden-column .sc-doctor h3 { margin-top: 0; }
+#jeju-sudden-column .sc-related {
+    margin-top: 28px;
+    padding: 23px;
+    border: 1px solid var(--sc-line);
+    border-radius: 15px;
+    background: #F8FCFB;
+}
+#jeju-sudden-column .sc-related a {
+    display: inline-block;
+    margin: 5px 12px 5px 0;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+#jeju-sudden-column .sc-disclaimer {
+    margin-top: 28px !important;
+    padding-top: 18px;
+    border-top: 1px solid var(--sc-line);
+    color: #7B858C !important;
+    font-size: 12px !important;
+}
+#jeju-sudden-column .sc-back {
+    display: inline-flex;
+    margin-top: 28px;
+    padding: 12px 19px;
+    border: 1px solid var(--sc-line);
+    border-radius: 11px;
+    color: var(--sc-deep);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+}
+@media(max-width:640px) {
+    #jeju-sudden-column .sc-inner { width: calc(100% - 28px); }
+    #jeju-sudden-column .sc-page-head { padding: 38px 0 30px; }
+    #jeju-sudden-column .sc-subtitle { font-size: 15px; }
+    #jeju-sudden-column .sc-article-wrap { padding-top: 24px; }
+    #jeju-sudden-column .sc-article { padding: 22px 17px; border-radius: 17px; }
+    #jeju-sudden-column .sc-article p { font-size: 15px; }
+    #jeju-sudden-column .sc-summary { padding: 19px; font-size: 15px; }
+    #jeju-sudden-column .sc-doctor { padding: 21px 18px; }
+}
+</style>
 
-        #jeju-hearing-column * {
-            box-sizing: border-box;
-        }
-
-        #jeju-hearing-column .jc-container {
-            width: min(100% - 40px, 900px);
-            margin: 0 auto;
-        }
-
-        #jeju-hearing-column .jc-hero {
-            padding: 85px 0 65px;
-            background: linear-gradient(145deg, #effaff 0%, #f7fcfc 55%, #e9f7f7 100%);
-            text-align: center;
-        }
-
-        #jeju-hearing-column .jc-label {
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            padding: 8px 15px;
-            border-radius: 30px;
-            background: #e0f2f7;
-            color: #167ca3;
-            font-size: 13px;
-            font-weight: 800;
-            letter-spacing: .04em;
-        }
-
-        #jeju-hearing-column .jc-hero h1 {
-            margin: 25px 0 20px;
-            font-size: clamp(29px, 5vw, 46px);
-            line-height: 1.35;
-            font-weight: 900;
-            letter-spacing: -.055em;
-        }
-
-        #jeju-hearing-column .jc-hero h1 span {
-            color: var(--jc-blue);
-        }
-
-        #jeju-hearing-column .jc-hero-desc {
-            max-width: 690px;
-            margin: 0 auto;
-            color: #526779;
-            font-size: 17px;
-            line-height: 1.9;
-        }
-
-        #jeju-hearing-column .jc-meta {
-            margin-top: 25px;
-            color: #8293a0;
-            font-size: 13px;
-        }
-
-        #jeju-hearing-column .jc-content {
-            padding: 65px 0 90px;
-        }
-
-        #jeju-hearing-column .jc-intro {
-            padding: 30px;
-            border: 1px solid #dcecf1;
-            border-radius: 18px;
-            background: #f8fcfd;
-            font-size: 16px;
-            line-height: 2;
-            color: #475c6b;
-        }
-
-        #jeju-hearing-column .jc-intro strong {
-            color: #167fa6;
-        }
-
-        #jeju-hearing-column .jc-warning {
-            margin: 30px 0 55px;
-            padding: 25px 27px;
-            border-left: 4px solid #e5a23b;
-            border-radius: 8px;
-            background: #fff9ed;
-            color: #755321;
-            line-height: 1.85;
-            font-size: 15px;
-        }
-
-        #jeju-hearing-column .jc-warning strong {
-            display: block;
-            margin-bottom: 7px;
-            font-size: 16px;
-        }
-
-        #jeju-hearing-column .jc-section {
-            padding: 43px 0;
-            border-bottom: 1px solid #e8eef1;
-        }
-
-        #jeju-hearing-column .jc-section:last-of-type {
-            border-bottom: 0;
-        }
-
-        #jeju-hearing-column .jc-section-head {
-            display: flex;
-            align-items: flex-start;
-            gap: 17px;
-            margin-bottom: 23px;
-        }
-
-        #jeju-hearing-column .jc-number {
-            flex: 0 0 43px;
-            width: 43px;
-            height: 43px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 13px;
-            background: #e6f5f9;
-            color: #1683aa;
-            font-size: 16px;
-            font-weight: 900;
-        }
-
-        #jeju-hearing-column h2 {
-            margin: 3px 0 0;
-            font-size: clamp(22px, 3vw, 28px);
-            line-height: 1.45;
-            font-weight: 850;
-            letter-spacing: -.04em;
-        }
-
-        #jeju-hearing-column h3 {
-            margin: 27px 0 12px;
-            color: #247e9b;
-            font-size: 18px;
-            font-weight: 800;
-        }
-
-        #jeju-hearing-column p {
-            margin: 0 0 16px;
-            color: #536574;
-            font-size: 15.5px;
-            line-height: 2;
-        }
-
-        #jeju-hearing-column .jc-highlight {
-            margin: 22px 0;
-            padding: 21px 24px;
-            border-radius: 13px;
-            background: #f0f9fb;
-            color: #31596b;
-            font-size: 15px;
-            line-height: 1.9;
-        }
-
-        #jeju-hearing-column .jc-list {
-            margin: 17px 0 22px;
-            padding: 0;
-            list-style: none;
-        }
-
-        #jeju-hearing-column .jc-list li {
-            position: relative;
-            margin: 10px 0;
-            padding-left: 25px;
-            color: #536574;
-            font-size: 15px;
-            line-height: 1.8;
-        }
-
-        #jeju-hearing-column .jc-list li:before {
-            content: "";
-            position: absolute;
-            top: 10px;
-            left: 3px;
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: #42a6bd;
-        }
-
-        #jeju-hearing-column .jc-step {
-            display: grid;
-            grid-template-columns: 115px 1fr;
-            gap: 18px;
-            padding: 19px 0;
-            border-bottom: 1px solid #edf1f3;
-        }
-
-        #jeju-hearing-column .jc-step:last-child {
-            border-bottom: 0;
-        }
-
-        #jeju-hearing-column .jc-step-label {
-            color: #1985a8;
-            font-weight: 800;
-            font-size: 14px;
-        }
-
-        #jeju-hearing-column .jc-step p {
-            margin: 0;
-            font-size: 14.5px;
-        }
-
-        #jeju-hearing-column .jc-doctor {
-            margin-top: 45px;
-            padding: 35px;
-            border-radius: 20px;
-            background: linear-gradient(135deg, #eff9fc, #f3fbf9);
-        }
-
-        #jeju-hearing-column .jc-doctor small {
-            color: #2189a9;
-            font-weight: 800;
-            letter-spacing: .08em;
-        }
-
-        #jeju-hearing-column .jc-doctor h2 {
-            margin: 13px 0 18px;
-        }
-
-        #jeju-hearing-column .jc-doctor p {
-            margin-bottom: 0;
-        }
-
-        #jeju-hearing-column .jc-bottom {
-            margin-top: 50px;
-            padding: 42px 28px;
-            border-radius: 20px;
-            background: #173b4c;
-            color: #fff;
-            text-align: center;
-        }
-
-        #jeju-hearing-column .jc-bottom h2 {
-            color: #fff;
-            font-size: 25px;
-        }
-
-        #jeju-hearing-column .jc-bottom p {
-            margin: 15px 0 25px;
-            color: #d3e6ed;
-        }
-
-        #jeju-hearing-column .jc-button {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 14px 25px;
-            border-radius: 30px;
-            background: #fee500;
-            color: #292500;
-            font-size: 15px;
-            font-weight: 900;
-            text-decoration: none;
-            transition: .2s;
-        }
-
-        #jeju-hearing-column .jc-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 7px 20px #0002;
-        }
-
-        #jeju-hearing-column .jc-disclaimer {
-            margin-top: 28px;
-            padding: 18px;
-            border-radius: 10px;
-            background: #f5f7f8;
-            color: #82909a;
-            font-size: 12px;
-            line-height: 1.8;
-        }
-
-        @media(max-width:640px) {
-            #jeju-hearing-column .jc-container {
-                width: min(100% - 32px, 900px);
-            }
-
-            #jeju-hearing-column .jc-hero {
-                padding: 60px 0 48px;
-            }
-
-            #jeju-hearing-column .jc-hero-desc {
-                font-size: 15px;
-            }
-
-            #jeju-hearing-column .jc-content {
-                padding: 40px 0 65px;
-            }
-
-            #jeju-hearing-column .jc-intro {
-                padding: 22px;
-                font-size: 14.5px;
-            }
-
-            #jeju-hearing-column .jc-section {
-                padding: 32px 0;
-            }
-
-            #jeju-hearing-column p {
-                font-size: 14.5px;
-            }
-
-            #jeju-hearing-column .jc-step {
-                grid-template-columns: 1fr;
-                gap: 7px;
-            }
-
-            #jeju-hearing-column .jc-doctor {
-                padding: 25px 22px;
-            }
-
-            #jeju-hearing-column .jc-bottom {
-                padding: 35px 20px;
-            }
-        }
-    </style>
 </head>
 
 <body class="bg-toss-bg text-slate-900 antialiased selection:bg-teal-600 selection:text-white">
 
     <!-- ==================== HEADER / NAV ==================== -->
-    <header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-slate-100 transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-5 sm:px-8">
-            <div class="flex items-center justify-between h-20">
-                <div class="widget inline_widget logo  text_inline" id="logo_w202607074084b39b258ef">
-                    <div class="img_box _img_box" style="position: relative;">
-                        <a class="" href="/"><span class="sr-only">해아림한의원 제주</span>
-                            <img class="normal_logo _front_img" src="/img/jeju_logo_7.png" alt="해아림한의원 제주"
-                                width="263.679245283"
-                                style="max-width: 100%;height: auto; image-rendering: -webkit-optimize-contrast;">
-                        </a>
-                    </div>
-                </div>
-                <!-- Desktop Menu -->
-                <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
-                    <a href="/index.html#greeting" class="hover:text-toss-black transition">원장 인사말</a>
-                    <a href="/index.html#doctor" class="hover:text-toss-black transition">약력·치료철학</a>
-                    <a href="/index.html#diagnosis" class="hover:text-toss-black transition">진단·검사안내</a>
-                    <a href="/index.html#media" class="hover:text-toss-black transition">칼럼·영상</a>
-                    <a href="/reviews/index.html" class="hover:text-toss-black transition">치료 후기</a>
-                    <a href="/index.html#contact" class="hover:text-toss-black transition">진료시간·오시는길</a>
-                </nav>
+    <div id="common-header"></div>
 
-                <!-- Action Buttons -->
-                <div class="hidden lg:flex items-center gap-3">
-                    <a href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener noreferrer"
-                        class="flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold text-slate-900 bg-toss-kakao rounded-xl hover:opacity-90 transition shadow-soft-sm">
-                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-                            <path
-                                d="M12 3c-5.523 0-10 3.582-10 8 0 2.828 1.83 5.304 4.605 6.696-.201.761-.737 2.766-.845 3.197-.133.535.195.527.41.385.17-.112 2.686-1.83 3.766-2.573.673.098 1.365.15 2.064.15 5.523 0 10-3.582 10-8s-4.477-8-10-8z" />
-                        </svg>
-                        <span>카톡 1:1 상담</span>
-                    </a>
+    
+<main class="pt-20">
+    <div id="jeju-sudden-column">
 
-                    <a href="https://m.booking.naver.com/booking/13/bizes/1487948?theme=place&lang=ko&area=ple"
-                        target="_blank" rel="noopener noreferrer"
-                        class="flex items-center gap-2 px-4 py-2 rounded-xl bg-toss-naver text-white text-xs font-bold hover:opacity-90 transition shadow-soft">
-                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-                            <path d="M16.273 12.845L7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727z" />
-                        </svg>
-                        <span>네이버 예약</span>
-                    </a>
-                </div>
-
-                <!-- Mobile Menu Button -->
-                <button id="mobileMenuBtn"
-                    class="p-2 rounded-xl text-slate-700 md:hidden hover:bg-slate-100 transition focus:outline-none"
-                    aria-label="메뉴 열기">
-                    <i data-lucide="menu" id="menuOpenIcon" class="w-6 h-6"></i>
-                    <i data-lucide="x" id="menuCloseIcon" class="w-6 h-6 hidden"></i>
-                </button>
-            </div>
-        </div>
-
-        <!-- Mobile Dropdown Navigation -->
-        <div id="mobileMenu"
-            class="hidden md:hidden bg-white/95 backdrop-blur-xl border-b border-slate-100 px-6 py-6 shadow-soft-lg transition-all">
-            <div class="flex flex-col space-y-4">
-                <a href="#greeting" onclick="toggleMobileMenu()"
-                    class="text-base font-semibold text-slate-800 hover:text-teal-700">대표원장 인사말</a>
-                <a href="#doctor" onclick="toggleMobileMenu()"
-                    class="text-base font-semibold text-slate-800 hover:text-teal-700">약력·치료철학</a>
-                <a href="#diagnosis" onclick="toggleMobileMenu()"
-                    class="text-base font-semibold text-slate-800 hover:text-teal-700">진단·검사안내</a>
-                <a href="#media" onclick="toggleMobileMenu()"
-                    class="text-base font-semibold text-slate-800 hover:text-teal-700">언론보도·칼럼</a>
-				<a href="/reviews/index.html" onclick="toggleMobileMenu()"
-                    class="text-base font-semibold text-slate-800 hover:text-teal-700">치료 후기</a>
-				<a href="#contact" onclick="toggleMobileMenu()"
-                    class="text-base font-semibold text-slate-800 hover:text-teal-700">진료시간·오시는길</a>
-                <div class="pt-4 border-t border-slate-100 flex flex-col gap-2.5">
-                    <a href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener noreferrer"
-                        class="w-full py-3 bg-toss-kakao text-slate-950 font-bold rounded-2xl flex items-center justify-center gap-2 text-sm shadow-soft-sm">
-                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                            <path
-                                d="M12 3c-5.523 0-10 3.582-10 8 0 2.828 1.83 5.304 4.605 6.696-.201.761-.737 2.766-.845 3.197-.133.535.195.527.41.385.17-.112 2.686-1.83 3.766-2.573.673.098 1.365.15 2.064.15 5.523 0 10-3.582 10-8s-4.477-8-10-8z" />
-                        </svg>
-                        카카오톡 실시간 상담
-                    </a>
-                    <a href="https://m.booking.naver.com/booking/13/bizes/1487948?theme=place&lang=ko&area=ple"
-                        target="_blank" rel="noopener noreferrer"
-                        class="w-full py-3 bg-toss-naver text-white font-bold rounded-2xl flex items-center justify-center gap-2 text-sm shadow-soft-sm">
-                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                            <path d="M16.273 12.845L7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727z" />
-                        </svg>
-                        네이버 실시간 예약
-                    </a>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <main class="pt-20" id="jeju-hearing-column">
-
-        <!-- HERO -->
-        <section class="jc-hero">
-            <div class="jc-container">
-                <span class="jc-label">HAEARIM JEJU · HEALTH COLUMN</span>
-                <h1>
-                    1갑자기 귀가 먹먹하고<br>
-                    소리가 잘 들리지 않는다면<br>
-                    <span>돌발성난청</span>을 의심해 보세요
-                </h1>
-                <p class="jc-hero-desc">
-                    갑작스러운 청력 저하와 귀 먹먹함.<br>
-                    돌발성난청은 초기 진단과 신속한 치료가 중요한 질환입니다.<br>
-                    증상과 치료 시기, 이후 관리 방법까지 살펴보겠습니다.
+        <!-- 칼럼 제목 -->
+        <section class="sc-page-head">
+            <div class="sc-inner">
+                <p class="sc-crumb">
+                    <a href="/">홈</a> &gt;
+                    <a href="/index.html#media">칼럼</a> &gt;
+                    제주 돌발성난청
                 </p>
-                <div class="jc-meta">해아림한의원 제주점 · 2026. 11. 09.</div>
+
+                <span class="sc-category">이명 · 어지럼증 · 청력 건강</span>
+
+                <h1>제주 돌발성난청 치료,<br>갑자기 귀가 먹먹하고 소리가 잘 들리지 않는다면</h1>
+
+                <p class="sc-subtitle">
+                    갑작스러운 청력 저하와 귀 먹먹함, 이명과 어지럼증.
+                    돌발성난청의 초기 대응부터 치료 후 관리까지 살펴봅니다.
+                </p>
+
+                <div class="sc-meta">
+                    <span>해아림한의원 제주점</span>
+                    <span>권혜인 대표원장</span>
+                    <span>작성일 2026.11.09</span>
+                </div>
             </div>
         </section>
 
-        <section class="jc-content">
-            <div class="jc-container">
+        <!-- 본문 -->
+        <section class="sc-article-wrap">
+            <div class="sc-inner">
+                <article class="sc-article">
 
-                <!-- INTRO -->
-                <div class="jc-intro">
-                    어느 날 갑자기 한쪽 귀가 먹먹해지거나,
-                    전화 통화를 할 때 한쪽 귀로 상대방의 목소리가
-                    잘 들리지 않는다면 어떻게 해야 할까요?<br><br>
-
-                    단순한 귀의 피로나 일시적인 증상이라고 생각해
-                    시간을 보내기 쉽지만, 갑작스러운 청력 저하는
-                    <strong>돌발성난청의 신호</strong>일 수 있습니다.<br><br>
-
-                    돌발성난청은 이명이나 어지럼증을 동반하기도 하며,
-                    무엇보다 초기 진단과 적절한 치료 시기를 놓치지 않는 것이 중요합니다.
-                </div>
-
-                <div class="jc-warning">
-                    <strong>꼭 기억해 주세요.</strong>
-                    갑자기 청력이 떨어졌다면 한의원 진료보다 먼저
-                    이비인후과에서 신속하게 진찰과 청력검사를 받으세요.
-                    돌발성난청은 치료 시기가 중요할 수 있으므로
-                    증상을 지켜보며 기다리지 않는 것이 좋습니다.
-                </div>
-
-                <!-- 01 -->
-                <section class="jc-section">
-                    <div class="jc-section-head">
-                        <span class="jc-number">01</span>
-                        <h2>돌발성난청이란 무엇일까요?</h2>
+                    <div class="sc-author">
+                        <strong>작성:</strong> 해아림한의원 제주점 권혜인 대표원장<br>
+                        <strong>진료 분야:</strong> 이명 · 어지럼증 · 자율신경 증상 · 불면 · 불안<br>
+                        <strong>작성일:</strong> 2026년 11월 9일
                     </div>
 
+                    <blockquote class="sc-quote">
+                        "갑자기 한쪽 귀가 먹먹해지고, 전화 통화를 할 때
+                        한쪽 귀로는 상대방 목소리가 잘 들리지 않아요."
+                    </blockquote>
+
+                    <div class="sc-summary">
+                        <strong>돌발성난청은 초기 진단과 치료 시기가 중요한 질환입니다.</strong>
+                        특별한 외부 충격 없이 갑자기 청력이 떨어지고,
+                        귀 먹먹함이나 이명, 어지럼증이 동반될 수 있습니다.
+                        갑작스러운 청력 저하가 발생했다면 한의원 진료보다
+                        먼저 이비인후과에서 청력검사와 필요한 치료를 받으셔야 합니다.
+                        이후에도 이명이나 어지럼증, 수면장애 등이 지속된다면
+                        동반 증상을 함께 살펴볼 수 있습니다.
+                    </div>
+
+                    <h2>01. 돌발성난청이란 무엇인가요?</h2>
+
                     <p>
-                        돌발성난청은 특별한 외부 충격이나 명확한 원인 없이
-                        갑작스럽게 발생하는 감각신경성 청력 저하를 말합니다.
-                        일반적으로 72시간 이내에 발생하며,
-                        한쪽 귀에서 나타나는 경우가 많습니다.
+                        돌발성난청은 특별한 외부 충격이나 뚜렷한 원인 없이
+                        갑작스럽게 청력이 떨어지는 감각신경성 난청입니다.
+                        일반적으로 72시간 이내에 청력 저하가 발생하며,
+                        주로 한쪽 귀에서 나타납니다.
                     </p>
 
-                    <h3>이런 증상이 나타날 수 있습니다.</h3>
-                    <ul class="jc-list">
-                        <li>갑자기 한쪽 귀의 소리가 잘 들리지 않는 증상</li>
-                        <li>귀 안에 물이 들어간 것처럼 먹먹한 느낌</li>
+                    <p>
+                        처음에는 귀에 물이 들어간 것처럼 먹먹하거나,
+                        주변 소리가 멀게 느껴지는 정도로 시작할 수 있습니다.
+                        단순한 귀 막힘이라고 생각하고 지나치기 쉽지만,
+                        실제로는 청력에 변화가 생긴 상황일 수 있습니다.
+                    </p>
+
+                    <h3>대표적으로 나타나는 증상</h3>
+
+                    <ul class="sc-list">
+                        <li>갑자기 한쪽 귀의 소리가 잘 들리지 않는 청력 저하</li>
+                        <li>귀 안에 물이 찬 것처럼 먹먹한 느낌</li>
                         <li>삐-, 윙- 하는 소리가 들리는 이명</li>
-                        <li>주변이 빙빙 도는 듯한 어지럼증</li>
-                        <li>몸의 균형을 잡기 어렵거나 불안정한 느낌</li>
-                    </ul>
-
-                    <div class="jc-highlight">
-                        <strong>돌발성난청의 원인은?</strong><br>
-                        정확한 원인을 특정하기 어려운 경우가 많습니다.
-                        바이러스 감염, 내이의 혈류 및 순환 문제,
-                        면역학적 요인 등 여러 가능성이 연구되고 있지만
-                        하나의 원인으로 단정할 수는 없습니다.
-                    </div>
-
-                    <p>
-                        따라서 증상만으로 스스로 판단하기보다는
-                        이비인후과에서 순음청력검사 등을 통해
-                        실제 청력 저하 여부와 정도를 확인하는 것이 중요합니다.
-                    </p>
-                </section>
-
-                <!-- 02 -->
-                <section class="jc-section">
-                    <div class="jc-section-head">
-                        <span class="jc-number">02</span>
-                        <h2>돌발성난청은 초기 치료가 중요합니다</h2>
-                    </div>
-
-                    <p>
-                        돌발성난청이 의심된다면 가능한 한 빠르게
-                        이비인후과 진료를 받아야 합니다.
-                        증상이 시작된 시점과 청력 저하 정도를 확인하고,
-                        의료진의 판단에 따라 치료 방향을 결정하게 됩니다.
-                    </p>
-
-                    <div class="jc-step">
-                        <div class="jc-step-label">초기 진단</div>
-                        <p>
-                            순음청력검사 등을 통해 청력 저하의 정도와 양상을 확인합니다.
-                            필요에 따라 추가적인 검사를 시행할 수 있습니다.
-                        </p>
-                    </div>
-                    <div class="jc-step">
-                        <div class="jc-step-label">초기 치료</div>
-                        <p>
-                            의료진은 발병 후 2주 이내의 초기 치료로
-                            스테로이드 치료 등을 고려할 수 있습니다.
-                            환자의 상태와 위험 요인에 따라 치료 방법이 달라집니다.
-                        </p>
-                    </div>
-                    <div class="jc-step">
-                        <div class="jc-step-label">추가 치료 검토</div>
-                        <p>
-                            초기 치료 이후에도 청력 회복이 충분하지 않다면
-                            발병 후 2~6주 사이 고실 내 스테로이드 주사 등
-                            구제치료를 검토할 수 있습니다.
-                        </p>
-                    </div>
-
-                    <div class="jc-highlight">
-                        치료 시기뿐 아니라 초기 청력 손실의 정도,
-                        어지럼증 동반 여부 등도 회복 경과에 영향을 줄 수 있습니다.
-                        정기적인 청력검사와 이비인후과 추적관찰이 필요합니다.
-                    </div>
-
-                    <p>
-                        특히 한의학적 치료를 먼저 시도하느라
-                        이비인후과 진료와 표준치료가 늦어져서는 안 됩니다.
-                    </p>
-                </section>
-
-                <!-- 03 -->
-                <section class="jc-section">
-                    <div class="jc-section-head">
-                        <span class="jc-number">03</span>
-                        <h2>스테로이드 치료 후에도 청력이 회복되지 않는다면?</h2>
-                    </div>
-
-                    <p>
-                        초기 치료를 받았음에도 청력이 충분히 회복되지 않는 경우가 있습니다.
-                        이때는 단순히 청력이 좋아졌는지 여부만 확인하기보다
-                        현재 남아 있는 증상과 일상생활의 불편함을 함께 살펴보는 것이 좋습니다.
-                    </p>
-
-                    <h3>확인해 볼 사항</h3>
-                    <ul class="jc-list">
-                        <li>청력검사 결과에서 실제로 얼마나 회복되었는지</li>
-                        <li>저주파 또는 고주파 영역 중 어느 부분의 청력이 저하되어 있는지</li>
-                        <li>귀 먹먹함이나 이명이 계속되는지</li>
-                        <li>어지럼증이나 균형감각의 불편함이 남아 있는지</li>
-                        <li>수면장애, 불안감, 피로감 등이 동반되는지</li>
+                        <li>주변이 빙글빙글 도는 듯한 어지럼증</li>
+                        <li>몸의 균형을 잡기 어렵거나 중심이 흔들리는 느낌</li>
                     </ul>
 
                     <p>
-                        발병 후 시간이 상당히 지난 경우에는 급성기와 관리 목표가 달라질 수 있습니다.
-                        반복적인 청력검사로 경과를 확인하고,
-                        필요하다면 보청기나 청각재활 등도 상담할 수 있습니다.
+                        돌발성난청의 원인은 아직 명확하게 밝혀지지 않은 경우가 많습니다.
+                        바이러스 감염, 내이의 혈액순환 변화, 면역학적 요인 등이
+                        관련 가능성으로 연구되고 있지만, 한 가지 원인으로
+                        단정하기는 어렵습니다.
                     </p>
 
-                    <div class="jc-highlight">
-                        청력 수치의 회복과 이명·어지럼증으로 인한 불편감의 개선은
-                        서로 구분해서 살펴볼 필요가 있습니다.
+                    <div class="sc-alert">
+                        <strong>갑자기 청력이 떨어졌다면 시간을 지체하지 마세요.</strong><br>
+                        돌발성난청이 의심되면 가능한 한 당일 이비인후과 진료를 받고
+                        청력검사를 통해 상태를 확인하는 것이 중요합니다.
                     </div>
-                </section>
 
-                <!-- 04 -->
-                <section class="jc-section">
-                    <div class="jc-section-head">
-                        <span class="jc-number">04</span>
-                        <h2>돌발성난청 이후 이명·어지럼증과 자율신경 기능</h2>
+                    <h2>02. 돌발성난청은 왜 초기 치료가 중요한가요?</h2>
+
+                    <p>
+                        돌발성난청은 치료를 시작하는 시기가 중요합니다.
+                        갑작스러운 청력 저하가 나타났다면 가능한 한 빠르게
+                        이비인후과를 방문해 순음청력검사 등 필요한 검사를 받아야 합니다.
+                    </p>
+
+                    <p>
+                        일반적으로 급성기 치료에는 스테로이드 치료가 고려됩니다.
+                        발병 후 2주 이내 치료를 시작하는 것이 중요하며,
+                        환자의 상태와 검사 결과에 따라 고실 내 스테로이드 주사나
+                        고압산소치료 등을 함께 검토하기도 합니다.
+                    </p>
+
+                    <p>
+                        초기 치료 후에도 청력 회복이 충분하지 않다면
+                        발병 후 2~6주 사이에 고실 내 스테로이드 주사와 같은
+                        구제치료를 고려할 수 있습니다.
+                        구체적인 치료 방법은 이비인후과 전문의가 판단합니다.
+                    </p>
+
+                    <div class="sc-table-wrap">
+                        <table class="sc-table">
+                            <thead>
+                                <tr>
+                                    <th>구분</th>
+                                    <th>확인 및 치료 방향</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>초기 발생</strong></td>
+                                    <td>가능한 한 빠른 이비인후과 진료와 청력검사</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>초기 치료</strong></td>
+                                    <td>전문의 판단에 따른 스테로이드 치료 등</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>회복이 부족한 경우</strong></td>
+                                    <td>청력검사 결과에 따라 추가 치료 및 구제치료 검토</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>치료 이후</strong></td>
+                                    <td>청력 변화 확인 및 이명·어지럼증 등 동반 증상 관리</td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
 
                     <p>
-                        돌발성난청 이후에는 청력 저하뿐 아니라
-                        이명, 어지럼증, 불면, 불안감 등이 함께 나타나기도 합니다.
-                        특히 이명이 지속되면 잠들기 어렵거나
-                        일상생활에서 소리에 더욱 예민해질 수 있습니다.
+                        치료 시기뿐 아니라 처음 청력이 얼마나 떨어졌는지,
+                        어지럼증이 동반되었는지 등도 회복 경과에 영향을 줄 수 있습니다.
+                    </p>
+
+                    <div class="sc-note">
+                        한의학적 치료를 먼저 시도하느라 급성기 이비인후과 진료나
+                        표준치료를 늦추어서는 안 됩니다.
+                    </div>
+
+                    <h2>03. 스테로이드 치료에도 청력이 충분히 회복되지 않았다면?</h2>
+
+                    <p>
+                        돌발성난청 치료를 받았지만 청력이 기대만큼 회복되지 않거나,
+                        귀 먹먹함과 이명이 계속 남아 불편함을 겪는 분들도 있습니다.
+                    </p>
+
+                    <p>
+                        이때는 단순히 청력이 좋아졌는지만 확인하기보다
+                        현재 어떤 불편함이 남아 있는지를 구체적으로 살펴볼 필요가 있습니다.
+                    </p>
+
+                    <h3>함께 확인하면 좋은 사항</h3>
+
+                    <ul class="sc-list">
+                        <li>최근 청력검사에서 실제 회복 정도가 어느 정도인지</li>
+                        <li>저주파와 고주파 청력에 차이가 있는지</li>
+                        <li>이명이나 귀 먹먹함이 계속되는지</li>
+                        <li>어지럼증이나 균형감각 저하가 남아 있는지</li>
+                        <li>수면장애, 불안, 피로감이 동반되는지</li>
+                    </ul>
+
+                    <p>
+                        청력 회복이 충분하지 않은 경우에는 정기적인 청력검사를 통해
+                        변화를 확인하고, 필요에 따라 청각재활이나 보청기 사용 등을
+                        검토할 수 있습니다.
+                    </p>
+
+                    <p>
+                        청력 자체의 회복과 이명이나 어지럼증으로 인한 불편감은
+                        구분해서 접근하는 것이 좋습니다.
+                    </p>
+
+                    <h2>04. 돌발성난청 이후 이명·어지럼증과 자율신경 기능</h2>
+
+                    <p>
+                        돌발성난청을 경험한 뒤에는 청력 저하 외에도
+                        이명, 어지럼증, 불면, 불안 등의 불편함이 함께 나타날 수 있습니다.
+                    </p>
+
+                    <p>
+                        특히 이명이 지속되면 조용한 환경에서도 귀에서 들리는 소리에
+                        신경이 쓰이고, 잠들기 어려워지거나 일상생활과 업무에
+                        집중하기 어려워질 수 있습니다.
+                    </p>
+
+                    <p>
+                        이 과정에서 스트레스와 수면 부족이 반복되면
+                        우리 몸의 자율신경 반응에도 영향을 줄 수 있습니다.
                     </p>
 
                     <h3>자율신경계는 어떤 역할을 할까요?</h3>
+
                     <p>
                         자율신경계는 심박수, 혈압, 소화, 체온 조절 등
                         우리가 의식하지 않아도 이루어지는 신체 기능을 조절합니다.
                     </p>
+
                     <p>
-                        스트레스가 지속되거나 수면이 부족하면
-                        자율신경계의 반응에도 영향을 줄 수 있습니다.
-                        긴장과 각성 상태가 높아지면 기존에 있던 이명에
+                        스트레스가 지속되거나 잠을 충분히 자지 못하면
+                        몸이 긴장하고 각성된 상태가 이어질 수 있습니다.
+                        이러한 상태에서는 기존에 있던 이명이나 불편한 신체 감각에
                         더욱 예민하게 반응할 수도 있습니다.
                     </p>
 
-                    <div class="jc-highlight">
-                        다만 자율신경 기능의 이상이 돌발성난청의 직접적인 원인이라고
-                        단정할 수는 없습니다.
-                        자율신경검사 역시 청각신경의 손상 정도나
+                    <div class="sc-note">
+                        다만 자율신경 기능 이상이 돌발성난청의 직접적인 원인이라고
+                        단정할 수는 없습니다. 자율신경검사 역시 청각신경의 상태나
                         청력 회복 가능성을 직접 판단하는 검사는 아닙니다.
+                        동반되는 전신 증상을 살펴보는 보조적인 평가로 이해해야 합니다.
                     </div>
 
-                    <p>
-                        이명과 어지럼증, 수면 문제 등이 함께 나타나는 경우에는
-                        이러한 동반 증상을 살펴보는 보조적인 평가로
-                        활용할 수 있습니다.
-                    </p>
-                </section>
-
-                <!-- 05 -->
-                <section class="jc-section">
-                    <div class="jc-section-head">
-                        <span class="jc-number">05</span>
-                        <h2>제주에서 돌발성난청 이후 한의학 진료를 찾는다면</h2>
-                    </div>
+                    <h2>05. 제주에서 돌발성난청 이후 한의학 진료를 찾는다면?</h2>
 
                     <p>
                         돌발성난청 이후 청력 저하와 함께 이명, 어지럼증,
-                        수면 문제 등 여러 불편함이 이어진다면
-                        현재의 증상과 전반적인 몸 상태를 함께 살펴볼 수 있습니다.
+                        수면장애나 긴장감 등이 지속된다면 현재의 불편함을
+                        종합적으로 살펴보는 것도 도움이 될 수 있습니다.
                     </p>
 
                     <p>
                         해아림한의원 제주점에서는 기존 이비인후과 검사 결과와
-                        치료 경과를 먼저 확인하고, 환자에게 필요한 범위에서
-                        다음과 같은 항목을 보조적으로 살펴볼 수 있습니다.
+                        치료 경과를 먼저 확인하고, 환자에게 남아 있는 증상과
+                        전반적인 신체 상태를 살펴 진료 방향을 고려합니다.
                     </p>
 
-                    <h3>① 기존 검사 및 치료 경과</h3>
-                    <p>
-                        청력검사 결과와 이비인후과 진료 내용,
-                        치료 이후의 변화 등을 확인합니다.
-                        기존 검사 자료가 있다면 진료 시 함께 가져오시면 좋습니다.
-                    </p>
+                    <h3>필요에 따라 살펴보는 항목</h3>
 
-                    <h3>② HRV 심박변이도 검사</h3>
-                    <p>
-                        심박변이도(HRV)는 심장 박동 간격의 변화를 분석하는 검사입니다.
-                        자율신경 조절과 관련된 생리적 정보를 참고하는 데 활용할 수 있습니다.
-                        다만 청력 상태를 직접 측정하거나 돌발성난청을 진단하는 검사는 아닙니다.
-                    </p>
-
-                    <h3>③ EEG 32채널 뉴로닉스 검사</h3>
-                    <p>
-                        뇌파를 측정해 뇌의 전기적 활동과 관련된 정보를 살펴보는 검사입니다.
-                        환자의 증상과 진료 목적에 따라 참고할 수 있으며,
-                        돌발성난청의 진단이나 청력 회복 가능성을 직접 예측하는 검사는 아닙니다.
-                    </p>
-
-                    <h3>④ 한의학적 진찰</h3>
-                    <p>
-                        맥진, 설진, 복진 등을 비롯해 수면, 소화, 피로,
-                        긴장감, 체온감각 등 전신적인 상태를 살펴봅니다.
-                        한의학적 관점에서 기혈허약, 간울, 담음 등의
-                        변증 가능성을 함께 검토할 수 있습니다.
-                    </p>
-                </section>
-
-                <!-- 06 -->
-                <section class="jc-section">
-                    <div class="jc-section-head">
-                        <span class="jc-number">06</span>
-                        <h2>한의학적 치료는 어떻게 접근할까요?</h2>
+                    <div class="sc-table-wrap">
+                        <table class="sc-table">
+                            <thead>
+                                <tr>
+                                    <th>평가 항목</th>
+                                    <th>살펴보는 내용</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>청력검사 결과</strong></td>
+                                    <td>이비인후과 검사 결과와 기존 치료 경과 확인</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>HRV 검사</strong></td>
+                                    <td>심박변이도를 통해 자율신경 조절과 관련된 생리 정보 확인</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>EEG 32채널</strong></td>
+                                    <td>필요한 경우 뇌파 관련 정보를 보조적으로 확인</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>한의학적 진찰</strong></td>
+                                    <td>맥진·설진·복진 및 수면, 소화, 피로, 긴장 상태 확인</td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
+
+                    <p>
+                        한의학적으로는 환자의 증상과 전신 상태를 살펴
+                        기혈허약, 간울, 담음 등의 변증 가능성을 고려할 수 있습니다.
+                        이는 한의학적 진찰을 통한 평가이며,
+                        청력검사나 이비인후과 진단을 대신하지 않습니다.
+                    </p>
+
+                    <h2>06. 한의학적 치료는 어떻게 접근하나요?</h2>
 
                     <p>
                         돌발성난청의 급성기에는 이비인후과의 표준치료가 우선입니다.
-                        한의학적 치료는 이를 대신하는 방법이 아니라,
-                        환자의 상태에 따라 동반 증상과 전반적인 건강 상태를 살펴보는
-                        보조적인 접근으로 고려할 수 있습니다.
+                        한의학적 치료는 급성기 표준치료를 대체하는 방법이 아니며,
+                        이후 동반 증상과 전신 상태를 고려해 보조적으로 접근할 수 있습니다.
                     </p>
 
-                    <h3>환자 상태에 따른 치료 고려</h3>
-                    <ul class="jc-list">
-                        <li><strong>침 치료 :</strong> 긴장과 불편감 등 환자의 상태를 고려한 치료</li>
-                        <li><strong>맞춤 한약 :</strong> 수면, 소화, 피로 등 전신 상태와 한의학적 변증을 고려한 처방</li>
-                        <li><strong>약침 치료 :</strong> 환자의 상태와 적응증을 고려해 선택적으로 검토</li>
+                    <p>
+                        해아림한의원 제주점에서는 환자의 상태와 불편한 증상에 따라
+                        다음과 같은 한의학적 치료를 고려할 수 있습니다.
+                    </p>
+
+                    <ul class="sc-list">
+                        <li><strong>침 치료:</strong> 환자의 전반적인 긴장 상태와 증상을 고려</li>
+                        <li><strong>맞춤 한약:</strong> 수면, 소화, 피로 등 전신 상태를 고려한 처방</li>
+                        <li><strong>약침 치료:</strong> 환자 상태와 적응증을 확인한 후 선택적으로 고려</li>
                     </ul>
 
                     <p>
-                        치료 방법과 목표는 모든 환자에게 동일하지 않습니다.
-                        증상의 양상과 기존 치료 경과, 건강 상태를 종합해
-                        개인별로 접근하는 것이 중요합니다.
+                        침이나 한약이 돌발성난청으로 인한 청력을 회복시킨다는
+                        근거는 아직 충분하지 않습니다.
+                        따라서 기존 이비인후과 치료와 정기적인 청력검사를
+                        계속 병행하는 것이 중요합니다.
                     </p>
 
-                    <div class="jc-warning">
-                        <strong>치료에 대한 안내</strong>
-                        침, 한약, 약침 등이 돌발성난청으로 인한 청력을 회복시킨다는
-                        임상적 근거는 아직 충분하지 않습니다.
-                        따라서 이비인후과의 표준치료를 대체할 수 없으며,
-                        정기적인 청력검사와 전문의의 추적관찰을 병행해야 합니다.
-                    </div>
-                </section>
-
-                <!-- 07 -->
-                <section class="jc-section">
-                    <div class="jc-section-head">
-                        <span class="jc-number">07</span>
-                        <h2>청력 회복이 더딜 때 일상에서 관리할 점</h2>
-                    </div>
+                    <h2>07. 청력 회복이 더딜 때 일상에서 관리할 점</h2>
 
                     <p>
-                        청력 회복이 더디면 대화할 때 상대방의 말을 놓치거나
-                        이명 때문에 잠들기 어려워지는 등
-                        일상생활에서 다양한 불편함이 생길 수 있습니다.
+                        청력 회복이 늦어지면 말소리를 구분하기 어렵거나
+                        이명 때문에 잠을 설치는 등 일상생활에서도 어려움이 생길 수 있습니다.
                     </p>
 
-                    <h3>일상에서 함께 살펴볼 관리 항목</h3>
-                    <ul class="jc-list">
-                        <li>정기적으로 청력검사를 받고 치료 경과 확인하기</li>
-                        <li>잔여 청력 저하가 있다면 청각재활이나 보청기 상담하기</li>
-                        <li>이명으로 수면이 방해된다면 수면 환경과 생활 습관 점검하기</li>
-                        <li>과도한 소음 노출을 피하고 귀를 보호하기</li>
-                        <li>지속적인 어지럼증이 있다면 전정기능 평가 및 재활 상담하기</li>
-                        <li>불안과 스트레스가 심해진다면 적절한 상담과 관리 병행하기</li>
+                    <p>
+                        이럴 때는 청력 수치뿐 아니라 실제 생활에서 겪는 불편함을
+                        함께 살펴보는 것이 중요합니다.
+                    </p>
+
+                    <ul class="sc-list">
+                        <li>정기적으로 청력검사를 받고 변화 확인하기</li>
+                        <li>필요하다면 청각재활이나 보청기 상담받기</li>
+                        <li>이명으로 인한 수면 방해와 스트레스 관리하기</li>
+                        <li>지속되는 어지럼증은 전정기능 평가와 재활 고려하기</li>
+                        <li>충분한 수면과 규칙적인 생활 리듬 유지하기</li>
                     </ul>
 
                     <p>
-                        청력 수치만큼 중요한 것은 환자가 실제 생활에서 느끼는 불편함입니다.
-                        청각 기능의 변화와 함께 수면, 집중력, 대인관계 등
-                        일상생활의 적응 상태도 꾸준히 살펴보는 것이 좋습니다.
+                        회복 과정에서는 청력검사 결과뿐 아니라
+                        소리를 듣고 대화하는 일상생활의 적응 정도와
+                        불편함이 얼마나 줄어들었는지도 중요하게 살펴야 합니다.
                     </p>
-                </section>
 
-                <!-- 08 -->
-                <section class="jc-section">
-                    <div class="jc-section-head">
-                        <span class="jc-number">08</span>
-                        <h2>해아림한의원 제주점 권혜인 대표원장입니다</h2>
-                    </div>
+                    <h2>자주 묻는 질문</h2>
 
-                    <div class="jc-doctor">
-                        <small>HAEARIM KOREAN MEDICINE CLINIC · JEJU</small>
-                        <h2>환자 한 분 한 분의 불편함을 살피겠습니다.</h2>
+                    <details class="sc-faq">
+                        <summary>귀가 갑자기 먹먹해졌는데 며칠 지켜봐도 될까요?</summary>
+                        <div class="sc-faq-answer">
+                            갑작스러운 청력 저하는 돌발성난청의 신호일 수 있습니다.
+                            단순한 귀 먹먹함으로 생각하고 기다리기보다 가능한 한
+                            당일 이비인후과에서 청력검사를 받는 것이 좋습니다.
+                        </div>
+                    </details>
+
+                    <details class="sc-faq">
+                        <summary>돌발성난청 치료 후에도 이명이 남을 수 있나요?</summary>
+                        <div class="sc-faq-answer">
+                            네. 청력 회복 정도와 별개로 이명이 지속되는 경우가 있습니다.
+                            이비인후과에서 청력 상태를 확인하고, 이명으로 인한
+                            수면이나 일상생활의 불편함도 함께 살펴보는 것이 좋습니다.
+                        </div>
+                    </details>
+
+                    <details class="sc-faq">
+                        <summary>스테로이드 치료를 받았는데도 청력이 회복되지 않으면 어떻게 하나요?</summary>
+                        <div class="sc-faq-answer">
+                            치료 후 청력검사 결과를 확인하고 이비인후과 전문의와
+                            추가 치료 가능성을 상담해야 합니다. 발병 시기와
+                            기존 치료 경과에 따라 추가 치료나 청각재활 등을
+                            검토할 수 있습니다.
+                        </div>
+                    </details>
+
+                    <details class="sc-faq">
+                        <summary>자율신경검사로 돌발성난청을 진단할 수 있나요?</summary>
+                        <div class="sc-faq-answer">
+                            아닙니다. 자율신경검사는 돌발성난청이나 청력 저하를
+                            진단하는 검사가 아닙니다. 청력 상태는 이비인후과의
+                            청력검사 등을 통해 확인해야 하며, 자율신경검사는
+                            동반된 전신 증상을 살펴보는 보조적인 평가입니다.
+                        </div>
+                    </details>
+
+                    <details class="sc-faq">
+                        <summary>한의원 치료만으로 돌발성난청을 치료할 수 있나요?</summary>
+                        <div class="sc-faq-answer">
+                            돌발성난청의 급성기에는 이비인후과 표준치료가 우선입니다.
+                            한의학적 치료는 이를 대체할 수 없으며,
+                            이후 동반되는 이명이나 어지럼증, 수면 문제 등을
+                            고려해 보조적으로 접근할 수 있습니다.
+                        </div>
+                    </details>
+
+                    <!-- 원장 안내 -->
+                    <section class="sc-doctor">
+                        <h3>해아림한의원 제주점 권혜인 대표원장</h3>
                         <p>
-                            돌발성난청 이후에는 청력검사 결과만으로 설명하기 어려운
-                            여러 불편함이 남을 수 있습니다.<br><br>
-
-                            이명과 어지럼증, 수면 문제, 긴장감 등
-                            환자분이 실제로 느끼는 증상과 생활의 변화를 함께 살펴보는 것도
-                            중요하다고 생각합니다.<br><br>
-
-                            해아림한의원 제주점은 기존의 의학적 검사와 치료 경과를
-                            존중하면서, 동반되는 불편함과 전반적인 몸 상태를 살펴
-                            환자분에게 필요한 관리 방향을 함께 고민하겠습니다.
+                            돌발성난청을 경험한 뒤에는 청력 저하뿐 아니라
+                            이명, 어지럼증, 불면, 긴장감 등 여러 불편함이
+                            함께 나타나기도 합니다.
                         </p>
-                        <p style="margin-top:22px;color:#2486a7;font-weight:800;">
-                            해아림한의원 제주점<br>
-                            권혜인 대표원장
+                        <p>
+                            진료에서는 환자분의 기존 청력검사 결과와 치료 경과,
+                            현재 가장 불편한 증상, 일상생활의 변화를 함께 살펴봅니다.
                         </p>
+                        <p>
+                            의학적 치료를 놓치지 않으면서 동반되는 불편함을
+                            함께 살펴보고, 환자분에게 필요한 관리 방향을
+                            찾을 수 있도록 노력하겠습니다.
+                        </p>
+                        <p><strong>해아림한의원 제주점 대표원장 권혜인</strong></p>
+                    </section>
+
+                    <!-- 관련 안내 -->
+                    <div class="sc-related">
+                        <h3>해아림한의원 제주점 진료 안내</h3>
+                        <p>
+                            이명 · 어지럼증 · 자율신경 증상 · 불면증 · 불안장애
+                        </p>
+                        <a href="/index.html#contact">진료시간 및 오시는 길 확인하기 →</a>
                     </div>
-                </section>
 
-                <!-- CTA -->
-                <div class="jc-bottom">
-                    <h2>귀의 불편함, 혼자 고민하지 마세요.</h2>
-                    <p>
-                        이명 · 어지럼증 · 수면 문제 등<br>
-                        현재 느끼는 불편함과 관리 방향을 함께 살펴보겠습니다.
+                    <p class="sc-disclaimer">
+                        본 칼럼은 건강 정보 제공을 목적으로 작성되었으며,
+                        개인의 증상과 상태에 따라 진단 및 치료 방법은 달라질 수 있습니다.
+                        갑작스러운 청력 저하가 발생한 경우 지체하지 말고
+                        이비인후과 진료를 받으시기 바랍니다.
+                        모든 치료에는 개인차와 부작용 가능성이 있으므로
+                        의료진과 충분히 상담하시기 바랍니다.
                     </p>
-                    <a class="jc-button" href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener noreferrer">
-                        카카오톡 상담하기
+
+                    <a class="sc-back" href="/column/index.html">
+                        ← 칼럼 목록으로 돌아가기
                     </a>
-                </div>
 
-                <div class="jc-disclaimer">
-                    ※ 본 콘텐츠는 건강 정보 제공을 위한 것으로 개인의 진단이나 치료를 대신하지 않습니다.
-                    갑작스러운 청력 저하가 발생하면 지체하지 말고 이비인후과 진료를 받으시기 바랍니다.
-                    치료 방법과 예후는 개인의 상태에 따라 달라질 수 있습니다.
-                </div>
-
+                </article>
             </div>
         </section>
-    </main>
+    </div>
+</main>
+
 
     <!-- ==================== HEALIM NATIONWIDE NETWORK & COLLAPSIBLE SITEMAP ==================== -->
     <section class="bg-[#F8FAFC] py-14 sm:py-20 border-t border-slate-200/70">
@@ -1529,7 +1528,7 @@
         data-cf-beacon='{"version":"2024.11.0","token":"d07c388263ed47ef9fe03b4126715eb0","r":1}'
         crossorigin="anonymous"></script>
 		
-	
+    <script src="/common/menu.js"></script>
 
 </body>
 <!-- ==================== JAVASCRIPT LOGIC ==================== -->
