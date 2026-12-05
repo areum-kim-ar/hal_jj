@@ -2045,7 +2045,8 @@
           class="group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-soft hover:shadow-soft-lg hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between cursor-pointer"
           title="${item.title}">
           <div>
-            <div class="relative aspect-[16/10] bg-white overflow-hidden">
+            <!--
+            <div class="relative aspect-[16/10] bg-slate-100 overflow-hidden">
               <img src="${item.image}" alt="${item.title}"
                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=640&q=80';"
                 class="w-full h-full object-contain transition-transform duration-500" loading="lazy">
@@ -2064,7 +2065,37 @@
                 <span class="text-white/80 text-[11px] drop-shadow-sm font-medium">${item.date}</span>
               </div>
             </div>
+ -->
+            <div class="relative aspect-[16/10] bg-slate-100 overflow-hidden">
+ 
+    <!-- 1. 배경 이미지: 확대 및 흐림 처리 -->
+    <img src="${item.image}"
+        alt=""
+        aria-hidden="true"
+        onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=640&q=80';"
+        class="absolute inset-0 w-full h-full object-cover blur-md scale-110 opacity-50">
 
+    <!-- 2. 메인 이미지: 원본 전체 표시 -->
+    <img src="${item.image}" alt="${item.title}"
+        onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=640&q=80';"
+        class="relative z-10 w-full h-full object-contain transition-transform duration-500"
+        loading="lazy">
+
+    <!-- 3. 기존 하단 그라데이션 유지 -->
+    <div class="absolute inset-0 z-20 bg-gradient-to-t from-black/75 via-black/5 to-transparent pointer-events-none"></div>
+
+    <div class="absolute top-3 left-3 flex flex-wrap gap-1.5 z-30">
+    </div>
+
+    <div class="absolute top-3 right-3 z-30">
+    </div>
+
+    <!-- 4. 날짜 표시 -->
+    <div class="absolute bottom-3 left-3 right-3 z-30 text-white text-xs flex items-center justify-between">
+        <span class="text-white/80 text-[11px] drop-shadow-sm font-medium">${item.date}</span>
+    </div>
+
+</div>
             <div class="p-6">
               <h4 class="font-extrabold text-toss-black text-[15px] sm:text-base leading-snug group-hover:text-teal-700 transition line-clamp-2 mb-3">
                 ${item.title}
