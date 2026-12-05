@@ -1967,7 +1967,7 @@
                 date: "2026.11.29",
                 summary: "아이의 틱 증상이 가볍고 일상생활에 어려움이 없다면 경과를 관찰하는 것도 적절한 선택입니다. 하지만 새로운 틱 증상이 나타나거나 아이가 신체적·정서적 불편함을 경험하고 있다면 전문적인 평가를 받아보는 것이 좋습니다.",
                 url: "/column/tic_jeju.html",
-                image: "/column/img/tic_jeju3.png"
+                image: "/column/img/tic_jeju2.png"
             },
             {
                 id: 3,
@@ -2010,9 +2010,9 @@
 
             if (!grid) return;
 
-            let displayList = [];
+            let displayColumnList = [];
             if (currentColumnViewMode === 1) {
-                displayList = COLUMN_ARTICLES.slice(0, 6);
+                displayColumnList = COLUMN_ARTICLES.slice(0, 6);
                 if (rangeText) rangeText.textContent = '1~6편';
                 if (pageIndicator) pageIndicator.textContent = '1 / 2 페이지';
                 if (page1Btn) page1Btn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-extrabold transition-all duration-200 bg-teal-700 text-white shadow-soft-sm flex items-center gap-1';
@@ -2021,7 +2021,7 @@
                 if (toggleMoreIcon) toggleMoreIcon.setAttribute('data-lucide', 'chevron-down');
                 if (toggleMoreBtn) toggleMoreBtn.className = 'px-4 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 font-bold text-xs transition border border-teal-200/80 flex items-center gap-1.5 shadow-soft-sm';
             } else if (currentColumnViewMode === 2) {
-                displayList = COLUMN_ARTICLES.slice(6, 10);
+                displayColumnList = COLUMN_ARTICLES.slice(6, 10);
                 if (rangeText) rangeText.textContent = '7~10편';
                 if (pageIndicator) pageIndicator.textContent = '2 / 2 페이지';
                 if (page1Btn) page1Btn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all duration-200 text-slate-600 hover:text-toss-black flex items-center gap-1';
@@ -2030,7 +2030,7 @@
                 if (toggleMoreIcon) toggleMoreIcon.setAttribute('data-lucide', 'chevrons-down');
                 if (toggleMoreBtn) toggleMoreBtn.className = 'px-4 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 font-bold text-xs transition border border-teal-200/80 flex items-center gap-1.5 shadow-soft-sm';
             } else if (currentColumnViewMode === 'all') {
-                displayList = COLUMN_ARTICLES;
+                displayColumnList = COLUMN_ARTICLES;
                 if (rangeText) rangeText.textContent = '전체 10편 모두';
                 if (pageIndicator) pageIndicator.textContent = '1-2 / 2 (전체)';
                 if (page1Btn) page1Btn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all duration-200 text-slate-600 hover:text-toss-black flex items-center gap-1';
@@ -2040,7 +2040,7 @@
                 if (toggleMoreBtn) toggleMoreBtn.className = 'px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition border border-slate-300 flex items-center gap-1.5 shadow-soft-sm';
             }
 
-            grid.innerHTML = displayList.map(item => `
+            grid.innerHTML = displayColumnList.map(item => `
         <a href="${item.url}" target="_blank" rel="noopener noreferrer"
           class="group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-soft hover:shadow-soft-lg hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between cursor-pointer"
           title="${item.title}">
@@ -2049,7 +2049,7 @@
               <img src="${item.image}" alt="${item.title}"
                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=640&q=80';"
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/5 to-transparent"></div>
               
               <div class="absolute top-3 left-3 flex flex-wrap gap-1.5 z-10">
                 
