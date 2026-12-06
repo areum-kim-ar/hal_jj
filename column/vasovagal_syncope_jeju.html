@@ -1,0 +1,1711 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="application-name" content="해아림한의원 제주점">
+    <meta name="msapplication-tooltip" content="해아림한의원 제주점">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>해아림한의원 제주점 | 자율신경·틱·ADHD·불면·공황 클리닉</title>
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="제주 해아림한의원·자율신경실조증·틱·ADHD·불안·불면 등 성인 및 소아청소년 진료·권혜인 대표원장 진료">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="keywords"
+        content="해아림,해아림한의원,해아림한의원제주점,한의원,제주점,제주,진료,공황장애,틱,불안,불면,수면장애,한의학,권혜인,대표원장,원장,치료사례,사상체질과,침구과,한방내과,한방부인과,한방소아과,한방신경정신과,소아틱,해아림한의원,제주">
+
+    <meta property="og:image" content="http://www.healimjeju.com/img/jeju_mainbg.PNG">
+    <meta property="og:title" content="제주 미주신경성실신 증상과 치료 | 해아림한의원 제주점" />
+    <meta property="og:description" content="갑자기 어지럽고 눈앞이 캄캄해진다면? 미주신경성실신의 전조증상 5가지와 발생 원인, 검사 및 한의학적 치료와 생활관리 방법을 알아봅니다." />
+    <meta property="og:url" content="https://www.healimjeju.com/column/tic_jeju.html" />
+    <meta property="og:type" content="article" />
+
+    <!-- Pretendard Font -->
+    <link rel="canonical" href="https://www.healimjeju.com/">
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: [
+                            'Pretendard',
+                            '-apple-system',
+                            'BlinkMacSystemFont',
+                            'system-ui',
+                            'Roboto',
+                            'sans-serif'
+                        ],
+                    },
+
+                    letterSpacing: {
+                        tighter: '-0.03em',
+                        tight: '-0.02em',
+                        normal: '-0.01em',
+                    },
+
+                    colors: {
+                        teal: {
+                            100: '#EEF8FB',
+                            200: '#B9E2EE',
+                            300: '#91D1E2',
+                            600: '#3AA8CC',
+                            700: '#2397C1',
+                            800: '#207FA3',
+                            900: '#1B6685',
+                        },
+                        toss: {
+                            black: '#0B1120',
+                            card: '#FFFFFF',
+
+                            // 기본 배경
+                            bg: '#F8FCFB',
+
+                            // 연한 민트 배경
+                            subtle: '#EEF8F6',
+
+                            // 제주점 기본 컬러
+                            primary: '#2397C1',
+
+                            // 보조 민트
+                            accent: '#0D9488',
+
+                            // 아주 연한 민트
+                            tealLight: '#F1FAF9',
+
+                            kakao: '#FEE500',
+                            naver: '#03C75A'
+                        }
+                    },
+
+                    boxShadow: {
+                        'soft-sm':
+                            '0 2px 8px -2px rgba(11, 17, 32, 0.04), 0 1px 4px -1px rgba(11, 17, 32, 0.02)',
+
+                        'soft':
+                            '0 12px 32px -4px rgba(11, 17, 32, 0.05), 0 4px 12px -2px rgba(11, 17, 32, 0.02)',
+
+                        'soft-lg':
+                            '0 24px 48px -8px rgba(11, 17, 32, 0.08), 0 8px 24px -4px rgba(11, 17, 32, 0.03)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Pretendard', sans-serif;
+            word-break: keep-all;
+            letter-spacing: -0.02em;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .naver-custom-pin {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #03C75A;
+            color: white;
+            border: 3px solid white;
+            border-radius: 50%;
+            box-shadow: 0 8px 24px rgba(3, 199, 90, 0.4);
+            font-weight: 900;
+        }
+
+        .naver-custom-pin::after {
+            content: '';
+            position: absolute;
+            bottom: -7px;
+            border-width: 7px 6px 0;
+            border-style: solid;
+            border-color: #03C75A transparent transparent;
+            display: block;
+            width: 0;
+        }
+
+        /* Marquee Animation for PC */
+        @keyframes regionalMarquee {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .animate-regional-marquee {
+            display: flex;
+            width: max-content;
+            animation: regionalMarquee 32s linear infinite;
+        }
+
+        .regional-marquee-wrapper:hover .animate-regional-marquee {
+            animation-play-state: paused;
+        }
+
+        /* Hide scrollbar for mobile swipe */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <style>
+        :root {
+            --sage: #2F5D50;
+            --sage-dark: #1F3F36;
+            --sage-light: #417364;
+            --sage2: #EAF3EF;
+            --sage-tint: #F2F7F4;
+            --sage-border: #ADC4BA;
+            --ink: #26332E;
+            --ink-light: #3D4D47;
+            --muted: #68736E;
+            --line: #DDE6E1;
+            --line-light: #EDF2EE;
+            --cream: #FAF8F3;
+            --cream-light: #FCFBF7;
+            --white: #FFFFFF;
+            --accent-gold: #B88A3B;
+            --accent-gold-light: #F7F0DF;
+            --heal-primary: var(--sage);
+            --heal-primary-dark: var(--sage-dark);
+            --heal-primary-light: var(--sage-light);
+            --heal-secondary: #4E7C67;
+            --heal-bg: var(--cream);
+            --heal-surface: var(--white);
+            --heal-text-main: var(--ink);
+            --heal-text-muted: var(--muted);
+            --heal-border: var(--line);
+            --heal-shadow-sm: 0 2px 10px rgba(38, 51, 46, 0.04);
+            --heal-shadow-md: 0 8px 24px rgba(38, 51, 46, 0.07);
+            --heal-shadow-lg: 0 16px 36px rgba(38, 51, 46, 0.10)
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            overflow-x: hidden !important;
+            max-width: 100vw !important;
+            width: 100% !important;
+            position: relative;
+            -webkit-text-size-adjust: 100%
+        }
+
+        body {
+            font-family: pretendard, -apple-system, BlinkMacSystemFont, segoe ui, noto sans kr, sans-serif !important;
+            background-color: var(--cream);
+            color: var(--ink);
+            letter-spacing: -.035em;
+            line-height: 1.6;
+            word-break: keep-all;
+            overflow-wrap: break-word
+        }
+
+        img,
+        video,
+        iframe,
+        canvas,
+        svg {
+            max-width: 100%;
+            height: auto
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: pretendard, sans-serif !important;
+            color: var(--ink);
+            letter-spacing: -.04em;
+            word-break: keep-all;
+            text-wrap: balance
+        }
+
+        footer h1,
+        footer h2,
+        footer h3,
+        footer h4,
+        footer h5,
+        footer h6,
+        footer .footer-title,
+        .heal-card-primary h1,
+        .heal-card-primary h2,
+        .heal-card-primary h3,
+        .heal-card-primary h4 {
+            color: #fff !important
+        }
+
+        p {
+            text-wrap: pretty
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 5.5rem
+        }
+
+        [id] {
+            scroll-margin-top: 5.5rem
+        }
+
+        .page-header {
+            background: rgba(255, 255, 255, .96) !important;
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--line) !important;
+            box-shadow: 0 2px 12px rgba(47, 93, 80, 3%);
+            width: 100% !important;
+            max-width: 100vw !important;
+            overflow-x: clip
+        }
+
+        .nav-link {
+            font-weight: 600;
+            color: var(--ink) !important;
+            transition: all .2s ease;
+            font-size: .95rem;
+            letter-spacing: -.03em
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--sage) !important;
+            font-weight: 800
+        }
+
+        .heal-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: .45rem;
+            padding: .35rem .95rem;
+            border-radius: 9999px;
+            background-color: var(--sage2);
+            color: var(--sage);
+            font-size: .8125rem;
+            font-weight: 800;
+            letter-spacing: .04em
+        }
+
+        .lia-hero-box {
+            background: linear-gradient(140deg, #E5F1EB 0%, #F6EFE3 100%);
+            border: 1px solid #d7e4dd;
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            color: var(--ink);
+            box-shadow: var(--heal-shadow-md)
+        }
+
+        @media(min-width:640px) {
+            .lia-hero-box {
+                padding: 3.5rem 3rem
+            }
+        }
+
+        .heal-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 1.85rem;
+            transition: all .22s ease-in-out;
+            box-shadow: var(--heal-shadow-sm)
+        }
+
+        .heal-card:hover {
+            border-color: #2397C1;
+            transform: translateY(-3px);
+            box-shadow: var(--heal-shadow-md)
+        }
+
+        .heal-card-primary {
+            background: var(--sage);
+            color: var(--white);
+            border: none;
+            border-radius: 22px;
+            padding: 2.25rem;
+            box-shadow: 0 12px 32px rgba(47, 93, 80, .22)
+        }
+
+        .heal-card-primary h1,
+        .heal-card-primary h2,
+        .heal-card-primary h3,
+        .heal-card-primary p {
+            color: var(--white) !important
+        }
+
+        .heal-ico {
+            display: grid;
+            place-items: center;
+            width: 46px;
+            height: 46px;
+            border-radius: 14px;
+            background: var(--sage2);
+            color: var(--sage);
+            font-size: 1.25rem;
+            flex-shrink: 0
+        }
+
+        .heal-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: .5rem;
+            min-height: 48px;
+            padding: 0 1.35rem;
+            border-radius: 13px;
+            font-weight: 800;
+            font-size: .95rem;
+            letter-spacing: -.025em;
+            transition: all .2s ease;
+            cursor: pointer;
+            text-decoration: none !important
+        }
+
+        .heal-btn-primary {
+            background-color: var(--sage);
+            color: var(--white) !important;
+            box-shadow: 0 4px 14px rgba(47, 93, 80, .22)
+        }
+
+        .heal-btn-primary:hover {
+            background-color: var(--sage-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(47, 93, 80, .3)
+        }
+
+        .heal-btn-secondary {
+            background-color: var(--white);
+            color: var(--sage) !important;
+            border: 1px solid var(--sage-border)
+        }
+
+        .heal-btn-secondary:hover {
+            background-color: var(--sage2);
+            border-color: var(--sage);
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-accent {
+            background-color: #2f5d50;
+            color: var(--white) !important;
+            box-shadow: 0 4px 14px rgba(47, 93, 80, .25)
+        }
+
+        .heal-btn-accent:hover {
+            background-color: var(--sage-dark);
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-kakao {
+            background-color: #fee500;
+            color: #191919 !important;
+            font-weight: 800
+        }
+
+        .heal-btn-kakao:hover {
+            background-color: #edd500;
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-naver {
+            background-color: #03c75a;
+            color: var(--white) !important;
+            font-weight: 800
+        }
+
+        .heal-btn-naver:hover {
+            background-color: #02b150;
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-outline {
+            border: 1.5px solid var(--sage-border);
+            color: var(--sage) !important;
+            background: var(--white)
+        }
+
+        .heal-btn-outline:hover {
+            background-color: var(--sage2);
+            color: var(--sage) !important
+        }
+
+        .heal-tag {
+            display: inline-block;
+            padding: .25rem .7rem;
+            border-radius: 9999px;
+            font-size: .8125rem;
+            font-weight: 700;
+            background-color: var(--sage2);
+            color: var(--sage);
+            margin-right: .35rem;
+            margin-bottom: .35rem
+        }
+
+        .heal-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            box-shadow: var(--heal-shadow-sm)
+        }
+
+        .heal-table th {
+            background: var(--sage);
+            color: #fff;
+            padding: .95rem 1rem;
+            font-weight: 700;
+            font-size: .9rem;
+            text-align: center
+        }
+
+        .heal-table td {
+            padding: .95rem 1rem;
+            border-bottom: 1px solid var(--line-light);
+            text-align: center;
+            color: var(--ink)
+        }
+
+        .heal-table tr:last-child td {
+            border-bottom: none
+        }
+
+        .heal-table tr:hover td {
+            background-color: var(--sage-tint)
+        }
+
+        .heal-floating-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, .97);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 -4px 24px rgba(38, 51, 46, 8%);
+            z-index: 999;
+            padding: .75rem 1rem;
+            padding-bottom: calc(.75rem + env(safe-area-inset-bottom, 0px));
+            border-top: 1px solid var(--line)
+        }
+
+        .heal-floating-container {
+            max-width: 1050px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: .75rem
+        }
+
+        .page-body {
+            padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px))
+        }
+
+        .heal-step-number {
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 12px;
+            background-color: var(--sage);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.125rem;
+            font-weight: 800;
+            flex-shrink: 0
+        }
+
+        @media(max-width:640px) {
+            .lia-hero-box {
+                padding: 1.5rem 1.15rem;
+                border-radius: 18px
+            }
+
+            .heal-card {
+                padding: 1.25rem 1rem;
+                border-radius: 16px
+            }
+
+            .heal-card-primary {
+                padding: 1.5rem 1.15rem;
+                border-radius: 18px
+            }
+
+            .heal-btn {
+                min-height: 44px;
+                padding: 0 1rem;
+                font-size: .875rem
+            }
+
+            .heal-table {
+                font-size: .8125rem
+            }
+
+            #floating-location-btn {
+                display: none !important
+            }
+
+            .heal-floating-container {
+                flex-wrap: nowrap;
+                gap: .35rem
+            }
+
+            .heal-floating-bar {
+                padding: .45rem .5rem;
+                padding-bottom: calc(.45rem + env(safe-area-inset-bottom, 0px))
+            }
+
+            .heal-floating-bar .heal-btn {
+                min-height: 40px;
+                padding: 0 .35rem;
+                font-size: .8125rem;
+                gap: .25rem
+            }
+        }
+
+        @media(max-width:768px) {
+            .page-body {
+                padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px))
+            }
+        }
+    </style>
+	
+	<style>
+		/* 제주점 칼럼 영역 전용 스타일 */
+		#jeju-column-section{--jc-green:#2397C1;--jc-green-dark:#16779C;--jc-green-soft:#EAF6FA;--jc-ink:#0B1120;--jc-muted:#526273;--jc-line:#DCE8EC;--jc-cream:#F8FCFB;width:100%;padding:76px 0 88px;background:linear-gradient(180deg,#F8FCFB 0%,#EEF8F6 100%);color:var(--jc-ink);font-family:inherit}
+		#jeju-column-section *{box-sizing:border-box}
+		#jeju-column-section .jeju-column-inner{width:min(1120px,calc(100% - 40px));margin:0 auto}
+		#jeju-column-section .jeju-column-heading{text-align:center;margin:0 auto 56px}
+		#jeju-column-section .jeju-column-eyebrow{display:block;color:#2397C1;font-size:11px;font-weight:800;letter-spacing:.16em;margin-bottom:9px}
+		#jeju-column-section .jeju-column-heading h2{font-size:clamp(28px,4vw,40px);font-weight:850;line-height:1.2;margin:0;color:var(--jc-ink)}
+		#jeju-column-section .jeju-column-heading p{margin:13px 0 0;color:var(--jc-muted);font-size:15px}
+		#jeju-column-section .jeju-column-section-title{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
+		#jeju-column-section .jeju-column-section-title h2{font-size:25px;line-height:1.25;font-weight:850;margin:0;color:var(--jc-ink)}
+		#jeju-column-section .jeju-column-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+		#jeju-column-section .jeju-column-feature{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#fff;border:1px solid var(--jc-line);border-radius:22px;box-shadow:0 8px 26px rgba(11,17,32,.055);transition:transform .2s ease,box-shadow .2s ease}
+		#jeju-column-section .jeju-column-feature:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,17,32,.10)}
+		#jeju-column-section .jeju-column-feature-image{display:block;aspect-ratio:16/9;overflow:hidden;background:#EEF8F6}
+		#jeju-column-section .jeju-column-feature-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+		#jeju-column-section .jeju-column-feature:hover .jeju-column-feature-image img{transform:scale(1.035)}
+		#jeju-column-section .jeju-column-feature-content{padding:24px 25px 25px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+		#jeju-column-section .jeju-column-tag{display:inline-flex;padding:6px 11px;border-radius:999px;background:var(--jc-green-soft);color:var(--jc-green);font-size:12px;font-weight:800}
+		#jeju-column-section .jeju-column-feature h3{font-size:20px;line-height:1.45;font-weight:850;margin:14px 0 9px;color:var(--jc-ink)}
+		#jeju-column-section .jeju-column-feature h3 a{color:inherit;text-decoration:none}
+		#jeju-column-section .jeju-column-feature h3 a:hover{color:var(--jc-green)}
+		#jeju-column-section .jeju-column-feature-content>p{font-size:14px;line-height:1.75;color:var(--jc-muted);margin:0 0 18px}
+		#jeju-column-section .jeju-column-read{margin-top:auto;display:inline-flex;align-items:center;gap:8px;color:var(--jc-green);font-size:14px;font-weight:850;text-decoration:none}
+		#jeju-column-section .jeju-column-read:hover{color:var(--jc-green-dark)}
+		#jeju-column-section .jeju-column-board{margin-top:78px;padding:38px;background:#fff;border:1px solid var(--jc-line);border-radius:24px;box-shadow:0 8px 26px rgba(38,51,46,.045)}
+		#jeju-column-section .jeju-column-total{font-size:13px;color:var(--jc-muted);white-space:nowrap}
+		#jeju-column-section .jeju-column-total strong{font-size:18px;color:var(--jc-green)}
+		#jeju-column-section .jeju-column-tools{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin:0 0 20px}
+		#jeju-column-section .jeju-column-categories{display:flex;flex-wrap:wrap;gap:8px}
+		#jeju-column-section .jeju-column-categories button{appearance:none;border:1px solid var(--jc-line);background:#fff;color:#526273;border-radius:999px;padding:9px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:all .18s}
+		#jeju-column-section .jeju-column-categories button:hover{border-color:#2397C1;color:var(--jc-green)}
+		#jeju-column-section .jeju-column-categories button.is-active{background:var(--jc-green);border-color:var(--jc-green);color:#fff}
+		#jeju-column-section .jeju-column-search{display:flex;align-items:center;gap:8px;flex:0 0 230px;max-width:100%;height:42px;padding:0 13px;border:1px solid var(--jc-line);border-radius:12px;background:#fff;color:#718096}
+		#jeju-column-section .jeju-column-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--jc-ink);font:inherit;font-size:13px;font-weight:500}
+		#jeju-column-section .jeju-column-table-wrap{width:100%;overflow-x:auto}
+		#jeju-column-section .jeju-column-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px}
+		#jeju-column-section .jeju-column-table th{padding:14px 12px;background:#EEF8F6;color:#36566A;font-size:12px;font-weight:850;text-align:center;border-top:1px solid var(--jc-line);border-bottom:1px solid var(--jc-line)}
+		#jeju-column-section .jeju-column-table td{padding:15px 12px;border-bottom:1px solid #E7F0F3;color:#526273;text-align:center;vertical-align:middle}
+		#jeju-column-section .jeju-column-table tbody tr:hover td{background:#F8FCFB}
+		#jeju-column-section .jeju-column-table .jeju-col-no{width:72px}
+		#jeju-column-section .jeju-column-table .jeju-col-cat{width:180px}
+		#jeju-column-section .jeju-column-table .jeju-col-date{width:112px}
+		#jeju-column-section .jeju-column-table .jeju-title-cell{text-align:left}
+		#jeju-column-section .jeju-column-table .jeju-title-cell a{display:block;color:var(--jc-ink);font-weight:750;text-decoration:none;line-height:1.5}
+		#jeju-column-section .jeju-column-table .jeju-title-cell a:hover{color:var(--jc-green);text-decoration:underline;text-underline-offset:3px}
+		#jeju-column-section .jeju-column-table .jeju-cat-badge{display:inline-block;padding:5px 9px;border-radius:7px;background:#EAF6FA;color:#16779C;font-size:11px;font-weight:750;white-space:nowrap}
+		#jeju-column-section .jeju-column-empty{text-align:center;color:var(--jc-muted);padding:35px 10px}
+		#jeju-column-section .jeju-column-pagination{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin:25px 0 0}
+		#jeju-column-section .jeju-column-pagination button{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--jc-line);border-radius:9px;background:#fff;color:#526273;font-size:13px;font-weight:750;cursor:pointer}
+		#jeju-column-section .jeju-column-pagination button.is-active{background:var(--jc-green);border-color:var(--jc-green);color:#fff}
+		#jeju-column-section .jeju-column-pagination button:disabled{opacity:.35;cursor:default}
+		#jeju-column-section .jeju-column-source-note{margin:18px 0 0;text-align:center;color:#718096;font-size:11px}
+		@media(max-width:800px){
+		 #jeju-column-section{padding:56px 0 68px}
+		 #jeju-column-section .jeju-column-inner{width:min(100% - 30px,620px)}
+		 #jeju-column-section .jeju-column-feature-grid{gap:15px}
+		 #jeju-column-section .jeju-column-feature-content{padding:19px}
+		 #jeju-column-section .jeju-column-feature h3{font-size:18px}
+		 #jeju-column-section .jeju-column-board{margin-top:58px;padding:25px 20px;border-radius:20px}
+		 #jeju-column-section .jeju-column-tools{flex-direction:column}
+		 #jeju-column-section .jeju-column-search{flex:0 0 42px;width:100%}
+		}
+		@media(max-width:560px){
+		 #jeju-column-section .jeju-column-feature-grid{grid-template-columns:1fr;gap:16px}
+		 #jeju-column-section .jeju-column-feature{border-radius:18px}
+		 #jeju-column-section .jeju-column-feature-image{aspect-ratio:16/9}
+		 #jeju-column-section .jeju-column-feature-content{padding:18px}
+		 #jeju-column-section .jeju-column-feature h3{font-size:18px}
+		 #jeju-column-section .jeju-column-board{padding:22px 13px;margin-top:48px}
+		 #jeju-column-section .jeju-column-section-title h2{font-size:22px}
+		 #jeju-column-section .jeju-column-table{font-size:12px;min-width:570px}
+		 #jeju-column-section .jeju-column-table th,#jeju-column-section .jeju-column-table td{padding:12px 9px}
+		 #jeju-column-section .jeju-column-table .jeju-col-no{width:48px}
+		 #jeju-column-section .jeju-column-table .jeju-col-cat{width:142px}
+		 #jeju-column-section .jeju-column-table .jeju-col-date{width:92px}
+		 #jeju-column-section .jeju-column-table .jeju-title-cell a{font-size:12px}
+		}
+		@media(prefers-reduced-motion:reduce){
+		 #jeju-column-section *,#jeju-column-section *::before,#jeju-column-section *::after{scroll-behavior:auto!important;transition:none!important}
+		}
+	</style>
+  
+<style>
+/* 제주점  칼럼 전용 */
+#jeju-sub-column {
+    --sc-primary: #2397C1;
+    --sc-deep: #16779C;
+    --sc-soft: #EAF6FA;
+    --sc-ink: #0B1120;
+    --sc-muted: #526273;
+    --sc-line: #DCE8EC;
+    background: #F8FCFB;
+    color: var(--sc-ink);
+    font-family: 'Pretendard', sans-serif;
+    padding-bottom: 80px;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+#jeju-sub-column * { box-sizing: border-box; }
+#jeju-sub-column a { color: var(--sc-deep); }
+#jeju-sub-column .sc-inner {
+    width: min(100% - 40px, 900px);
+    margin: 0 auto;
+}
+#jeju-sub-column .sc-page-head {
+    padding: 55px 0 42px;
+    background: linear-gradient(135deg,#F1FAFC 0%,#EAF6F6 100%);
+    border-bottom: 1px solid var(--sc-line);
+}
+#jeju-sub-column .sc-crumb {
+    color: #718096;
+    font-size: 13px;
+    margin: 0 0 24px;
+}
+#jeju-sub-column .sc-crumb a {
+    text-decoration: none;
+    color: #718096;
+}
+#jeju-sub-column .sc-category {
+    display: inline-flex;
+    padding: 7px 13px;
+    border-radius: 999px;
+    background: #DDF1F7;
+    color: var(--sc-deep);
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 17px;
+}
+#jeju-sub-column h1 {
+    margin: 0;
+    color: var(--sc-ink);
+    font-size: clamp(27px,4.5vw,42px);
+    line-height: 1.35;
+    letter-spacing: -.045em;
+    font-weight: 850;
+}
+#jeju-sub-column .sc-subtitle {
+    margin: 18px 0 0;
+    color: var(--sc-muted);
+    font-size: 17px;
+    line-height: 1.7;
+}
+#jeju-sub-column .sc-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin-top: 24px;
+    color: #718096;
+    font-size: 13px;
+}
+#jeju-sub-column .sc-article-wrap {
+    padding: 48px 0 0;
+}
+#jeju-sub-column .sc-article {
+    background: #fff;
+    border: 1px solid var(--sc-line);
+    border-radius: 24px;
+    padding: clamp(22px,5vw,54px);
+    box-shadow: 0 12px 34px rgba(11,17,32,.045);
+}
+#jeju-sub-column .sc-author {
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: #F5F9FA;
+    color: var(--sc-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+#jeju-sub-column .sc-author strong { color: var(--sc-ink); }
+#jeju-sub-column .sc-summary {
+    padding: 25px 27px;
+    margin: 28px 0 38px;
+    border: 1px solid #CDE8F0;
+    border-left: 5px solid var(--sc-primary);
+    border-radius: 16px;
+    background: #F0F9FB;
+    color: #344B59;
+    font-size: 16px;
+    line-height: 1.9;
+}
+#jeju-sub-column .sc-summary strong { color: var(--sc-deep); }
+#jeju-sub-column .sc-article h2 {
+    margin: 48px 0 19px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid var(--sc-line);
+    color: var(--sc-ink);
+    font-size: clamp(22px,3vw,28px);
+    line-height: 1.45;
+    font-weight: 850;
+}
+#jeju-sub-column .sc-article h2:first-of-type { margin-top: 38px; }
+#jeju-sub-column .sc-article h3 {
+    margin: 27px 0 12px;
+    color: var(--sc-deep);
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 800;
+}
+#jeju-sub-column .sc-article p {
+    margin: 0 0 17px;
+    color: #40515D;
+    font-size: 16px;
+    line-height: 1.95;
+}
+#jeju-sub-column .sc-article strong { color: #173D50; }
+#jeju-sub-column .sc-quote {
+    margin: 28px 0;
+    padding: 20px 24px;
+    border-radius: 14px;
+    background: #F5F9FA;
+    color: #40515D;
+    font-size: 17px;
+    line-height: 1.8;
+    font-weight: 650;
+}
+#jeju-sub-column .sc-note {
+    margin: 24px 0;
+    padding: 19px 21px;
+    border-radius: 13px;
+    background: #FFF8EA;
+    border: 1px solid #F1E2C2;
+    color: #665333;
+    font-size: 14px;
+    line-height: 1.85;
+}
+#jeju-sub-column .sc-alert {
+    margin: 25px 0;
+    padding: 21px 23px;
+    border-radius: 14px;
+    background: #FFF4F2;
+    border: 1px solid #F3D6D1;
+    color: #743E36;
+    font-size: 15px;
+    line-height: 1.85;
+}
+#jeju-sub-column .sc-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 24px 0;
+    border: 1px solid var(--sc-line);
+    border-radius: 14px;
+}
+#jeju-sub-column .sc-table {
+    width: 100%;
+    min-width: 540px;
+    border-collapse: collapse;
+    background: #fff;
+    font-size: 14px;
+}
+#jeju-sub-column .sc-table th {
+    padding: 15px 13px;
+    background: #EAF6FA;
+    color: #24566C;
+    font-weight: 800;
+    text-align: center;
+    border-bottom: 1px solid var(--sc-line);
+}
+#jeju-sub-column .sc-table td {
+    padding: 15px 14px;
+    color: #40515D;
+    line-height: 1.7;
+    border-bottom: 1px solid #EAF0F2;
+    vertical-align: top;
+}
+#jeju-sub-column .sc-table tr:last-child td { border-bottom: 0; }
+#jeju-sub-column .sc-list {
+    padding-left: 22px;
+    margin: 18px 0 24px;
+    color: #40515D;
+}
+#jeju-sub-column .sc-list li {
+    padding-left: 4px;
+    margin: 0 0 11px;
+    font-size: 15px;
+    line-height: 1.85;
+}
+#jeju-sub-column .sc-faq {
+    margin: 15px 0;
+    border: 1px solid var(--sc-line);
+    border-radius: 13px;
+    background: #fff;
+    overflow: hidden;
+}
+#jeju-sub-column .sc-faq summary {
+    position: relative;
+    cursor: pointer;
+    list-style: none;
+    padding: 18px 48px 18px 19px;
+    color: var(--sc-ink);
+    font-weight: 800;
+    line-height: 1.6;
+}
+#jeju-sub-column .sc-faq summary::-webkit-details-marker { display:none; }
+#jeju-sub-column .sc-faq summary::after {
+    content: "+";
+    position: absolute;
+    right: 19px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--sc-primary);
+    font-size: 22px;
+}
+#jeju-sub-column .sc-faq[open] summary::after { content: "−"; }
+#jeju-sub-column .sc-faq .sc-faq-answer {
+    padding: 0 19px 19px;
+    color: var(--sc-muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+#jeju-sub-column .sc-doctor {
+    margin-top: 42px;
+    padding: 27px;
+    border-radius: 18px;
+    background: linear-gradient(135deg,#EAF6FA,#F3FAF8);
+    border: 1px solid #D6EAF0;
+}
+#jeju-sub-column .sc-doctor h3 { margin-top: 0; }
+#jeju-sub-column .sc-related {
+    margin-top: 28px;
+    padding: 23px;
+    border: 1px solid var(--sc-line);
+    border-radius: 15px;
+    background: #F8FCFB;
+}
+#jeju-sub-column .sc-related a {
+    display: inline-block;
+    margin: 5px 12px 5px 0;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+#jeju-sub-column .sc-disclaimer {
+    margin-top: 28px !important;
+    padding-top: 18px;
+    border-top: 1px solid var(--sc-line);
+    color: #7B858C !important;
+    font-size: 12px !important;
+}
+#jeju-sub-column .sc-back {
+    display: inline-flex;
+    margin-top: 28px;
+    padding: 12px 19px;
+    border: 1px solid var(--sc-line);
+    border-radius: 11px;
+    color: var(--sc-deep);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+}
+@media(max-width:640px) {
+    #jeju-sub-column .sc-inner { width: calc(100% - 28px); }
+    #jeju-sub-column .sc-page-head { padding: 38px 0 30px; }
+    #jeju-sub-column .sc-subtitle { font-size: 15px; }
+    #jeju-sub-column .sc-article-wrap { padding-top: 24px; }
+    #jeju-sub-column .sc-article { padding: 22px 17px; border-radius: 17px; }
+    #jeju-sub-column .sc-article p { font-size: 15px; }
+    #jeju-sub-column .sc-summary { padding: 19px; font-size: 15px; }
+    #jeju-sub-column .sc-doctor { padding: 21px 18px; }
+}
+</style>
+
+</head>
+
+<body class="bg-toss-bg text-slate-900 antialiased selection:bg-teal-600 selection:text-white">
+
+    <!-- ==================== HEADER / NAV ==================== -->
+    <div id="common-header"></div>
+
+    
+    
+
+<main class="pt-20">
+    <div id="jeju-sub-column">
+
+        <!-- 칼럼 제목 -->
+        <section class="sc-page-head">
+            <div class="sc-inner">
+                <p class="sc-crumb">
+                    <a href="/">홈</a> &gt;
+                    <a href="/column/index.html">칼럼</a> &gt;
+                    제주 미주신경성실신
+                </p>
+
+                <span class="sc-category">자율신경 · 미주신경성실신 · 어지럼증</span>
+
+                <h1>제주 미주신경성실신,<br>갑자기 어지럽고 눈앞이 캄캄해진다면 자율신경계를 살펴보세요</h1>
+
+                <p class="sc-subtitle">
+                    갑자기 식은땀이 나고 눈앞이 캄캄해지면서 쓰러질 것 같은 느낌.
+                    미주신경성실신의 전조증상과 발생 원인,
+                    검사 및 한의학적 치료 접근까지 살펴봅니다.
+                </p>
+
+                <div class="sc-meta">
+                    <span>해아림한의원 제주점</span>
+                    <span>권혜인 대표원장</span>
+                    <span>작성일 2026.12.04</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 본문 -->
+        <section class="sc-article-wrap">
+            <div class="sc-inner">
+                <article class="sc-article">
+
+                    <div class="sc-author">
+                        <strong>작성:</strong> 해아림한의원 제주점 권혜인 대표원장<br>
+                        <strong>진료 분야:</strong> 자율신경 증상 · 어지럼증 · 실신 · 불면 · 불안<br>
+                        <strong>작성일:</strong> 2026년 12월 4일
+                    </div>
+
+                    <blockquote class="sc-quote">
+                        "오랫동안 서 있거나 사람이 많은 공간에 있을 때
+                        갑자기 식은땀이 나고 눈앞이 캄캄해져요.
+                        속이 메스껍고 온몸에 힘이 빠지면서 쓰러질 것 같아요."
+                    </blockquote>
+
+                    <div class="sc-summary">
+                        <strong>미주신경성실신은 특정 자극에 대한 신경계의 반사 반응으로
+                        혈압이 떨어지거나 심장박동이 느려지면서 일시적으로 의식을 잃는 현상입니다.</strong>
+                        오랜 시간 서 있거나 긴장, 통증, 더운 환경 등에서 발생할 수 있습니다.
+                        대부분 빠르게 의식을 회복하지만 반복된다면 실신의 원인을 정확하게
+                        확인하고 다른 심장질환이나 혈압 관련 문제와 감별하는 것이 중요합니다.
+                    </div>
+
+                    <h2>01. 미주신경성실신이란?</h2>
+
+                    <p>
+                        미주신경성실신(Vasovagal Syncope)은 특정 자극에 대한
+                        신경계의 반사 반응으로 혈압이 갑자기 떨어지거나
+                        심장박동이 느려지면서 뇌로 공급되는 혈류량이 감소하여
+                        일시적으로 의식을 잃는 질환입니다.
+                    </p>
+
+                    <p>
+                        신경매개성 실신의 대표적인 유형으로,
+                        비교적 흔하게 나타나는 실신 원인 중 하나입니다.
+                        오랜 시간 서 있는 상황이나 극심한 긴장, 통증,
+                        더운 환경 등에서 발생할 수 있습니다.
+                    </p>
+
+                    <p>
+                        대부분은 의식을 빠르게 회복하지만 반복적으로 발생할 경우
+                        넘어지면서 다칠 위험이 있습니다.
+                        다시 쓰러질지도 모른다는 불안감으로 외출이나
+                        일상생활에 어려움을 겪기도 합니다.
+                    </p>
+
+                    <div class="sc-note">
+                        미주신경성실신은 단순히 체력이 약하거나 빈혈이 있어서
+                        발생하는 것으로 단정할 수 없습니다.
+                        반복되는 실신이 있다면 원인을 확인하기 위한
+                        의학적 평가가 우선되어야 합니다.
+                    </div>
+
+                    <h2>02. 미주신경성실신의 대표적인 전조증상 5가지</h2>
+
+                    <p>
+                        미주신경성실신은 의식을 잃기 전 몸에서 여러 가지
+                        신호를 보내는 경우가 많습니다.
+                        이러한 전조증상을 미리 알아두면 넘어지면서 발생하는
+                        부상을 예방하는 데 도움이 됩니다.
+                    </p>
+
+                    <figure style="margin:28px 0;">
+                        <img
+                            src="https://blog.kakaocdn.net/dna/lbM7O/dJMcaaOC4Tm/AAAAAAAAAAAAAAAAAAAAAJhvGKwRMmXbmEK52rkHg8YbT2fakA3kgfkJuSDThALU/img.png?allow_ip=&allow_referer=&credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&signature=omBQ1HObx6u1kKTqGCJ4Ib16dJ8%3D"
+                            alt="미주신경성실신의 대표적인 전조증상 5가지"
+                            style="width:100%;height:auto;border-radius:16px;"
+                            loading="lazy">
+                        <figcaption style="margin-top:9px;text-align:center;font-size:12px;color:#87939B;">
+                            미주신경성실신에서 나타날 수 있는 다양한 전조증상
+                        </figcaption>
+                    </figure>
+
+                    <h3>① 갑작스러운 어지럼증</h3>
+
+                    <p>
+                        머리가 멍해지고 몸이 휘청거리거나
+                        중심을 잡기 어려워집니다.
+                        주변이 빙빙 도는 듯한 느낌보다는
+                        정신이 아득해지는 듯한 어지럼증이 나타나기도 합니다.
+                    </p>
+
+                    <h3>② 눈앞이 캄캄해지는 증상</h3>
+
+                    <p>
+                        시야가 흐려지거나 좁아지면서 주변이 어둡게 느껴집니다.
+                        심한 경우 눈앞이 까맣게 변하면서
+                        주변 상황을 제대로 인식하기 어려워집니다.
+                    </p>
+
+                    <h3>③ 식은땀과 안면창백</h3>
+
+                    <p>
+                        갑자기 식은땀이 흐르고 얼굴이 하얗게 변할 수 있습니다.
+                        손발이 차가워지거나 온몸에 힘이 빠지는 증상이
+                        함께 나타나기도 합니다.
+                    </p>
+
+                    <h3>④ 메스꺼움과 구역감</h3>
+
+                    <p>
+                        속이 울렁거리거나 토할 것 같은 느낌이 나타납니다.
+                        복부가 불편하거나 갑자기 배변하고 싶은 느낌이
+                        동반되는 경우도 있습니다.
+                    </p>
+
+                    <h3>⑤ 전신 무력감</h3>
+
+                    <p>
+                        다리에 힘이 풀리고 서 있기 어려워집니다.
+                        이러한 증상이 심해지면 순간적으로 의식을 잃고
+                        쓰러질 수 있습니다.
+                    </p>
+
+                    <div class="sc-alert">
+                        <strong>전조증상이 나타나면 억지로 참지 마세요.</strong><br>
+                        즉시 안전한 곳에 누워 다리를 올려주는 것이 좋습니다.
+                        눕기 어렵다면 바로 앉아 넘어지지 않도록 해야 합니다.
+                        운전 중이거나 높은 곳에 있는 경우에는 즉시 위험한 행동을 멈추고
+                        안전을 확보해야 합니다.
+                    </div>
+
+                    <h2>03. 미주신경성실신이 발생하는 원인</h2>
+
+                    <p>
+                        미주신경성실신은 다양한 신체적·정서적 자극에 의해
+                        유발될 수 있습니다.
+                        특히 혈압 조절과 심장박동에 영향을 주는 반사 반응이
+                        발생하면서 뇌로 공급되는 혈류가 일시적으로 감소합니다.
+                    </p>
+
+                    <figure style="margin:28px 0;">
+                        <img
+                            src="https://blog.kakaocdn.net/dna/d1fOe0/dJMcacSVj5M/AAAAAAAAAAAAAAAAAAAAAANgZT2WuRGl7uLhrNP4-XVfrSK2ILxo-Pl1TuFyVSSo/img.png?allow_ip=&allow_referer=&credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&signature=0I6K61DZsUz2oGKO29DtVDPbDZo%3D"
+                            alt="미주신경성실신을 유발할 수 있는 다양한 상황"
+                            style="width:100%;height:auto;border-radius:16px;"
+                            loading="lazy">
+                        <figcaption style="margin-top:9px;text-align:center;font-size:12px;color:#87939B;">
+                            생활환경과 신체 상태에 따라 달라질 수 있는 실신 유발 요인
+                        </figcaption>
+                    </figure>
+
+                    <h3>대표적인 유발 요인</h3>
+
+                    <ul class="sc-list">
+                        <li>장시간 서 있는 상황</li>
+                        <li>덥고 사람이 많은 밀폐된 공간</li>
+                        <li>과도한 긴장과 심리적 스트레스</li>
+                        <li>수면 부족과 심한 피로</li>
+                        <li>공복 상태 및 탈수</li>
+                        <li>갑작스럽고 심한 통증</li>
+                        <li>채혈이나 주사, 혈액을 보는 상황</li>
+                    </ul>
+
+                    <p>
+                        특히 수면이 부족하거나 식사를 거르고
+                        수분 섭취가 충분하지 않은 상태에서는
+                        실신이 발생하기 쉬워질 수 있습니다.
+                    </p>
+
+                    <p>
+                        증상이 발생한 상황뿐 아니라 평소 수면 상태,
+                        식습관, 소화 기능, 스트레스 정도 등을
+                        종합적으로 살펴보는 것이 필요합니다.
+                    </p>
+
+                    <h2>04. 미주신경성실신과 자율신경계의 관계</h2>
+
+                    <p>
+                        우리 몸에는 심장박동, 혈압, 호흡, 소화,
+                        체온 등을 조절하는 자율신경계가 존재합니다.
+                        자율신경계는 우리가 의식적으로 조절하기 어려운
+                        여러 신체 기능을 관리합니다.
+                    </p>
+
+                    <p>
+                        자율신경계는 크게 교감신경과 부교감신경으로 나뉩니다.
+                    </p>
+
+                    <div class="sc-table-wrap">
+                        <table class="sc-table">
+                            <thead>
+                                <tr>
+                                    <th>구분</th>
+                                    <th>주요 기능</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>교감신경</strong></td>
+                                    <td>
+                                        심장박동 및 혈압 조절<br>
+                                        긴장과 위기 상황에 대한 반응<br>
+                                        신체 활동에 필요한 에너지 동원
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>부교감신경</strong></td>
+                                    <td>
+                                        심장박동을 느리게 조절<br>
+                                        신체의 휴식과 회복<br>
+                                        소화 기능 활성화
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p>
+                        미주신경은 부교감신경계의 주요 신경 중 하나입니다.
+                        미주신경성실신은 특정 자극에 의해 혈관을 수축시키는
+                        교감신경 반응이 감소하거나 부교감신경 반응이 증가하면서
+                        발생할 수 있습니다.
+                    </p>
+
+                    <p>
+                        이로 인해 혈관이 확장되고 혈압이 떨어지거나
+                        심장박동이 느려지면서 뇌로 공급되는 혈류가
+                        일시적으로 감소하게 됩니다.
+                    </p>
+
+                    <div class="sc-note">
+                        <strong>미주신경성실신과 자율신경실조증은 같은 의미가 아닙니다.</strong><br>
+                        미주신경성실신이 있다고 해서 반드시 만성적인
+                        자율신경실조증이 있는 것은 아닙니다.
+                        평소 어지럼증, 두근거림, 소화불량, 불면증,
+                        만성피로 등이 함께 나타난다면 동반 증상과
+                        신체 상태를 종합적으로 평가하는 것이 좋습니다.
+                    </div>
+
+                    <h2>05. 미주신경성실신의 검사 및 진단</h2>
+
+                    <p>
+                        실신은 미주신경성실신뿐만 아니라 부정맥,
+                        심장질환, 기립성저혈압, 저혈당 등
+                        다양한 원인으로 발생할 수 있습니다.
+                    </p>
+
+                    <p>
+                        따라서 실신이 발생했다면 정확한 감별진단이 우선되어야 합니다.
+                        발생 당시의 상황과 전조증상, 회복 과정 등을
+                        의료진에게 자세히 전달하는 것이 중요합니다.
+                    </p>
+
+                    <h3>일반적으로 시행할 수 있는 검사</h3>
+
+                    <div class="sc-table-wrap">
+                        <table class="sc-table">
+                            <thead>
+                                <tr>
+                                    <th>검사</th>
+                                    <th>확인하는 내용</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>심전도 검사</strong></td>
+                                    <td>심장박동의 리듬과 전기적 활동 확인</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>혈액검사</strong></td>
+                                    <td>빈혈, 혈당, 전해질 등 관련 요인 확인</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>혈압 및 맥박 측정</strong></td>
+                                    <td>자세 변화에 따른 혈압과 맥박의 변화 확인</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>기립경사검사</strong></td>
+                                    <td>자세 변화에 따른 혈압과 심박수 반응 평가</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>심장초음파</strong></td>
+                                    <td>필요한 경우 심장의 구조와 기능 확인</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>활동 심전도</strong></td>
+                                    <td>일상생활 중 심장 리듬 변화 확인</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3>해아림한의원 제주점의 검사 및 진료 접근</h3>
+
+                    <p>
+                        해아림한의원 제주점에서는 미주신경성실신과 함께 나타나는
+                        신체적 불편감을 파악하기 위해 한방문진과
+                        자율신경검사(HRV) 등을 활용할 수 있습니다.
+                    </p>
+
+                    <h3>① 자율신경검사(HRV)</h3>
+
+                    <p>
+                        심박변이도(HRV)를 측정하여 심장박동 간격의 변화를 분석하고
+                        자율신경계 조절과 관련된 생리적 정보를 참고하는 검사입니다.
+                    </p>
+
+                    <h3>② 심층 상담 및 한방문진</h3>
+
+                    <p>
+                        실신 발생 빈도와 전조증상, 유발 상황,
+                        수면, 소화, 체력, 스트레스 상태 등을
+                        종합적으로 확인합니다.
+                    </p>
+
+                    <div class="sc-note">
+                        HRV 검사는 환자의 전반적인 상태를 파악하기 위한
+                        보조적인 검사입니다.
+                        이 검사만으로 미주신경성실신을 확진하거나
+                        심장질환을 배제할 수는 없습니다.
+                        심전도, 기립경사검사 등 필요한 의학적 검사를
+                        함께 고려해야 합니다.
+                    </div>
+
+                    <h2>06. 미주신경성실신의 한방치료</h2>
+
+                    <p>
+                        한의학에서는 어지럼증과 실신에 동반되는 증상을
+                        기혈의 부족, 담음, 심신의 긴장 등
+                        다양한 관점에서 살펴봅니다.
+                    </p>
+
+                    <p>
+                        같은 미주신경성실신이라 하더라도 환자마다
+                        평소 체력과 소화 기능, 수면 상태, 동반 증상이 다르기 때문에
+                        개별적인 진료가 필요합니다.
+                    </p>
+
+                    <h3>① 맞춤 한약치료</h3>
+
+                    <p>
+                        환자의 체질과 신체 상태를 고려하여
+                        피로감, 어지럼증, 소화불량, 수면장애 등
+                        동반 증상의 관리를 목적으로 한약치료를
+                        고려할 수 있습니다.
+                    </p>
+
+                    <h3>② 침 치료</h3>
+
+                    <p>
+                        환자의 상태에 따라 신체적인 긴장과
+                        동반 증상의 완화를 목적으로
+                        침 치료를 시행할 수 있습니다.
+                    </p>
+
+                    <h3>③ 생활습관 및 스트레스 관리</h3>
+
+                    <p>
+                        실신을 유발하는 상황을 파악하고
+                        규칙적인 식사와 수면, 적절한 운동,
+                        충분한 수분 섭취를 통해 일상생활을 관리하도록 돕습니다.
+                    </p>
+
+                    <div class="sc-alert">
+                        <strong>중요한 점은 실신의 원인을 먼저 확인하는 것입니다.</strong><br>
+                        한약이나 침 치료가 미주신경성실신 자체의 재발을
+                        예방한다는 임상적 근거는 아직 충분하지 않습니다.
+                        필요한 의학적 검사와 표준적인 관리가 우선되어야 하며,
+                        한의학적 치료는 환자의 상태와 동반 증상을 고려하여
+                        보조적으로 검토할 수 있습니다.
+                    </div>
+
+                    <h2>07. 미주신경성실신 예방을 위한 생활관리</h2>
+
+                    <p>
+                        미주신경성실신은 평소 생활습관과 유발 상황을
+                        관리하는 것이 중요합니다.
+                        자신의 증상이 어떤 상황에서 발생하는지 파악하고
+                        생활 속에서 위험 요인을 줄이는 것이 도움이 됩니다.
+                    </p>
+
+                    <h3>① 충분한 수분 섭취하기</h3>
+
+                    <p>
+                        탈수가 발생하지 않도록 물을 규칙적으로 마시는 것이 좋습니다.
+                        다만 심장이나 신장 질환 등으로 수분 섭취 제한이 있다면
+                        의료진의 안내를 따라야 합니다.
+                    </p>
+
+                    <h3>② 규칙적인 식사하기</h3>
+
+                    <p>
+                        장시간 공복 상태를 피하고 균형 잡힌 식사를 유지합니다.
+                        식사를 거르거나 무리하게 다이어트하는 습관은
+                        신체 상태에 영향을 줄 수 있습니다.
+                    </p>
+
+                    <h3>③ 충분한 수면 취하기</h3>
+
+                    <p>
+                        수면 부족과 과도한 피로가 누적되지 않도록 합니다.
+                        규칙적인 수면 시간을 유지하고 충분히 휴식하는 것이 좋습니다.
+                    </p>
+
+                    <h3>④ 장시간 서 있는 상황 피하기</h3>
+
+                    <p>
+                        오래 서 있어야 한다면 중간중간 휴식을 취하고
+                        종아리 근육을 움직여 줍니다.
+                        더운 장소나 사람이 많은 밀폐된 공간에서는
+                        무리하게 서 있지 않도록 주의합니다.
+                    </p>
+
+                    <h3>⑤ 규칙적인 운동하기</h3>
+
+                    <p>
+                        걷기와 가벼운 하체 근력운동 등을
+                        자신의 건강 상태에 맞게 시행합니다.
+                        다만 실신 원인이 확인되지 않았거나 운동 중 실신한 경험이 있다면
+                        운동을 시작하기 전에 의료진의 평가를 받아야 합니다.
+                    </p>
+
+                    <h3>⑥ 전조증상이 나타나면 즉시 눕기</h3>
+
+                    <p>
+                        어지럽거나 눈앞이 캄캄해지면 안전한 곳에 누워
+                        다리를 올려주는 것이 좋습니다.
+                        눕기 어렵다면 즉시 앉아 넘어지지 않도록 합니다.
+                    </p>
+
+                    <p>
+                        전조증상이 충분히 느껴지는 경우에는 안전한 자세에서
+                        주먹을 꽉 쥐거나 다리 근육에 힘을 주는 방법도
+                        혈압 유지에 도움이 될 수 있습니다.
+                    </p>
+
+                    <h2>08. 미주신경성실신, 자주 묻는 질문</h2>
+
+                    <details class="sc-faq">
+                        <summary>Q. 미주신경성실신은 위험한 질환인가요?</summary>
+                        <div class="sc-faq-answer">
+                            미주신경성실신 자체는 대체로 예후가 양호한 편입니다.
+                            하지만 실신으로 인한 낙상과 외상 위험이 있으며,
+                            부정맥이나 심장질환 등 다른 원인에 의한 실신과
+                            구분하는 것이 중요합니다.
+                        </div>
+                    </details>
+
+                    <details class="sc-faq">
+                        <summary>Q. 스트레스를 많이 받으면 미주신경성실신이 발생할 수 있나요?</summary>
+                        <div class="sc-faq-answer">
+                            그렇습니다. 심한 긴장과 공포, 정서적 스트레스는
+                            미주신경성실신의 유발 요인이 될 수 있습니다.
+                            다만 모든 실신이 스트레스로 인해 발생하는 것은 아니므로
+                            다른 원인도 함께 확인해야 합니다.
+                        </div>
+                    </details>
+
+                    <details class="sc-faq">
+                        <summary>Q. 병원 검사에서 이상이 없는데 어지럼증이 반복되는 이유는 무엇인가요?</summary>
+                        <div class="sc-faq-answer">
+                            미주신경성실신은 평상시 검사에서 특별한 이상이
+                            나타나지 않는 경우도 있습니다.
+                            증상이 발생한 상황과 전조증상, 혈압 및 심박수 변화 등을
+                            종합적으로 평가해야 합니다.
+                            반복되는 증상은 의료진과 상담하는 것이 좋습니다.
+                        </div>
+                    </details>
+
+                    <details class="sc-faq">
+                        <summary>Q. 한약치료를 받을 수 있나요?</summary>
+                        <div class="sc-faq-answer">
+                            실신의 원인을 확인한 이후 환자의 건강 상태와
+                            동반 증상에 따라 한약치료를 고려할 수 있습니다.
+                            복용 중인 약물과 기저질환을 반드시 확인하고
+                            치료 방향을 결정해야 합니다.
+                            한약치료가 실신 재발을 예방한다는 근거는 충분하지 않습니다.
+                        </div>
+                    </details>
+
+                    <details class="sc-faq">
+                        <summary>Q. 어떤 경우에 응급실에 가야 하나요?</summary>
+                        <div class="sc-faq-answer">
+                            운동 중이나 누워 있는 상태에서 실신하거나
+                            가슴통증, 호흡곤란, 심한 두근거림, 마비 증상이 동반되는 경우에는
+                            즉시 응급진료를 받아야 합니다.
+                            의식이 빠르게 회복되지 않거나 머리를 다친 경우에도
+                            신속한 평가가 필요합니다.
+                        </div>
+                    </details>
+
+                    <h2>반복되는 실신, 몸이 보내는 신호를 살펴보세요</h2>
+
+                    <p>
+                        미주신경성실신이 반복되면 외출이나 대중교통 이용,
+                        직장생활, 학교생활에서도 불안감을 느끼게 됩니다.
+                    </p>
+
+                    <p>
+                        언제 다시 쓰러질지 모른다는 걱정으로 활동량이 줄어들고
+                        일상생활의 범위가 좁아지기도 합니다.
+                    </p>
+
+                    <p>
+                        갑자기 어지럽고 눈앞이 캄캄해지는 증상이 반복된다면
+                        단순한 피로나 체력 저하로 생각하기보다
+                        실신의 원인을 정확하게 확인하는 것이 중요합니다.
+                    </p>
+
+                    <p>
+                        해아림한의원 제주점에서는 자율신경검사와 자세한 상담,
+                        한방문진을 통해 환자분의 신체적·정서적 상태를
+                        종합적으로 살피고 개인별 치료 방향을 모색하고 있습니다.
+                    </p>
+
+                    <!-- 원장 안내 -->
+                    <section class="sc-doctor">
+                        <h3>해아림한의원 제주점 권혜인 대표원장</h3>
+
+                        <p>
+                            미주신경성실신으로 내원하시는 분들은
+                            갑자기 쓰러질 것 같은 두려움 때문에
+                            일상생활에서도 많은 불편함을 경험하곤 합니다.
+                        </p>
+
+                        <p>
+                            오랫동안 서 있는 것이 부담스럽고,
+                            사람이 많은 장소에 가는 것이 두렵거나,
+                            언제 다시 증상이 나타날지 몰라 외출을 망설이기도 합니다.
+                        </p>
+
+                        <p>
+                            저는 이러한 증상을 살펴볼 때 실신이 발생한 상황뿐 아니라
+                            평소 수면과 식사, 소화 기능, 피로도,
+                            긴장 상태 등 전반적인 건강 상태를 함께 확인하는 것이
+                            중요하다고 생각합니다.
+                        </p>
+
+                        <p>
+                            해아림한의원 제주점은 환자 한 분 한 분의 이야기에 귀 기울이며
+                            현재의 불편함과 몸의 상태를 함께 살펴보고,
+                            필요한 치료와 관리 방향을 고민하겠습니다.
+                        </p>
+
+                        <p><strong>해아림한의원 제주점 대표원장 권혜인</strong></p>
+                    </section>
+
+                    <!-- 관련 안내 -->
+                    <div class="sc-related">
+                        <h3>반복되는 어지럼증과 실신, 혼자 고민하지 마세요.</h3>
+                        <p>
+                            미주신경성실신 · 어지럼증 · 두근거림 · 자율신경 증상
+                        </p>
+                        <p>
+                            현재 느끼는 불편함과 건강 상태를 함께 살펴보겠습니다.
+                        </p>
+                        <a href="/index.html#contact">카카오톡 상담 및 진료 안내 확인하기 →</a>
+                    </div>
+
+                    <p class="sc-disclaimer">
+                        본 콘텐츠는 건강 정보 제공을 위한 것으로 개인의 진단이나
+                        치료를 대신하지 않습니다.
+                        실신은 부정맥, 심장질환, 기립성저혈압 등 다양한 원인으로
+                        발생할 수 있으므로 정확한 감별진단이 필요합니다.
+                        운동 중 실신, 가슴통증, 호흡곤란, 심한 두근거림,
+                        의식 회복 지연 등이 발생하면 즉시 응급진료를 받으시기 바랍니다.
+                        치료 방법과 경과는 개인의 상태에 따라 달라질 수 있습니다.
+                    </p>
+
+                    <a class="sc-back" href="/column/index.html">
+                        ← 칼럼 목록으로 돌아가기
+                    </a>
+
+                </article>
+            </div>
+        </section>
+    </div>
+</main>
+
+
+
+    <!-- ==================== HEALIM NATIONWIDE NETWORK & COLLAPSIBLE SITEMAP ==================== -->
+    <section class="bg-[#F8FAFC] py-14 sm:py-20 border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+
+            <!-- 1. Nationwide Network Button (Redesigned without bulky outer box) -->
+            <div class="text-center">
+                <a href="https://healim.com" target="_blank" rel="noopener noreferrer"
+				   class="inline-flex items-center justify-center gap-3 px-8 py-4 sm:px-12 sm:py-5 bg-[#2397C1] hover:bg-[#16779C] text-white font-black text-base sm:text-xl rounded-2xl shadow-soft-lg hover:shadow-soft-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 group border border-[#16779C]/40">
+
+					<span>해아림한의원 전국네트워크 홈페이지 바로가기</span>
+
+					<svg xmlns="http://www.w3.org/2000/svg"
+						 width="24" height="24" viewBox="0 0 24 24"
+						 fill="none" stroke="currentColor"
+						 stroke-width="2" stroke-linecap="round"
+						 stroke-linejoin="round"
+						 aria-hidden="true"
+						 class="lucide lucide-arrow-right w-5 h-5 sm:w-6 sm:h-6 text-[#DDF4FC] group-hover:translate-x-1.5 group-hover:text-white transition-all">
+						<path d="M5 12h14"></path>
+						<path d="m12 5 7 7-7 7"></path>
+					</svg>
+				</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-toss-black text-slate-400 py-16 border-t border-white/10 text-xs">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 space-y-8">
+            <div
+                class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 border-b border-white/10 pb-8">
+
+                <div class="widget inline_widget logo  text_inline" id="logo_w202607074084b39b258ef">
+                    <div class="img_box _img_box" style="position: relative;">
+                        <a class="" href="/"><span class="sr-only">해아림한의원 제주</span>
+                            <img class="normal_logo _front_img" src="/img/jeju_logo_8.png" alt="해아림한의원 제주"
+                                width="263.679245283"
+                                style="max-width: 100%;height: auto; image-rendering: -webkit-optimize-contrast;">
+                            <!--<img class="scroll_logo fixed_transform" src="https://cdn.imweb.me/thumbnail/20260730/e94cbddb0a513.png" alt="해아림한의원 일산" width="263.679245283" style="max-width: 100%;height: auto; image-rendering: -webkit-optimize-contrast;">-->
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <p>상호명: 해아림한의원 제주점 | 대표원장: 권혜인 | 사업자등록번호: 418-90-74776</p>
+                    <p>주소: 제주 제주시 1100로 3324 2층 (노형동 920-14 청원꽃집 2층)</p>
+                    <p>의료기관 등록 및 사업자 정보는 원내 비치 기준을 준수합니다.</p>
+                </div>
+                <div class="md:text-right">
+                    <p>대표전화: <a href="tel:064-805-3338"
+                            class="font-bold text-white hover:text-emerald-400 underline transition">064-805-3338</a>
+                    </p>
+                    <p>진료시간: 월·수·금(야간) 10:00~20:00 / 토·일 10:00~16:00 (화·목·공휴일 휴진)</p>
+                    <p class="mt-2 text-slate-500">© 2026 Healim Korean Medicine Clinic Jeju. All rights reserved.</p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <aside class="fixed right-3 sm:right-5 top-[90%] -translate-y-1/2 z-40 hidden md:flex flex-col gap-2 drop-shadow-xl"
+        aria-label="빠른 바로가기 배너">
+
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+            class="bg-white/90 hover:bg-white backdrop-blur-md rounded-2xl py-2 border border-slate-100 shadow-soft hover:shadow-soft-lg transition-all duration-300 flex flex-col items-center justify-center w-[72px] sm:w-[76px] text-slate-500 hover:text-teal-700 group mt-1"
+            title="맨 위로 가기">
+            <i data-lucide="chevron-up" class="w-4 h-4 group-hover:-translate-y-0.5 transition"></i>
+            <span class="text-[10px] font-extrabold tracking-tighter">TOP</span>
+        </button>
+    </aside>
+
+    <!-- ==================== MOBILE FLOATING QUICK BAR ==================== -->
+    <div
+        class="lg:hidden fixed bottom-0 left-0 right-0 z-40 glass-nav border-t border-slate-200/80 px-4 py-3 flex items-center gap-2.5 shadow-soft-lg">
+        <a href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener noreferrer"
+            class="flex-1 py-3 bg-toss-kakao text-slate-950 rounded-2xl font-bold text-xs flex items-center justify-center gap-1.5 shadow-soft-sm">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                <path
+                    d="M12 3c-5.523 0-10 3.582-10 8 0 2.828 1.83 5.304 4.605 6.696-.201.761-.737 2.766-.845 3.197-.133.535.195.527.41.385.17-.112 2.686-1.83 3.766-2.573.673.098 1.365.15 2.064.15 5.523 0 10-3.582 10-8s-4.477-8-10-8z" />
+            </svg>
+            카톡상담
+        </a>
+        <a href="tel:064-805-3338"
+            class="flex-1 py-3 bg-slate-100 text-slate-800 rounded-2xl font-bold text-xs flex items-center justify-center gap-1.5">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-teal-700"></i>
+            전화상담
+        </a>
+        <a href="https://m.booking.naver.com/booking/13/bizes/1487948?theme=place&lang=ko&area=ple" target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 py-3 bg-toss-naver text-white rounded-2xl font-bold text-xs flex items-center justify-center gap-1.5 shadow-soft">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                <path d="M16.273 12.845L7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727z" />
+            </svg>
+            네이버예약
+        </a>
+    </div>
+
+    <!-- ==================== DISEASE INFOGRAPHIC MODAL ==================== -->
+    <div id="diseaseModal"
+        class="fixed inset-0 z-50 bg-black/60 backdrop-blur-md hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-2xl bg-white rounded-3xl p-6 sm:p-10 shadow-soft-lg my-8">
+            <button onclick="closeDiseaseModal()"
+                class="absolute top-6 right-6 text-slate-400 hover:text-slate-800 p-2 transition">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div id="diseaseModalContent"></div>
+        </div>
+    </div>
+
+    <!-- ==================== YOUTUBE VIDEO MODAL ==================== -->
+    <div id="videoModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="relative w-full max-w-4xl bg-black rounded-3xl overflow-hidden shadow-soft-lg">
+            <button onclick="closeVideoModal()"
+                class="absolute top-4 right-4 z-10 text-white/80 hover:text-white bg-black/50 hover:bg-black/80 p-2 rounded-full transition">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div class="relative pt-[56.25%]">
+                <iframe id="videoIframe" class="absolute inset-0 w-full h-full" src="" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script type="module"
+        src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496"
+        integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ=="
+        data-cf-beacon='{"version":"2024.11.0","token":"d07c388263ed47ef9fe03b4126715eb0","r":1}'
+        crossorigin="anonymous"></script>
+		
+    <script src="/common/menu.js"></script>
+
+</body>
+
+</html>
