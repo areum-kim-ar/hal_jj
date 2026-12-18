@@ -737,7 +737,7 @@
                             <button id="tabNewsBtn" onclick="switchMediaTab('news')"
                                 class="px-4 sm:px-5 py-2.5 rounded-xl text-xs font-bold transition-all duration-200 bg-white text-toss-black shadow-soft-sm flex items-center gap-2">
                                 <i data-lucide="newspaper" class="w-4 h-4 text-teal-700"></i>
-                                <span id="newsTabLabel">언론보도 (11)</span>
+                                <span id="newsTabLabel">언론보도 (12)</span>
                             </button>
                             <button id="tabColumnBtn" onclick="switchMediaTab('column')"
                                 class="px-4 sm:px-5 py-2.5 rounded-xl text-xs font-bold transition-all duration-200 text-slate-600 hover:text-toss-black flex items-center gap-2">
@@ -1716,6 +1716,7 @@
 
         // 7. 신문기사 및 언론 칼럼 데이터 (10선)
         const NEWS_ARTICLES = [
+            {"id":12,"title":"반복되는 어지럼증과 두근거림, 공황장애·자율신경실조증과 구분해 치료해야","press":"보건뉴스","badge":"언론보도","category":"어지럼증 · 공황장애 · 자율신경실조증","date":"2026.12","summary":"주변이 빙빙 돌거나 가슴이 갑자기 뛰는 증상이 반복되면 어떤 원인을 살펴야 할까요? 권혜인 원장이 어지럼증과 두근거림이 나타나는 상황을 살피고 원인에 맞게 치료와 관리를 이어가는 방법을 소개합니다.","url":"https://www.bokuennews.com/news/article.html?no=288186","image":"./img/bokuen-288186.jpg","portrait":true},
             {"id":11,"title":"불면증·불안장애 환자 증가세… 자율신경실조증 의심될 땐 원인부터 찾아야","press":"보건뉴스","badge":"언론보도","category":"불면증 · 불안장애 · 자율신경실조증","date":"2026.11","summary":"잠들기 어렵고 가슴이 두근거릴 때 어떤 점을 살펴야 할까요? 권혜인 원장이 불면과 불안이 서로 영향을 주는 과정과 증상의 원인에 따라 치료 계획이 달라지는 이유를 설명합니다.","url":"https://www.bokuennews.com/news/article.html?no=287139","image":"./img/bokuen-287139.jpg","portrait":true},
             {
                 id: 1,
@@ -1830,7 +1831,7 @@
         ];
 
         document.getElementById('newsTabLabel').textContent = '언론보도 (' + NEWS_ARTICLES.length + ')';
-        let currentNewsViewMode = 'all'; // 1: 1페이지 (1~6번), 2: 2페이지 (7~11번), 'all': 전체 11편
+        let currentNewsViewMode = 'all'; // 1: 1페이지 (1~6번), 2: 2페이지 (7~12번), 'all': 전체 12편
 
         function setNewsPage(page) {
             currentNewsViewMode = page;
@@ -1870,16 +1871,16 @@
                 if (toggleMoreBtn) toggleMoreBtn.className = 'px-4 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 font-bold text-xs transition border border-teal-200/80 flex items-center gap-1.5 shadow-soft-sm';
             } else if (currentNewsViewMode === 2) {
                 displayList = NEWS_ARTICLES.slice(6);
-                if (rangeText) rangeText.textContent = '7~11편';
+                if (rangeText) rangeText.textContent = '7~12편';
                 if (pageIndicator) pageIndicator.textContent = '2 / 2 페이지';
                 if (page1Btn) page1Btn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all duration-200 text-slate-600 hover:text-toss-black flex items-center gap-1';
                 if (page2Btn) page2Btn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-extrabold transition-all duration-200 bg-teal-700 text-white shadow-soft-sm flex items-center gap-1';
-                if (toggleMoreText) toggleMoreText.textContent = '전체 11편 한눈에 보기';
+                if (toggleMoreText) toggleMoreText.textContent = '전체 12편 한눈에 보기';
                 if (toggleMoreIcon) toggleMoreIcon.setAttribute('data-lucide', 'chevrons-down');
                 if (toggleMoreBtn) toggleMoreBtn.className = 'px-4 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 font-bold text-xs transition border border-teal-200/80 flex items-center gap-1.5 shadow-soft-sm';
             } else if (currentNewsViewMode === 'all') {
                 displayList = NEWS_ARTICLES;
-                if (rangeText) rangeText.textContent = '전체 11편 모두';
+                if (rangeText) rangeText.textContent = '전체 12편 모두';
                 if (pageIndicator) pageIndicator.textContent = '1-2 / 2 (전체)';
                 if (page1Btn) page1Btn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all duration-200 text-slate-600 hover:text-toss-black flex items-center gap-1';
                 if (page2Btn) page2Btn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all duration-200 text-slate-600 hover:text-toss-black flex items-center gap-1';
