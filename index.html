@@ -742,7 +742,7 @@
                             <button id="tabColumnBtn" onclick="switchMediaTab('column')"
                                 class="px-4 sm:px-5 py-2.5 rounded-xl text-xs font-bold transition-all duration-200 text-slate-600 hover:text-toss-black flex items-center gap-2">
                                 <i data-lucide="newspaper" class="w-4 h-4 text-teal-700"></i>
-                                <span>칼럼 (3)</span>
+                                <span id="columnTabLabel">칼럼 (4)</span>
                             </button>
                             <!--button id="tabYoutubeBtn" onclick="switchMediaTab('youtube')"
                                 class="px-4 sm:px-5 py-2.5 rounded-xl text-xs font-bold transition-all duration-200 text-slate-600 hover:text-toss-black flex items-center gap-2">
@@ -1945,7 +1945,7 @@
 
         // 8. 칼럼 데이터 (3선)
         const COLUMN_ARTICLES = [
-            {"id":4,"title":"제주 ADHD, 우리 아이가 산만하고 집중하지 못하는 이유는 무엇일까요?","press":"COLUMN","badge":"해아림한의원 제주점","category":"틱 · ADHD","date":"2026.12.18","summary":"좋아하는 블록은 한 시간도 만지는데 숙제는 첫 줄을 넘기기 어렵다면, 어디서 막히는지 살펴보세요. 소아 ADHD의 평가 과정과 가정에서 도울 방법을 안내합니다.","url":"/column/adhd_jeju.html","image":"/img/jeju_doctor3.png"},
+            {"id":4,"title":"제주 ADHD, 우리 아이가 산만하고 집중하지 못하는 이유는 무엇일까요?","press":"COLUMN","badge":"해아림한의원 제주점","category":"틱 · ADHD","date":"2026.12.18","summary":"좋아하는 블록은 한 시간도 만지는데 숙제는 첫 줄을 넘기기 어렵다면, 어디서 막히는지 살펴보세요. 소아 ADHD의 평가 과정과 가정에서 도울 방법을 안내합니다.","url":"/column/adhd_jeju.html","image":"/column/img/adhd_jeju.jpg"},
             {
                 id: 1,
                 title: "제주 돌발성난청 치료, 스테로이드 치료 후에도 청력이 회복되지 않는다면?",
@@ -1981,6 +1981,7 @@
             }
         ];
 
+        document.getElementById('columnTabLabel').textContent = '칼럼 (' + COLUMN_ARTICLES.length + ')';
         let currentColumnViewMode = 'all'; // 1: 1페이지 (1~6번), 2: 2페이지 (7~10번), 'all': 전체 10편
 
         function setColumnPage(page) {
