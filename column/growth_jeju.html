@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="application-name" content="해아림한의원 제주점">
+    <meta name="msapplication-tooltip" content="해아림한의원 제주점">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>우리 아이 키성장에 어떤 한약이 도움되나요? | 제주 소아성장클리닉 · 해아림한의원 제주점</title>
+    <meta name="robots" content="index, follow">
+<meta name="description" content="키가 작고 밥을 적게 먹는 아이에게 성장 한약이 필요할까요? 소아성장클리닉에서 성장곡선을 읽는 법과 한약을 고려하기 전에 확인할 점을 이야기합니다.">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="keywords"
+ content="제주 소아성장클리닉,키성장,성장 한약,성장곡선,저신장,해아림한의원 제주점,권혜인">
+
+<meta property="og:image" content="https://www.healimjeju.com/column/img/growth_jeju.jpg">
+<meta property="og:title" content="우리 아이 키성장에 어떤 한약이 도움되나요?">
+<meta property="og:description" content="키가 작고 밥을 적게 먹는 아이에게 성장 한약이 필요할까요? 소아성장클리닉에서 성장곡선을 읽는 법과 한약을 고려하기 전에 확인할 점을 이야기합니다.">
+<meta property="og:url" content="https://www.healimjeju.com/column/growth_jeju.html">
+    <meta property="og:type" content="article" />
+
+    <!-- Pretendard Font -->
+    <link rel="canonical" href="https://www.healimjeju.com/">
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: [
+                            'Pretendard',
+                            '-apple-system',
+                            'BlinkMacSystemFont',
+                            'system-ui',
+                            'Roboto',
+                            'sans-serif'
+                        ],
+                    },
+
+                    letterSpacing: {
+                        tighter: '-0.03em',
+                        tight: '-0.02em',
+                        normal: '-0.01em',
+                    },
+
+                    colors: {
+                        teal: {
+                            100: '#EEF8FB',
+                            200: '#B9E2EE',
+                            300: '#91D1E2',
+                            600: '#3AA8CC',
+                            700: '#2397C1',
+                            800: '#207FA3',
+                            900: '#1B6685',
+                        },
+                        toss: {
+                            black: '#0B1120',
+                            card: '#FFFFFF',
+
+                            // 기본 배경
+                            bg: '#F8FCFB',
+
+                            // 연한 민트 배경
+                            subtle: '#EEF8F6',
+
+                            // 제주점 기본 컬러
+                            primary: '#2397C1',
+
+                            // 보조 민트
+                            accent: '#0D9488',
+
+                            // 아주 연한 민트
+                            tealLight: '#F1FAF9',
+
+                            kakao: '#FEE500',
+                            naver: '#03C75A'
+                        }
+                    },
+
+                    boxShadow: {
+                        'soft-sm':
+                            '0 2px 8px -2px rgba(11, 17, 32, 0.04), 0 1px 4px -1px rgba(11, 17, 32, 0.02)',
+
+                        'soft':
+                            '0 12px 32px -4px rgba(11, 17, 32, 0.05), 0 4px 12px -2px rgba(11, 17, 32, 0.02)',
+
+                        'soft-lg':
+                            '0 24px 48px -8px rgba(11, 17, 32, 0.08), 0 8px 24px -4px rgba(11, 17, 32, 0.03)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Pretendard', sans-serif;
+            word-break: keep-all;
+            letter-spacing: -0.02em;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .naver-custom-pin {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #03C75A;
+            color: white;
+            border: 3px solid white;
+            border-radius: 50%;
+            box-shadow: 0 8px 24px rgba(3, 199, 90, 0.4);
+            font-weight: 900;
+        }
+
+        .naver-custom-pin::after {
+            content: '';
+            position: absolute;
+            bottom: -7px;
+            border-width: 7px 6px 0;
+            border-style: solid;
+            border-color: #03C75A transparent transparent;
+            display: block;
+            width: 0;
+        }
+
+        /* Marquee Animation for PC */
+        @keyframes regionalMarquee {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .animate-regional-marquee {
+            display: flex;
+            width: max-content;
+            animation: regionalMarquee 32s linear infinite;
+        }
+
+        .regional-marquee-wrapper:hover .animate-regional-marquee {
+            animation-play-state: paused;
+        }
+
+        /* Hide scrollbar for mobile swipe */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <style>
+        :root {
+            --sage: #2F5D50;
+            --sage-dark: #1F3F36;
+            --sage-light: #417364;
+            --sage2: #EAF3EF;
+            --sage-tint: #F2F7F4;
+            --sage-border: #ADC4BA;
+            --ink: #26332E;
+            --ink-light: #3D4D47;
+            --muted: #68736E;
+            --line: #DDE6E1;
+            --line-light: #EDF2EE;
+            --cream: #FAF8F3;
+            --cream-light: #FCFBF7;
+            --white: #FFFFFF;
+            --accent-gold: #B88A3B;
+            --accent-gold-light: #F7F0DF;
+            --heal-primary: var(--sage);
+            --heal-primary-dark: var(--sage-dark);
+            --heal-primary-light: var(--sage-light);
+            --heal-secondary: #4E7C67;
+            --heal-bg: var(--cream);
+            --heal-surface: var(--white);
+            --heal-text-main: var(--ink);
+            --heal-text-muted: var(--muted);
+            --heal-border: var(--line);
+            --heal-shadow-sm: 0 2px 10px rgba(38, 51, 46, 0.04);
+            --heal-shadow-md: 0 8px 24px rgba(38, 51, 46, 0.07);
+            --heal-shadow-lg: 0 16px 36px rgba(38, 51, 46, 0.10)
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            overflow-x: hidden !important;
+            max-width: 100vw !important;
+            width: 100% !important;
+            position: relative;
+            -webkit-text-size-adjust: 100%
+        }
+
+        body {
+            font-family: pretendard, -apple-system, BlinkMacSystemFont, segoe ui, noto sans kr, sans-serif !important;
+            background-color: var(--cream);
+            color: var(--ink);
+            letter-spacing: -.035em;
+            line-height: 1.6;
+            word-break: keep-all;
+            overflow-wrap: break-word
+        }
+
+        img,
+        video,
+        iframe,
+        canvas,
+        svg {
+            max-width: 100%;
+            height: auto
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: pretendard, sans-serif !important;
+            color: var(--ink);
+            letter-spacing: -.04em;
+            word-break: keep-all;
+            text-wrap: balance
+        }
+
+        footer h1,
+        footer h2,
+        footer h3,
+        footer h4,
+        footer h5,
+        footer h6,
+        footer .footer-title,
+        .heal-card-primary h1,
+        .heal-card-primary h2,
+        .heal-card-primary h3,
+        .heal-card-primary h4 {
+            color: #fff !important
+        }
+
+        p {
+            text-wrap: pretty
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 5.5rem
+        }
+
+        [id] {
+            scroll-margin-top: 5.5rem
+        }
+
+        .page-header {
+            background: rgba(255, 255, 255, .96) !important;
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--line) !important;
+            box-shadow: 0 2px 12px rgba(47, 93, 80, 3%);
+            width: 100% !important;
+            max-width: 100vw !important;
+            overflow-x: clip
+        }
+
+        .nav-link {
+            font-weight: 600;
+            color: var(--ink) !important;
+            transition: all .2s ease;
+            font-size: .95rem;
+            letter-spacing: -.03em
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--sage) !important;
+            font-weight: 800
+        }
+
+        .heal-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: .45rem;
+            padding: .35rem .95rem;
+            border-radius: 9999px;
+            background-color: var(--sage2);
+            color: var(--sage);
+            font-size: .8125rem;
+            font-weight: 800;
+            letter-spacing: .04em
+        }
+
+        .lia-hero-box {
+            background: linear-gradient(140deg, #E5F1EB 0%, #F6EFE3 100%);
+            border: 1px solid #d7e4dd;
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            color: var(--ink);
+            box-shadow: var(--heal-shadow-md)
+        }
+
+        @media(min-width:640px) {
+            .lia-hero-box {
+                padding: 3.5rem 3rem
+            }
+        }
+
+        .heal-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 1.85rem;
+            transition: all .22s ease-in-out;
+            box-shadow: var(--heal-shadow-sm)
+        }
+
+        .heal-card:hover {
+            border-color: #2397C1;
+            transform: translateY(-3px);
+            box-shadow: var(--heal-shadow-md)
+        }
+
+        .heal-card-primary {
+            background: var(--sage);
+            color: var(--white);
+            border: none;
+            border-radius: 22px;
+            padding: 2.25rem;
+            box-shadow: 0 12px 32px rgba(47, 93, 80, .22)
+        }
+
+        .heal-card-primary h1,
+        .heal-card-primary h2,
+        .heal-card-primary h3,
+        .heal-card-primary p {
+            color: var(--white) !important
+        }
+
+        .heal-ico {
+            display: grid;
+            place-items: center;
+            width: 46px;
+            height: 46px;
+            border-radius: 14px;
+            background: var(--sage2);
+            color: var(--sage);
+            font-size: 1.25rem;
+            flex-shrink: 0
+        }
+
+        .heal-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: .5rem;
+            min-height: 48px;
+            padding: 0 1.35rem;
+            border-radius: 13px;
+            font-weight: 800;
+            font-size: .95rem;
+            letter-spacing: -.025em;
+            transition: all .2s ease;
+            cursor: pointer;
+            text-decoration: none !important
+        }
+
+        .heal-btn-primary {
+            background-color: var(--sage);
+            color: var(--white) !important;
+            box-shadow: 0 4px 14px rgba(47, 93, 80, .22)
+        }
+
+        .heal-btn-primary:hover {
+            background-color: var(--sage-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(47, 93, 80, .3)
+        }
+
+        .heal-btn-secondary {
+            background-color: var(--white);
+            color: var(--sage) !important;
+            border: 1px solid var(--sage-border)
+        }
+
+        .heal-btn-secondary:hover {
+            background-color: var(--sage2);
+            border-color: var(--sage);
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-accent {
+            background-color: #2f5d50;
+            color: var(--white) !important;
+            box-shadow: 0 4px 14px rgba(47, 93, 80, .25)
+        }
+
+        .heal-btn-accent:hover {
+            background-color: var(--sage-dark);
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-kakao {
+            background-color: #fee500;
+            color: #191919 !important;
+            font-weight: 800
+        }
+
+        .heal-btn-kakao:hover {
+            background-color: #edd500;
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-naver {
+            background-color: #03c75a;
+            color: var(--white) !important;
+            font-weight: 800
+        }
+
+        .heal-btn-naver:hover {
+            background-color: #02b150;
+            transform: translateY(-2px)
+        }
+
+        .heal-btn-outline {
+            border: 1.5px solid var(--sage-border);
+            color: var(--sage) !important;
+            background: var(--white)
+        }
+
+        .heal-btn-outline:hover {
+            background-color: var(--sage2);
+            color: var(--sage) !important
+        }
+
+        .heal-tag {
+            display: inline-block;
+            padding: .25rem .7rem;
+            border-radius: 9999px;
+            font-size: .8125rem;
+            font-weight: 700;
+            background-color: var(--sage2);
+            color: var(--sage);
+            margin-right: .35rem;
+            margin-bottom: .35rem
+        }
+
+        .heal-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            box-shadow: var(--heal-shadow-sm)
+        }
+
+        .heal-table th {
+            background: var(--sage);
+            color: #fff;
+            padding: .95rem 1rem;
+            font-weight: 700;
+            font-size: .9rem;
+            text-align: center
+        }
+
+        .heal-table td {
+            padding: .95rem 1rem;
+            border-bottom: 1px solid var(--line-light);
+            text-align: center;
+            color: var(--ink)
+        }
+
+        .heal-table tr:last-child td {
+            border-bottom: none
+        }
+
+        .heal-table tr:hover td {
+            background-color: var(--sage-tint)
+        }
+
+        .heal-floating-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, .97);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 -4px 24px rgba(38, 51, 46, 8%);
+            z-index: 999;
+            padding: .75rem 1rem;
+            padding-bottom: calc(.75rem + env(safe-area-inset-bottom, 0px));
+            border-top: 1px solid var(--line)
+        }
+
+        .heal-floating-container {
+            max-width: 1050px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: .75rem
+        }
+
+        .page-body {
+            padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px))
+        }
+
+        .heal-step-number {
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 12px;
+            background-color: var(--sage);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.125rem;
+            font-weight: 800;
+            flex-shrink: 0
+        }
+
+        @media(max-width:640px) {
+            .lia-hero-box {
+                padding: 1.5rem 1.15rem;
+                border-radius: 18px
+            }
+
+            .heal-card {
+                padding: 1.25rem 1rem;
+                border-radius: 16px
+            }
+
+            .heal-card-primary {
+                padding: 1.5rem 1.15rem;
+                border-radius: 18px
+            }
+
+            .heal-btn {
+                min-height: 44px;
+                padding: 0 1rem;
+                font-size: .875rem
+            }
+
+            .heal-table {
+                font-size: .8125rem
+            }
+
+            #floating-location-btn {
+                display: none !important
+            }
+
+            .heal-floating-container {
+                flex-wrap: nowrap;
+                gap: .35rem
+            }
+
+            .heal-floating-bar {
+                padding: .45rem .5rem;
+                padding-bottom: calc(.45rem + env(safe-area-inset-bottom, 0px))
+            }
+
+            .heal-floating-bar .heal-btn {
+                min-height: 40px;
+                padding: 0 .35rem;
+                font-size: .8125rem;
+                gap: .25rem
+            }
+        }
+
+        @media(max-width:768px) {
+            .page-body {
+                padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px))
+            }
+        }
+    </style>
+	
+	<style>
+		/* 제주점 칼럼 영역 전용 스타일 */
+		#jeju-column-section{--jc-green:#2397C1;--jc-green-dark:#16779C;--jc-green-soft:#EAF6FA;--jc-ink:#0B1120;--jc-muted:#526273;--jc-line:#DCE8EC;--jc-cream:#F8FCFB;width:100%;padding:76px 0 88px;background:linear-gradient(180deg,#F8FCFB 0%,#EEF8F6 100%);color:var(--jc-ink);font-family:inherit}
+		#jeju-column-section *{box-sizing:border-box}
+		#jeju-column-section .jeju-column-inner{width:min(1120px,calc(100% - 40px));margin:0 auto}
+		#jeju-column-section .jeju-column-heading{text-align:center;margin:0 auto 56px}
+		#jeju-column-section .jeju-column-eyebrow{display:block;color:#2397C1;font-size:11px;font-weight:800;letter-spacing:.16em;margin-bottom:9px}
+		#jeju-column-section .jeju-column-heading h2{font-size:clamp(28px,4vw,40px);font-weight:850;line-height:1.2;margin:0;color:var(--jc-ink)}
+		#jeju-column-section .jeju-column-heading p{margin:13px 0 0;color:var(--jc-muted);font-size:15px}
+		#jeju-column-section .jeju-column-section-title{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
+		#jeju-column-section .jeju-column-section-title h2{font-size:25px;line-height:1.25;font-weight:850;margin:0;color:var(--jc-ink)}
+		#jeju-column-section .jeju-column-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+		#jeju-column-section .jeju-column-feature{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#fff;border:1px solid var(--jc-line);border-radius:22px;box-shadow:0 8px 26px rgba(11,17,32,.055);transition:transform .2s ease,box-shadow .2s ease}
+		#jeju-column-section .jeju-column-feature:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,17,32,.10)}
+		#jeju-column-section .jeju-column-feature-image{display:block;aspect-ratio:16/9;overflow:hidden;background:#EEF8F6}
+		#jeju-column-section .jeju-column-feature-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+		#jeju-column-section .jeju-column-feature:hover .jeju-column-feature-image img{transform:scale(1.035)}
+		#jeju-column-section .jeju-column-feature-content{padding:24px 25px 25px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+		#jeju-column-section .jeju-column-tag{display:inline-flex;padding:6px 11px;border-radius:999px;background:var(--jc-green-soft);color:var(--jc-green);font-size:12px;font-weight:800}
+		#jeju-column-section .jeju-column-feature h3{font-size:20px;line-height:1.45;font-weight:850;margin:14px 0 9px;color:var(--jc-ink)}
+		#jeju-column-section .jeju-column-feature h3 a{color:inherit;text-decoration:none}
+		#jeju-column-section .jeju-column-feature h3 a:hover{color:var(--jc-green)}
+		#jeju-column-section .jeju-column-feature-content>p{font-size:14px;line-height:1.75;color:var(--jc-muted);margin:0 0 18px}
+		#jeju-column-section .jeju-column-read{margin-top:auto;display:inline-flex;align-items:center;gap:8px;color:var(--jc-green);font-size:14px;font-weight:850;text-decoration:none}
+		#jeju-column-section .jeju-column-read:hover{color:var(--jc-green-dark)}
+		#jeju-column-section .jeju-column-board{margin-top:78px;padding:38px;background:#fff;border:1px solid var(--jc-line);border-radius:24px;box-shadow:0 8px 26px rgba(38,51,46,.045)}
+		#jeju-column-section .jeju-column-total{font-size:13px;color:var(--jc-muted);white-space:nowrap}
+		#jeju-column-section .jeju-column-total strong{font-size:18px;color:var(--jc-green)}
+		#jeju-column-section .jeju-column-tools{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin:0 0 20px}
+		#jeju-column-section .jeju-column-categories{display:flex;flex-wrap:wrap;gap:8px}
+		#jeju-column-section .jeju-column-categories button{appearance:none;border:1px solid var(--jc-line);background:#fff;color:#526273;border-radius:999px;padding:9px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:all .18s}
+		#jeju-column-section .jeju-column-categories button:hover{border-color:#2397C1;color:var(--jc-green)}
+		#jeju-column-section .jeju-column-categories button.is-active{background:var(--jc-green);border-color:var(--jc-green);color:#fff}
+		#jeju-column-section .jeju-column-search{display:flex;align-items:center;gap:8px;flex:0 0 230px;max-width:100%;height:42px;padding:0 13px;border:1px solid var(--jc-line);border-radius:12px;background:#fff;color:#718096}
+		#jeju-column-section .jeju-column-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--jc-ink);font:inherit;font-size:13px;font-weight:500}
+		#jeju-column-section .jeju-column-table-wrap{width:100%;overflow-x:auto}
+		#jeju-column-section .jeju-column-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px}
+		#jeju-column-section .jeju-column-table th{padding:14px 12px;background:#EEF8F6;color:#36566A;font-size:12px;font-weight:850;text-align:center;border-top:1px solid var(--jc-line);border-bottom:1px solid var(--jc-line)}
+		#jeju-column-section .jeju-column-table td{padding:15px 12px;border-bottom:1px solid #E7F0F3;color:#526273;text-align:center;vertical-align:middle}
+		#jeju-column-section .jeju-column-table tbody tr:hover td{background:#F8FCFB}
+		#jeju-column-section .jeju-column-table .jeju-col-no{width:72px}
+		#jeju-column-section .jeju-column-table .jeju-col-cat{width:180px}
+		#jeju-column-section .jeju-column-table .jeju-col-date{width:112px}
+		#jeju-column-section .jeju-column-table .jeju-title-cell{text-align:left}
+		#jeju-column-section .jeju-column-table .jeju-title-cell a{display:block;color:var(--jc-ink);font-weight:750;text-decoration:none;line-height:1.5}
+		#jeju-column-section .jeju-column-table .jeju-title-cell a:hover{color:var(--jc-green);text-decoration:underline;text-underline-offset:3px}
+		#jeju-column-section .jeju-column-table .jeju-cat-badge{display:inline-block;padding:5px 9px;border-radius:7px;background:#EAF6FA;color:#16779C;font-size:11px;font-weight:750;white-space:nowrap}
+		#jeju-column-section .jeju-column-empty{text-align:center;color:var(--jc-muted);padding:35px 10px}
+		#jeju-column-section .jeju-column-pagination{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin:25px 0 0}
+		#jeju-column-section .jeju-column-pagination button{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--jc-line);border-radius:9px;background:#fff;color:#526273;font-size:13px;font-weight:750;cursor:pointer}
+		#jeju-column-section .jeju-column-pagination button.is-active{background:var(--jc-green);border-color:var(--jc-green);color:#fff}
+		#jeju-column-section .jeju-column-pagination button:disabled{opacity:.35;cursor:default}
+		#jeju-column-section .jeju-column-source-note{margin:18px 0 0;text-align:center;color:#718096;font-size:11px}
+		@media(max-width:800px){
+		 #jeju-column-section{padding:56px 0 68px}
+		 #jeju-column-section .jeju-column-inner{width:min(100% - 30px,620px)}
+		 #jeju-column-section .jeju-column-feature-grid{gap:15px}
+		 #jeju-column-section .jeju-column-feature-content{padding:19px}
+		 #jeju-column-section .jeju-column-feature h3{font-size:18px}
+		 #jeju-column-section .jeju-column-board{margin-top:58px;padding:25px 20px;border-radius:20px}
+		 #jeju-column-section .jeju-column-tools{flex-direction:column}
+		 #jeju-column-section .jeju-column-search{flex:0 0 42px;width:100%}
+		}
+		@media(max-width:560px){
+		 #jeju-column-section .jeju-column-feature-grid{grid-template-columns:1fr;gap:16px}
+		 #jeju-column-section .jeju-column-feature{border-radius:18px}
+		 #jeju-column-section .jeju-column-feature-image{aspect-ratio:16/9}
+		 #jeju-column-section .jeju-column-feature-content{padding:18px}
+		 #jeju-column-section .jeju-column-feature h3{font-size:18px}
+		 #jeju-column-section .jeju-column-board{padding:22px 13px;margin-top:48px}
+		 #jeju-column-section .jeju-column-section-title h2{font-size:22px}
+		 #jeju-column-section .jeju-column-table{font-size:12px;min-width:570px}
+		 #jeju-column-section .jeju-column-table th,#jeju-column-section .jeju-column-table td{padding:12px 9px}
+		 #jeju-column-section .jeju-column-table .jeju-col-no{width:48px}
+		 #jeju-column-section .jeju-column-table .jeju-col-cat{width:142px}
+		 #jeju-column-section .jeju-column-table .jeju-col-date{width:92px}
+		 #jeju-column-section .jeju-column-table .jeju-title-cell a{font-size:12px}
+		}
+		@media(prefers-reduced-motion:reduce){
+		 #jeju-column-section *,#jeju-column-section *::before,#jeju-column-section *::after{scroll-behavior:auto!important;transition:none!important}
+		}
+	</style>
+  
+<style>
+/* 제주점 소아성장클리닉 칼럼 전용 */
+#jeju-sudden-column {
+    --sc-primary: #2397C1;
+    --sc-deep: #16779C;
+    --sc-soft: #EAF6FA;
+    --sc-ink: #0B1120;
+    --sc-muted: #526273;
+    --sc-line: #DCE8EC;
+    background: #F8FCFB;
+    color: var(--sc-ink);
+    font-family: 'Pretendard', sans-serif;
+    padding-bottom: 80px;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+#jeju-sudden-column * { box-sizing: border-box; }
+#jeju-sudden-column a { color: var(--sc-deep); }
+#jeju-sudden-column .sc-inner {
+    width: min(100% - 40px, 900px);
+    margin: 0 auto;
+}
+#jeju-sudden-column .sc-page-head {
+    padding: 55px 0 42px;
+    background: linear-gradient(135deg,#F1FAFC 0%,#EAF6F6 100%);
+    border-bottom: 1px solid var(--sc-line);
+}
+#jeju-sudden-column .sc-crumb {
+    color: #718096;
+    font-size: 13px;
+    margin: 0 0 24px;
+}
+#jeju-sudden-column .sc-crumb a {
+    text-decoration: none;
+    color: #718096;
+}
+#jeju-sudden-column .sc-category {
+    display: inline-flex;
+    padding: 7px 13px;
+    border-radius: 999px;
+    background: #DDF1F7;
+    color: var(--sc-deep);
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 17px;
+}
+#jeju-sudden-column h1 {
+    margin: 0;
+    color: var(--sc-ink);
+    font-size: clamp(27px,4.5vw,42px);
+    line-height: 1.35;
+    letter-spacing: -.045em;
+    font-weight: 850;
+}
+#jeju-sudden-column .sc-subtitle {
+    margin: 18px 0 0;
+    color: var(--sc-muted);
+    font-size: 17px;
+    line-height: 1.7;
+}
+#jeju-sudden-column .sc-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin-top: 24px;
+    color: #718096;
+    font-size: 13px;
+}
+#jeju-sudden-column .sc-article-wrap {
+    padding: 48px 0 0;
+}
+#jeju-sudden-column .sc-article {
+    background: #fff;
+    border: 1px solid var(--sc-line);
+    border-radius: 24px;
+    padding: clamp(22px,5vw,54px);
+    box-shadow: 0 12px 34px rgba(11,17,32,.045);
+}
+#jeju-sudden-column .sc-author {
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: #F5F9FA;
+    color: var(--sc-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+#jeju-sudden-column .sc-author strong { color: var(--sc-ink); }
+#jeju-sudden-column .sc-summary {
+    padding: 25px 27px;
+    margin: 28px 0 38px;
+    border: 1px solid #CDE8F0;
+    border-left: 5px solid var(--sc-primary);
+    border-radius: 16px;
+    background: #F0F9FB;
+    color: #344B59;
+    font-size: 16px;
+    line-height: 1.9;
+}
+#jeju-sudden-column .sc-summary strong { color: var(--sc-deep); }
+#jeju-sudden-column .sc-article h2 {
+    margin: 48px 0 19px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid var(--sc-line);
+    color: var(--sc-ink);
+    font-size: clamp(22px,3vw,28px);
+    line-height: 1.45;
+    font-weight: 850;
+}
+#jeju-sudden-column .sc-article h2:first-of-type { margin-top: 38px; }
+#jeju-sudden-column .sc-article h3 {
+    margin: 27px 0 12px;
+    color: var(--sc-deep);
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 800;
+}
+#jeju-sudden-column .sc-article p {
+    margin: 0 0 17px;
+    color: #40515D;
+    font-size: 16px;
+    line-height: 1.95;
+}
+#jeju-sudden-column .sc-article strong { color: #173D50; }
+#jeju-sudden-column .sc-quote {
+    margin: 28px 0;
+    padding: 20px 24px;
+    border-radius: 14px;
+    background: #F5F9FA;
+    color: #40515D;
+    font-size: 17px;
+    line-height: 1.8;
+    font-weight: 650;
+}
+#jeju-sudden-column .sc-note {
+    margin: 24px 0;
+    padding: 19px 21px;
+    border-radius: 13px;
+    background: #FFF8EA;
+    border: 1px solid #F1E2C2;
+    color: #665333;
+    font-size: 14px;
+    line-height: 1.85;
+}
+#jeju-sudden-column .sc-alert {
+    margin: 25px 0;
+    padding: 21px 23px;
+    border-radius: 14px;
+    background: #FFF4F2;
+    border: 1px solid #F3D6D1;
+    color: #743E36;
+    font-size: 15px;
+    line-height: 1.85;
+}
+#jeju-sudden-column .sc-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 24px 0;
+    border: 1px solid var(--sc-line);
+    border-radius: 14px;
+}
+#jeju-sudden-column .sc-table {
+    width: 100%;
+    min-width: 540px;
+    border-collapse: collapse;
+    background: #fff;
+    font-size: 14px;
+}
+#jeju-sudden-column .sc-table th {
+    padding: 15px 13px;
+    background: #EAF6FA;
+    color: #24566C;
+    font-weight: 800;
+    text-align: center;
+    border-bottom: 1px solid var(--sc-line);
+}
+#jeju-sudden-column .sc-table td {
+    padding: 15px 14px;
+    color: #40515D;
+    line-height: 1.7;
+    border-bottom: 1px solid #EAF0F2;
+    vertical-align: top;
+}
+#jeju-sudden-column .sc-table tr:last-child td { border-bottom: 0; }
+#jeju-sudden-column .sc-list {
+    padding-left: 22px;
+    margin: 18px 0 24px;
+    color: #40515D;
+}
+#jeju-sudden-column .sc-list li {
+    padding-left: 4px;
+    margin: 0 0 11px;
+    font-size: 15px;
+    line-height: 1.85;
+}
+#jeju-sudden-column .sc-faq {
+    margin: 15px 0;
+    border: 1px solid var(--sc-line);
+    border-radius: 13px;
+    background: #fff;
+    overflow: hidden;
+}
+#jeju-sudden-column .sc-faq summary {
+    position: relative;
+    cursor: pointer;
+    list-style: none;
+    padding: 18px 48px 18px 19px;
+    color: var(--sc-ink);
+    font-weight: 800;
+    line-height: 1.6;
+}
+#jeju-sudden-column .sc-faq summary::-webkit-details-marker { display:none; }
+#jeju-sudden-column .sc-faq summary::after {
+    content: "+";
+    position: absolute;
+    right: 19px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--sc-primary);
+    font-size: 22px;
+}
+#jeju-sudden-column .sc-faq[open] summary::after { content: "−"; }
+#jeju-sudden-column .sc-faq .sc-faq-answer {
+    padding: 0 19px 19px;
+    color: var(--sc-muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+#jeju-sudden-column .sc-doctor {
+    margin-top: 42px;
+    padding: 27px;
+    border-radius: 18px;
+    background: linear-gradient(135deg,#EAF6FA,#F3FAF8);
+    border: 1px solid #D6EAF0;
+}
+#jeju-sudden-column .sc-doctor h3 { margin-top: 0; }
+#jeju-sudden-column .sc-related {
+    margin-top: 28px;
+    padding: 23px;
+    border: 1px solid var(--sc-line);
+    border-radius: 15px;
+    background: #F8FCFB;
+}
+#jeju-sudden-column .sc-related a {
+    display: inline-block;
+    margin: 5px 12px 5px 0;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+#jeju-sudden-column .sc-disclaimer {
+    margin-top: 28px !important;
+    padding-top: 18px;
+    border-top: 1px solid var(--sc-line);
+    color: #7B858C !important;
+    font-size: 12px !important;
+}
+#jeju-sudden-column .sc-back {
+    display: inline-flex;
+    margin-top: 28px;
+    padding: 12px 19px;
+    border: 1px solid var(--sc-line);
+    border-radius: 11px;
+    color: var(--sc-deep);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+}
+@media(max-width:640px) {
+    #jeju-sudden-column .sc-inner { width: calc(100% - 28px); }
+    #jeju-sudden-column .sc-page-head { padding: 38px 0 30px; }
+    #jeju-sudden-column .sc-subtitle { font-size: 15px; }
+    #jeju-sudden-column .sc-article-wrap { padding-top: 24px; }
+    #jeju-sudden-column .sc-article { padding: 22px 17px; border-radius: 17px; }
+    #jeju-sudden-column .sc-article p { font-size: 15px; }
+    #jeju-sudden-column .sc-summary { padding: 19px; font-size: 15px; }
+    #jeju-sudden-column .sc-doctor { padding: 21px 18px; }
+}
+</style>
+
+</head>
+
+<body class="bg-toss-bg text-slate-900 antialiased selection:bg-teal-600 selection:text-white">
+
+    <!-- ==================== HEADER / NAV ==================== -->
+    <div id="common-header"></div>
+
+    
+<main class="pt-20">
+    <div id="jeju-sudden-column">
+
+        <!-- 칼럼 제목 -->
+        <section class="sc-page-head">
+            <div class="sc-inner">
+                <p class="sc-crumb">
+                    <a href="/">홈</a> &gt;
+                    <a href="/column/index.html">칼럼</a> &gt;
+                    제주 소아성장클리닉
+                </p>
+
+<span class="sc-category">소아성장클리닉</span>
+
+<h1>우리 아이 키성장에<br>어떤 한약이 도움되나요?</h1>
+
+                <p class="sc-subtitle">
+키가 작고 밥을 적게 먹는 아이에게 성장 한약이 필요할까요? 소아성장클리닉에서 성장곡선을 읽는 법과 한약을 고려하기 전에 확인할 점을 이야기합니다.
+
+                </p>
+
+                <div class="sc-meta">
+                    <span>해아림한의원 제주점</span>
+                    <span>권혜인 대표원장</span>
+                    <span>작성일 2026.12.06</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 본문 -->
+        <section class="sc-article-wrap">
+            <div class="sc-inner">
+                <article class="sc-article">
+
+                    <div class="sc-author">
+                        <strong>작성:</strong> 해아림한의원 제주점 권혜인 대표원장<br>
+<strong>진료 분야</strong> 소아 성장 · 식욕 및 소화 문제<br>
+                        <strong>작성일:</strong> 2026년 12월 6일
+                    </div>
+
+<blockquote class="sc-quote">“아이가 밥을 몇 숟갈만 먹고 배부르다고 해요. 반에서 키도 작은 편인데, 지금이라도 성장 한약을 먹여야 할까요?”</blockquote>
+<p>안녕하세요. 해아림한의원 제주점 대표원장 권혜인입니다. 아이의 키가 걱정돼 한약을 알아보는 부모님께 제가 먼저 여쭙고 싶은 건 두 가지입니다. “작년 이맘때 키가 얼마였나요?” 그리고 “밥을 먹다가 그만둘 때 아이는 뭐라고 하나요?”</p>
+<div class="sc-summary"><strong>모든 아이의 최종 키를 더 크게 해 준다고 입증된 한약은 없습니다.</strong> 식욕이 떨어지고 소화가 불편한 아이에게는 그 증상을 덜어 식사를 편하게 하는 것을 목표로 한약을 고려할 수 있습니다. 키가 자라는 속도까지 느려졌다면 원인을 찾는 진료가 먼저입니다.</div>
+<h2>01. 반에서 키가 작으면 치료가 필요할까요?</h2>
+<p>같은 반에는 생일이 거의 1년 차이 나는 아이도 있고, 사춘기가 먼저 시작된 아이도 있습니다. 줄을 설 때 앞에 선다는 사실만으로는 성장에 문제가 있는지 알기 어렵습니다.</p>
+<p>예를 들어 같은 나이, 같은 성별인 두 아이가 지금 모두 키 10백분위에 있다고 해 볼게요. 한 아이는 몇 년째 10백분위 부근을 따라 자랐고, 다른 아이는 50백분위에서 25백분위로, 다시 10백분위로 내려왔습니다. 두 번째 아이는 성장 속도가 왜 느려졌는지 살펴볼 필요가 있습니다.</p>
+<h2>02. 성장 상담에서는 어떤 한약을 검토하나요?</h2>
+<p>한의학에서는 쉽게 배가 부르고 식사량이 적으며 묽은 변을 자주 보는 아이에게 ‘비위허약’이라는 관점에서 접근하기도 합니다. 이때 검토할 수 있는 처방의 한 예가 <strong>사군자탕을 바탕으로 약재 구성을 조절한 처방</strong>입니다.</p>
+<p>특발성 저신장 아동을 대상으로 한 연구 중에는 황기·백출·복령 등을 사용한 사군자탕 가감방을 살펴본 연구가 있습니다. 특발성 저신장이란 진료와 검사를 거쳐도 키가 작은 뚜렷한 원인이 밝혀지지 않은 경우를 말합니다.</p>
+<p>여기서 황기가 들어 있다는 이유만으로 황기 한 가지를 먹이면 키가 더 큰다고 해석할 수는 없습니다. 연구마다 처방 구성이 다르고, 연구에 참여한 아이와 우리 아이의 성장 상태도 다를 수 있습니다.</p>
+<h2>03. “한약을 먹고 3cm 컸다”는 말은 어떻게 볼까요?</h2>
+<p>가령 한약을 복용한 6개월 동안 키가 3cm 자랐다고 해 볼게요. 복용 전 6개월에도 3cm가 자랐다면 두 기간의 성장 속도는 같습니다. 이전보다 많이 자랐더라도 사춘기가 시작된 시기와 겹쳤는지 살펴야 합니다.</p>
+<div class="sc-note"><strong>성장 속도와 최종 키는 서로 다른 결과입니다.</strong><br>일부 연구에서는 한약을 사용한 아이들의 단기 성장 속도에 긍정적인 결과가 보고됐습니다. 다만 연구의 질과 추적 기간에 한계가 있어 성인이 됐을 때 키가 얼마나 더 커질지 예측하기는 어렵습니다.</div>
+<h2>04. 밥을 적게 먹는 이유부터 살펴보세요</h2>
+<p>“밥을 안 먹어요”라는 같은 말에도 식탁에서 벌어지는 일은 다릅니다. 며칠간 아이가 식사를 멈추는 순간을 지켜보면 진료에 도움이 됩니다.</p>
+<div class="sc-table-wrap"><table class="sc-table"><thead><tr><th>아이의 말</th><th>함께 확인할 점</th></tr></thead><tbody>
+<tr><td>“이미 배불러.”</td><td>식사 전 우유나 간식을 얼마나 먹었는지, 몇 숟갈만 먹어도 늘 배가 부른지 살핍니다.</td></tr>
+<tr><td>“먹으면 배가 아파.”</td><td>통증이 반복되는지, 변비나 설사가 있는지, 최근 체중이 줄었는지 확인합니다.</td></tr>
+<tr><td>“아침엔 너무 졸려.”</td><td>잠드는 시간과 기상 시간, 코골이나 자주 깨는 일이 있는지 돌아봅니다.</td></tr>
+</tbody></table></div>
+<h2>05. 언제 소아내분비 진료가 필요할까요?</h2>
+<ul class="sc-list"><li>같은 나이와 성별의 성장도표에서 키가 3백분위수 미만인 경우</li><li>만 3세 이후 키가 여러 백분위선을 가로질러 계속 내려가는 경우</li><li>부모의 키를 고려해도 예상되는 성장 범위보다 현저히 작은 경우</li></ul>
+<p>이런 경우에는 소아청소년과나 소아내분비 전문의와 상담하세요. 성장 기록과 진찰 결과에 따라 왼손과 손목 엑스레이로 뼈 나이를 확인하거나 갑상선 기능 등을 검사할 수 있습니다. 체중까지 줄거나 복통·설사가 이어진다면 한약을 먼저 먹여 보며 진료를 미루지 마세요.</p>
+<h2>06. 한약을 먹이기로 했다면 무엇을 확인하나요?</h2>
+<p>현재 복용 중인 약과 영양제, 알레르기, 기존 질환을 알려주세요. 성장호르몬 치료를 받고 있다면 한약을 함께 복용하기 전에 양쪽 의료진과 상의하세요.</p>
+<p>처방을 받을 때는 어떤 증상의 변화를 기대하는지, 언제 다시 평가할지, 어떤 부작용에 주의할지 확인합니다. 복용 후 새로 발진이나 구토가 생기면 복용을 멈추고 의료진에게 연락하세요.</p>
+<h2>07. 집에서 키를 잴 때는 이렇게 해 보세요</h2>
+<p>신발을 벗고 단단하고 평평한 바닥에 서서 정면을 봅니다. 두꺼운 책을 벽과 직각으로 맞춰 머리 위에 가볍게 얹고 표시하세요. 가능하면 같은 장소에서 비슷한 시간대에 재고 날짜와 함께 적어 둡니다.</p>
+<p>매주 몇 밀리미터가 달라졌는지에 마음을 쓰기보다, 학교 건강검진이나 영유아검진 기록을 모아 보세요. 학령기 아이는 보통 6개월 정도 간격의 기록이 있으면 성장 속도를 살피는 데 도움이 됩니다.</p>
+<h2>08. 부모님이 자주 묻는 질문</h2>
+<details class="sc-faq"><summary>부모가 모두 작은 편이면 검사하지 않아도 될까요?</summary><div class="sc-faq-answer">가족의 키는 중요한 단서입니다. 그래도 아이가 평소보다 더디게 자라거나 성장곡선이 계속 내려간다면 다른 원인이 있는지 확인해야 합니다.</div></details>
+<details class="sc-faq"><summary>한약을 먹고 밥을 잘 먹기 시작하면 계속 먹여야 하나요?</summary><div class="sc-faq-answer">식사량이 늘었다면 처음에 불편했던 증상이 남아 있는지, 체중과 식습관은 어떻게 달라졌는지 다시 살핍니다. 식욕이 좋아진 것만으로 키가 더 자랄 것이라 예상해 복용 기간을 늘리지는 않습니다.</div></details>
+<section class="sc-doctor"><h3>09. 권혜인 원장이 부모님께 드리는 말씀</h3>
+<p>아이가 밥숟가락을 내려놓을 때마다 “그래야 키 크지, 한 입만 더 먹자”라는 말이 나올 수 있습니다. 아이가 또래보다 작아 보이면 한 끼 한 끼가 더 신경 쓰이실 거예요.</p>
+<p>오늘은 “더 먹을 수 있어?” 대신 “배가 부른 거야, 아니면 속이 불편해?”라고 물어보세요. 아이가 들려준 이야기와 지난 검진 기록을 함께 가져오시면, 지금은 성장을 지켜봐도 될지, 먼저 확인할 문제가 있는지 차근차근 살펴보겠습니다.</p>
+<strong>해아림한의원 제주점 대표원장 권혜인</strong></section>
+<p class="sc-disclaimer">참고 자료 · <a href="https://pedsendo.org/patient-resource/short-stature/">미국 소아내분비학회 저신장 보호자 안내</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8801998/">특발성 저신장 아동의 동아시아 전통의학 치료에 관한 체계적 문헌고찰 및 네트워크 메타분석</a></p>
+                    <p class="sc-disclaimer">
+                        본 칼럼은 건강 정보 제공을 목적으로 작성되었으며,
+                        개인의 증상과 상태에 따라 진단 및 치료 방법은 달라질 수 있습니다.
+
+
+                        모든 치료에는 개인차와 부작용 가능성이 있으므로
+                        의료진과 충분히 상담하시기 바랍니다.
+                    </p>
+
+                    <a class="sc-back" href="/column/index.html">
+                        ← 칼럼 목록으로 돌아가기
+                    </a>
+
+                </article>
+            </div>
+        </section>
+    </div>
+</main>
+
+
+    <!-- ==================== HEALIM NATIONWIDE NETWORK & COLLAPSIBLE SITEMAP ==================== -->
+    <section class="bg-[#F8FAFC] py-14 sm:py-20 border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+
+            <!-- 1. Nationwide Network Button (Redesigned without bulky outer box) -->
+            <div class="text-center">
+                <a href="https://healim.com" target="_blank" rel="noopener noreferrer"
+				   class="inline-flex items-center justify-center gap-3 px-8 py-4 sm:px-12 sm:py-5 bg-[#2397C1] hover:bg-[#16779C] text-white font-black text-base sm:text-xl rounded-2xl shadow-soft-lg hover:shadow-soft-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 group border border-[#16779C]/40">
+
+					<span>해아림한의원 전국네트워크 홈페이지 바로가기</span>
+
+					<svg xmlns="http://www.w3.org/2000/svg"
+						 width="24" height="24" viewBox="0 0 24 24"
+						 fill="none" stroke="currentColor"
+						 stroke-width="2" stroke-linecap="round"
+						 stroke-linejoin="round"
+						 aria-hidden="true"
+						 class="lucide lucide-arrow-right w-5 h-5 sm:w-6 sm:h-6 text-[#DDF4FC] group-hover:translate-x-1.5 group-hover:text-white transition-all">
+						<path d="M5 12h14"></path>
+						<path d="m12 5 7 7-7 7"></path>
+					</svg>
+				</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-toss-black text-slate-400 py-16 border-t border-white/10 text-xs">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 space-y-8">
+            <div
+                class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 border-b border-white/10 pb-8">
+
+                <div class="widget inline_widget logo  text_inline" id="logo_w202607074084b39b258ef">
+                    <div class="img_box _img_box" style="position: relative;">
+                        <a class="" href="/"><span class="sr-only">해아림한의원 제주</span>
+                            <img class="normal_logo _front_img" src="/img/jeju_logo_8.png" alt="해아림한의원 제주"
+                                width="263.679245283"
+                                style="max-width: 100%;height: auto; image-rendering: -webkit-optimize-contrast;">
+                            <!--<img class="scroll_logo fixed_transform" src="https://cdn.imweb.me/thumbnail/20260730/e94cbddb0a513.png" alt="해아림한의원 일산" width="263.679245283" style="max-width: 100%;height: auto; image-rendering: -webkit-optimize-contrast;">-->
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <p>상호명: 해아림한의원 제주점 | 대표원장: 권혜인 | 사업자등록번호: 418-90-74776</p>
+                    <p>주소: 제주 제주시 1100로 3324 2층 (노형동 920-14 청원꽃집 2층)</p>
+                    <p>의료기관 등록 및 사업자 정보는 원내 비치 기준을 준수합니다.</p>
+                </div>
+                <div class="md:text-right">
+                    <p>대표전화: <a href="tel:064-805-3338"
+                            class="font-bold text-white hover:text-emerald-400 underline transition">064-805-3338</a>
+                    </p>
+                    <p>진료시간: 월·수·금(야간) 10:00~20:00 / 토·일 10:00~16:00 (화·목·공휴일 휴진)</p>
+                    <p class="mt-2 text-slate-500">© 2026 Healim Korean Medicine Clinic Jeju. All rights reserved.</p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <aside class="fixed right-3 sm:right-5 top-[90%] -translate-y-1/2 z-40 hidden md:flex flex-col gap-2 drop-shadow-xl"
+        aria-label="빠른 바로가기 배너">
+
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+            class="bg-white/90 hover:bg-white backdrop-blur-md rounded-2xl py-2 border border-slate-100 shadow-soft hover:shadow-soft-lg transition-all duration-300 flex flex-col items-center justify-center w-[72px] sm:w-[76px] text-slate-500 hover:text-teal-700 group mt-1"
+            title="맨 위로 가기">
+            <i data-lucide="chevron-up" class="w-4 h-4 group-hover:-translate-y-0.5 transition"></i>
+            <span class="text-[10px] font-extrabold tracking-tighter">TOP</span>
+        </button>
+    </aside>
+
+    <!-- ==================== MOBILE FLOATING QUICK BAR ==================== -->
+    <div
+        class="lg:hidden fixed bottom-0 left-0 right-0 z-40 glass-nav border-t border-slate-200/80 px-4 py-3 flex items-center gap-2.5 shadow-soft-lg">
+        <a href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener noreferrer"
+            class="flex-1 py-3 bg-toss-kakao text-slate-950 rounded-2xl font-bold text-xs flex items-center justify-center gap-1.5 shadow-soft-sm">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                <path
+                    d="M12 3c-5.523 0-10 3.582-10 8 0 2.828 1.83 5.304 4.605 6.696-.201.761-.737 2.766-.845 3.197-.133.535.195.527.41.385.17-.112 2.686-1.83 3.766-2.573.673.098 1.365.15 2.064.15 5.523 0 10-3.582 10-8s-4.477-8-10-8z" />
+            </svg>
+            카톡상담
+        </a>
+        <a href="tel:064-805-3338"
+            class="flex-1 py-3 bg-slate-100 text-slate-800 rounded-2xl font-bold text-xs flex items-center justify-center gap-1.5">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-teal-700"></i>
+            전화상담
+        </a>
+        <a href="https://m.booking.naver.com/booking/13/bizes/1487948?theme=place&lang=ko&area=ple" target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 py-3 bg-toss-naver text-white rounded-2xl font-bold text-xs flex items-center justify-center gap-1.5 shadow-soft">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                <path d="M16.273 12.845L7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727z" />
+            </svg>
+            네이버예약
+        </a>
+    </div>
+
+    <!-- ==================== DISEASE INFOGRAPHIC MODAL ==================== -->
+    <div id="diseaseModal"
+        class="fixed inset-0 z-50 bg-black/60 backdrop-blur-md hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="relative w-full max-w-2xl bg-white rounded-3xl p-6 sm:p-10 shadow-soft-lg my-8">
+            <button onclick="closeDiseaseModal()"
+                class="absolute top-6 right-6 text-slate-400 hover:text-slate-800 p-2 transition">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div id="diseaseModalContent"></div>
+        </div>
+    </div>
+
+    <!-- ==================== YOUTUBE VIDEO MODAL ==================== -->
+    <div id="videoModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="relative w-full max-w-4xl bg-black rounded-3xl overflow-hidden shadow-soft-lg">
+            <button onclick="closeVideoModal()"
+                class="absolute top-4 right-4 z-10 text-white/80 hover:text-white bg-black/50 hover:bg-black/80 p-2 rounded-full transition">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div class="relative pt-[56.25%]">
+                <iframe id="videoIframe" class="absolute inset-0 w-full h-full" src="" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script type="module"
+        src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496"
+        integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ=="
+        data-cf-beacon='{"version":"2024.11.0","token":"d07c388263ed47ef9fe03b4126715eb0","r":1}'
+        crossorigin="anonymous"></script>
+		
+    <script src="/common/menu.js"></script>
+
+</body>
+<!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // 1. Lucide Icons 초기화
+        lucide.createIcons();
+
+        // 2. 모바일 메뉴 토글
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuOpenIcon = document.getElementById('menuOpenIcon');
+        const menuCloseIcon = document.getElementById('menuCloseIcon');
+
+        function toggleMobileMenu() {
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            if (isOpen) {
+                mobileMenu.classList.add('hidden');
+                menuOpenIcon.classList.remove('hidden');
+                menuCloseIcon.classList.add('hidden');
+            } else {
+                mobileMenu.classList.remove('hidden');
+                menuOpenIcon.classList.add('hidden');
+                menuCloseIcon.classList.remove('hidden');
+            }
+        }
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+    </script>
+</html>
