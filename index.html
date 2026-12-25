@@ -907,7 +907,7 @@
                         <h3 class="text-xl font-extrabold text-toss-black">언론보도</h3>
                         <button data-media-more onclick="switchMediaTab('news');document.getElementById('media').scrollIntoView({block:'start'})" class="text-sm font-bold text-teal-800 py-2">언론보도 전체보기 →</button>
                     </div>
-                    <div id="newsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 transition-all duration-300"></div>
+                    <div id="newsGrid" class="overflow-hidden rounded-2xl bg-white border border-slate-200/80 shadow-soft-sm"></div>
                 </div>
                 <!-- 3. BLOG PANEL -->
                 <div id="blogPanel" class="hidden transition-all duration-300">
@@ -1903,6 +1903,36 @@
 
             if (!grid) return;
 
+            // Overview: compact board-style latest news list, without thumbnails or summaries.
+            if (mediaView === 'overview') {
+                grid.className = 'overflow-hidden rounded-2xl bg-white border border-slate-200/80 shadow-soft-sm';
+                const latestNews = NEWS_ARTICLES.slice(0, 5);
+                grid.innerHTML = `
+                    <div aria-hidden="true" class="hidden md:grid md:grid-cols-[7rem_minmax(0,14rem)_minmax(0,1fr)_1.25rem] items-center gap-4 px-5 sm:px-6 py-3 bg-slate-50 border-b border-slate-200 text-xs font-extrabold text-slate-600">
+                        <span>언론사</span>
+                        <span>주요질환</span>
+                        <span>기사 제목</span>
+                        <span></span>
+                    </div>
+                    <ul class="divide-y divide-slate-200/80" aria-label="최신 언론보도">
+                        ${latestNews.map(item => `
+                            <li>
+                                <a href="${item.url}" target="_blank" rel="noopener noreferrer"
+                                    class="group grid grid-cols-[minmax(0,1fr)_auto] md:grid-cols-[7rem_minmax(0,14rem)_minmax(0,1fr)_1.25rem] items-center gap-x-3 gap-y-1.5 md:gap-4 px-4 sm:px-6 py-4 hover:bg-teal-50/50 focus-visible:bg-teal-50/50 transition">
+                                    <span class="col-start-1 row-start-1 min-w-0 text-sm font-extrabold text-slate-700"><span class="sr-only">언론사: </span>${item.press}</span>
+                                    <span class="col-start-1 row-start-2 md:col-start-2 md:row-start-1 min-w-0 justify-self-start px-2.5 py-1 rounded-lg bg-teal-50 text-xs font-bold text-teal-800 leading-relaxed"><span class="sr-only">주요질환: </span>${item.category}</span>
+                                    <span class="col-start-1 row-start-3 md:col-start-3 md:row-start-1 min-w-0 text-sm sm:text-[15px] font-bold text-toss-black leading-relaxed group-hover:text-teal-700 transition"><span class="sr-only">기사 제목: </span>${item.title}</span>
+                                    <i data-lucide="arrow-up-right" aria-hidden="true" class="col-start-2 row-start-1 row-span-3 md:col-start-4 md:row-start-1 md:row-span-1 w-4 h-4 shrink-0 text-teal-600 group-hover:text-teal-800"></i>
+                                </a>
+                            </li>
+                        `).join('')}
+                    </ul>`;
+                lucide.createIcons();
+                return;
+            }
+
+            // The complete news tab retains its original article cards.
+            grid.className = 'grid sm:grid-cols-2 lg:grid-cols-3 gap-6 transition-all duration-300';
             let displayList = [];
             if (currentNewsViewMode === 1) {
                 displayList = NEWS_ARTICLES.slice(0, 6);
@@ -1933,7 +1963,7 @@
                 if (toggleMoreBtn) toggleMoreBtn.className = 'px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition border border-slate-300 flex items-center gap-1.5 shadow-soft-sm';
             }
 
-            const newsCards = mediaView === 'overview' ? displayList.slice(0, 3) : displayList;
+            const newsCards = displayList;
             grid.innerHTML = newsCards.map(item => `
         <a href="${item.url}" target="_blank" rel="noopener noreferrer"
           class="group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-soft hover:shadow-soft-lg hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between cursor-pointer"
