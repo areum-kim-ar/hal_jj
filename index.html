@@ -1315,11 +1315,9 @@
                         </script>
 
                         <!-- 사전 예약제 안내 & 문의 링크 박스 -->
-                        <div
-                            class="p-6 sm:p-7 rounded-2xl bg-white border border-slate-200/80 shadow-soft-sm flex flex-col md:flex-row items-center justify-between gap-5">
+                        <div id="reservation-links" class="p-6 sm:p-7 rounded-2xl bg-white border border-slate-200/80 shadow-soft-sm flex flex-col gap-5 scroll-mt-28">
                             <div class="flex items-start gap-3.5 text-slate-800 text-left">
-                                <div
-                                    class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center shrink-0 text-teal-700 mt-0.5">
+                                <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center shrink-0 text-teal-700 mt-0.5">
                                     <i data-lucide="info" class="w-5 h-5"></i>
                                 </div>
                                 <div class="space-y-1">
@@ -1330,19 +1328,26 @@
                                 </div>
                             </div>
 
-                            <div class="flex items-center gap-3 w-full md:w-auto shrink-0">
-                                <a href="tel:064-805-3338"
-                                    class="flex-1 md:flex-initial inline-flex items-center justify-center gap-2 px-5 py-3.5 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm rounded-xl transition shadow-soft">
-                                    <i data-lucide="phone" class="w-4 h-4 text-emerald-400"></i>
-                                    <span>전화 상담 (064-805-3338)</span>
+                            <div class="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3 w-full">
+                                <a href="tel:064-805-3338" class="min-w-0 inline-flex items-center justify-center gap-2 px-2 sm:px-3 py-3.5 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm rounded-xl transition shadow-soft text-center">
+                                    <i data-lucide="phone" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+                                    <span>전화 상담 <span class="block text-[10px] sm:text-xs font-semibold">064-805-3338</span></span>
                                 </a>
-                                <a href="https://m.booking.naver.com/booking/13/bizes/1487948?theme=place&lang=ko&area=ple"
-                                    target="_blank" rel="noopener noreferrer"
-                                    class="flex-1 md:flex-initial inline-flex items-center justify-center gap-2 px-5 py-3.5 bg-toss-naver hover:opacity-90 text-white font-bold text-xs sm:text-sm rounded-xl transition shadow-soft">
-                                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                                <a href="https://m.booking.naver.com/booking/13/bizes/1487948?theme=place&amp;lang=ko&amp;area=ple" target="_blank" rel="noopener noreferrer" class="min-w-0 inline-flex items-center justify-center gap-2 px-2 sm:px-3 py-3.5 bg-toss-naver hover:opacity-90 text-white font-bold text-xs sm:text-sm rounded-xl transition shadow-soft text-center">
+                                    <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                                         <path d="M16.273 12.845L7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727z" />
                                     </svg>
                                     <span>네이버 예약</span>
+                                </a>
+                                <a href="https://pf.kakao.com/_twKxin" target="_blank" rel="noopener noreferrer" class="min-w-0 inline-flex items-center justify-center gap-2 px-2 sm:px-3 py-3.5 bg-toss-kakao hover:opacity-95 text-slate-900 font-bold text-xs sm:text-sm rounded-xl transition shadow-soft text-center">
+                                    <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M12 3c-5.523 0-10 3.582-10 8 0 2.828 2.186 5.314 5.434 6.723L6.7 21l4.4-2.13c.3.03.6.03.9.03 5.523 0 10-3.582 10-7.9S17.523 3 12 3z" />
+                                    </svg>
+                                    <span>카카오톡 상담</span>
+                                </a>
+                                <a href="https://talk.naver.com/ww8cqal?frm=mnmb" target="_blank" rel="noopener noreferrer" class="min-w-0 inline-flex items-center justify-center gap-2 px-2 sm:px-3 py-3.5 bg-white border border-[#03C75A] hover:bg-emerald-50 text-emerald-800 font-bold text-xs sm:text-sm rounded-xl transition shadow-soft text-center">
+                                    <i data-lucide="message-circle" class="w-4 h-4 text-[#03C75A] shrink-0" aria-hidden="true"></i>
+                                    <span>네이버 톡톡</span>
                                 </a>
                             </div>
                         </div>
@@ -1358,13 +1363,18 @@
     <section class="bg-[#F8FAFC] py-14 sm:py-20 border-t border-slate-200/70">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
 
-            <!-- 1. Nationwide Network Button (Redesigned without bulky outer box) -->
-            <div class="text-center">
+            <!-- 전국네트워크 및 대표원장 건강칼럼 블로그 바로가기 -->
+            <div id="clinic-network-blog-links" class="mx-auto max-w-6xl grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 text-center scroll-mt-28">
                 <a href="https://healim.com" target="_blank" rel="noopener noreferrer"
-                    class="inline-flex items-center justify-center gap-3 px-8 py-4 sm:px-12 sm:py-5 bg-[#0C3E3B] hover:bg-[#105652] text-white font-black text-base sm:text-xl rounded-2xl shadow-soft-lg hover:shadow-soft-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 group border border-teal-800/40">
+                    class="min-w-0 inline-flex items-center justify-center gap-3 px-5 py-4 sm:px-6 sm:py-5 bg-[#0C3E3B] hover:bg-[#105652] text-white font-black text-base sm:text-lg rounded-2xl shadow-soft-lg hover:shadow-soft-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 group border border-teal-800/40">
                     <span>해아림한의원 전국네트워크 홈페이지 바로가기</span>
-                    <i data-lucide="arrow-right"
-                        class="w-5 h-5 sm:w-6 sm:h-6 text-teal-300 group-hover:translate-x-1.5 group-hover:text-white transition-all"></i>
+                    <i data-lucide="arrow-right" aria-hidden="true" class="w-5 h-5 sm:w-6 sm:h-6 shrink-0 text-teal-300 group-hover:translate-x-1.5 group-hover:text-white transition-all"></i>
+                </a>
+                <a href="https://blog.naver.com/sunny-kwon" target="_blank" rel="noopener noreferrer"
+                    class="min-w-0 inline-flex items-center justify-center gap-3 px-5 py-4 sm:px-6 sm:py-5 bg-[#0C3E3B] hover:bg-[#105652] text-white font-black text-base sm:text-lg rounded-2xl shadow-soft-lg hover:shadow-soft-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 group border border-teal-800/40">
+                    <i data-lucide="book-open" aria-hidden="true" class="w-5 h-5 shrink-0 text-teal-300"></i>
+                    <span>권혜인 대표원장 건강칼럼 블로그 바로가기</span>
+                    <i data-lucide="arrow-right" aria-hidden="true" class="w-5 h-5 sm:w-6 sm:h-6 shrink-0 text-teal-300 group-hover:translate-x-1.5 group-hover:text-white transition-all"></i>
                 </a>
             </div>
 
