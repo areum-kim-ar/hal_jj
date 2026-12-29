@@ -19,6 +19,7 @@ figcaption{font-size:12px;color:#576563;margin-top:9px;text-align:right}
 #column .refs{font-size:13px;color:#536b68} .refs a{text-decoration:underline}
 @media(max-width:960px){nav{gap:16px}main .btn{padding:13px 10px}}
 @media(max-width:800px){main{display:flex;flex-direction:column;padding-block:28px;align-items:stretch}main h1{font-size:clamp(30px,8.5vw,43px)}main p{font-size:15px}.read{margin:16px 0 20px;font-size:14px}figure img{aspect-ratio:1.68;object-fit:cover;object-position:50% 34%}figcaption{font-size:11px}#column{display:block}.author{display:flex;align-items:center;gap:14px;margin-bottom:24px}.author img{width:76px;height:76px;object-fit:cover;border-radius:50%}.author b{margin:0 0 6px}#column p{font-size:16px}#column h3{font-size:20px}}
+#column details{padding:0;scroll-margin-top:100px}#column summary,.boardhead{display:grid;grid-template-columns:1fr 96px 20px;align-items:center;gap:12px;padding:20px 4px}#column summary::-webkit-details-marker{display:none}.boardhead{border-top:2px solid #235953;border-bottom:1px solid #b8ccc8;padding-block:10px}.boardhead,#column time,.past{font-size:14px;font-weight:400;color:#526966}#column details[open] summary,#column summary:hover{color:#007569}.bodytext{padding:2px 4px 30px}#column .bodytext h3:first-child{margin-top:10px}@media(max-width:650px){.boardhead{display:none}#column details:first-of-type{border-top:2px solid #235953}#column summary{grid-template-columns:1fr 20px;gap:6px}#column summary:after{grid-column:2;grid-row:1/3}#column summary span,#column time{grid-column:1}}
 </style>
 <header><a class="brand" href="#">해아림한의원 <small>제주점</small></a><nav><a href="#care">1인실 진료</a><a href="#column">원장 칼럼</a><a href="#insurance">자동차보험</a><a href="#visit">오시는 길</a><a class="btn" href="tel:0648053338"><svg viewBox="0 0 24 24"><path d="M3 4Q3 2 8 3L10 8L8 11Q10 15 14 16L17 14L22 16Q22 22 19 21Q5 19 3 4Z"/></svg>전화 상담</a></nav></header>
 <main id="care"><div><b>해아림한의원 제주점 · 교통사고 외래</b>
@@ -35,8 +36,19 @@ figcaption{font-size:12px;color:#576563;margin-top:9px;text-align:right}
 <details><summary>다른 병원에서 치료를 받았어도 되나요?</summary><p>보험 담당자에게 해아림한의원 제주점으로 지급보증이 가능한지 확인해 주세요. 기존 검사 결과나 처방전이 있다면 진료 시 함께 보여 주세요.</p></details></section>
 <section id="column">
 <div class="author"><img src="kwon.webp" width="2048" height="1365" alt="진료실에 앉아 있는 권혜인 원장" loading="lazy"><div><b>해아림한의원 제주점</b>대표원장 권혜인</div></div>
-<div><b>원장 칼럼</b>
-<h2>사고 다음 날, 고개를 돌리기 어렵고<br>밤에는 잠이 오지 않는다면</h2>
+<div><b>해아림한의원 제주점</b><h2>교통사고 원장 칼럼</h2>
+<div class="boardhead"><span>제목</span><span>작성일</span></div>
+<details id="acupuncture-neck"><summary><span>교통사고 후 목 통증, 침 치료가 얼마나 도움이 될까요?</span><time datetime="2026-12-29">2026.12.29</time></summary>
+<div class="bodytext"><p>“가만히 있으면 괜찮은데, 머리를 감고 수건으로 닦으려고 고개를 들 때 목 뒤가 아파요.”</p>
+<p>교통사고 뒤 목이 아플 때 침 치료를 받아볼지 고민한다면, 먼저 어떤 움직임에서 통증이 심해지는지 살펴보세요. 진료실에서는 그 동작이 치료 후 얼마나 편해졌는지도 함께 확인합니다.</p>
+<h3>침 치료 연구에서 확인된 변화</h3>
+<p>충돌로 머리가 갑자기 흔들리면서 목을 다치는 것을 편타성 손상이라고 합니다. 2024년 국제학술지 BMJ Open에 실린 연구는 이런 손상을 입은 환자 525명이 참여한 무작위 대조시험 8편을 종합했습니다. 침 치료를 받은 그룹은 비교 그룹보다 평균적으로 통증이 줄었고, 고개를 뒤로 젖힐 수 있는 범위도 더 넓어졌습니다.</p>
+<p>다만 고개를 뒤로 젖히는 동작에서 나타난 변화를 옆으로 돌리는 동작에도 그대로 기대하기는 어렵습니다. 몇 번의 치료로 언제 운전이 가능해질지도 이 연구만으로 예측할 수 없습니다.</p>
+<h3>치료 경과는 어떻게 확인할까요?</h3>
+<p>진찰에서 심각한 손상이 의심되지 않고 목 통증이 일상에 지장을 준다면 통증 완화를 위해 침 치료를 고려할 수 있습니다. 다음 진료 때는 처음 불편했던 동작 하나를 기준으로 변화를 말씀해 주세요. “머리를 감을 때는 편해졌는데, 옆 사람을 보려면 아직 몸통까지 돌려야 해요”처럼요. 남아 있는 불편에 따라 진찰과 치료 계획을 조정합니다.</p>
+<p class="urgent"><strong>침 치료보다 응급 평가가 먼저인 경우</strong><br>사고 후 팔다리에 힘이 빠지거나 걷기 어렵고, 목이나 등에서 팔다리로 전기가 흐르듯 찌릿한 증상이 생기면 직접 운전하지 마시고 즉시 응급 진료를 받으세요.</p>
+<p class="refs">참고 자료　<a href="https://pubmed.ncbi.nlm.nih.gov/38233056/">BMJ Open (2024) · 편타성 손상 침 치료 연구</a>　<a href="https://www.nhs.uk/conditions/whiplash/">영국 NHS · 편타성 손상과 위험 신호</a></p></div></details>
+<details id="neck-sleep"><summary><span>사고 다음 날, 고개를 돌리기 어렵고 밤에는 잠이 오지 않는다면</span><span class="past">기존 칼럼</span></summary><div class="bodytext">
 <p>사고 현장에서는 보험사와 통화하고 차를 옮기느라 정신이 없습니다. 그러다 다음 날 아침, 옷을 갈아입거나 옆 사람을 보려고 고개를 돌릴 때 비로소 목이 뻣뻣하다는 걸 알아차리기도 합니다.</p>
 <p>충돌로 머리가 갑자기 앞뒤로 움직이면 목 주위의 근육과 인대가 다칠 수 있습니다. 이때 통증이나 뻣뻣함은 몇 시간이 지난 뒤에 나타나기도 합니다. 그래서 저는 사고 직후의 상태와 함께 그날 저녁부터 어떤 동작이 어려워졌는지 여쭙습니다.</p>
 <h3>“어젯밤엔 어떻게 주무셨어요?”</h3>
@@ -46,7 +58,8 @@ figcaption{font-size:12px;color:#576563;margin-top:9px;text-align:right}
 <h3>진료 전에 한 문장만 적어보세요</h3>
 <p>“어젯밤에는 오른쪽으로 돌아누울 때마다 목이 아파 세 번 깼어요.” 이 한 문장에는 아픈 방향과 동작, 잠에 미친 영향이 모두 담겨 있습니다. 통증을 숫자로 표현하기 어렵다면 이렇게 일상에서 달라진 일부터 이야기해 주셔도 충분합니다.</p>
 <p>운전대를 다시 잡기가 두렵거나 차가 가까이 올 때마다 몸에 힘이 들어가는 일도 마찬가지입니다. 1인 진료실에서 다른 사람의 시선을 의식하지 않고, 지금 가장 불편한 것부터 천천히 말씀해 주세요.</p>
-<p class="refs">참고 자료　<a href="https://www.nhs.uk/conditions/whiplash/">영국 NHS · 목의 편타성 손상</a>　<a href="https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/">미국 CDC · 뇌진탕 증상과 위험 신호</a></p></div></section>
+<p class="refs">참고 자료　<a href="https://www.nhs.uk/conditions/whiplash/">영국 NHS · 목의 편타성 손상</a>　<a href="https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/">미국 CDC · 뇌진탕 증상과 위험 신호</a></p></div></details></div></section>
+<script>function showColumn(){const post=document.getElementById(location.hash.slice(1));if(post?.matches('#column details')){post.open=true;post.scrollIntoView()}}window.addEventListener('hashchange',showColumn);window.addEventListener('load',showColumn)</script>
 <section id="visit"><div><b>오시는 길</b><h2>해아림한의원 제주점</h2><h3>제주시 1100로 3324, 2층 201호</h3><p>노형오거리 청원꽃집 건물 · 롯데마트 제주점 도보 2분<br>건물 지하 주차장 이용 가능 (진료 시 무료)</p><div class="row"><a class="btn" href="https://map.naver.com/p/search/해아림한의원%20제주점">네이버 지도</a><a class="btn light" href="tel:0648053338">064-805-3338</a></div></div>
 <aside><h3>진료시간 · 사전 예약제</h3><p id="hours"></p><a href="https://healim-jeju-visit.fineraven16384.chatgpt.site">날짜별 진료시간 확인</a></aside></section>
 <footer>해아림한의원 제주점 　대표원장 권혜인 　사업자등록번호 418-90-74776<br>1인실은 외래 치료 공간을 뜻합니다. 치료 방법과 자동차보험 적용 여부는 진찰 결과와 보험사의 지급보증 범위에 따라 달라집니다.</footer>
