@@ -23,7 +23,21 @@ h1 em{display:block;color:#d0daef;letter-spacing:.24em;font-size:15px;margin-top
 .showcase{background:#0a1434}.strip{padding:18px 0 25px}.strip b{font-size:16px}.strip p{font-size:14px;max-width:310px;margin:6px auto}.strip .btn{font-size:14px;padding:12px}
 }
 </style>
-<header><div class=wrap><a href="#top"><strong>해아림한의원 <b>제주점</b></strong></a><nav><a href="#cost">프로그램 · 비용</a><a href="#effect">다이어트 효과</a><a href="#dose">복용방법</a><a href="#rx">처방 안내</a><a href="#visit">오시는 길</a></nav><a class=btn href="#visit">상담 예약</a></div></header>
+<style>
+.column-shortcut{display:none}
+#column details{border-bottom:1px solid #d9e1ef}
+#column details:first-of-type{border-top:2px solid #152c59}
+#column summary{cursor:pointer;display:flex;align-items:center;gap:16px;padding:22px 0;font-size:clamp(17px,2vw,22px);font-weight:700;list-style:none}
+#column summary::-webkit-details-marker{display:none}
+#column summary::after{content:"+";margin-left:auto;color:#2857b4;font-size:26px;font-weight:400}
+#column details[open] summary::after{content:"−"}
+#column details div{padding:clamp(18px,4vw,40px);background:#f5f8ff;line-height:1.85}
+#column details p{max-width:740px;margin:0 auto 1em;font-size:inherit;color:#283957}
+#column details p:last-child{margin-bottom:0}
+@media(max-width:1100px){nav{gap:15px}}
+@media(max-width:960px){header .wrap{gap:6px}.column-shortcut{display:block;font-weight:600;font-size:14px;padding:10px 4px}}
+@media(max-width:390px){header strong{font-size:14px}header .btn{padding:8px 10px}}
+</style><header><div class=wrap><a href="#top"><strong>해아림한의원 <b>제주점</b></strong></a><nav><a href="#cost">프로그램 · 비용</a><a href="#effect">다이어트 효과</a><a href="#dose">복용방법</a><a href="#rx">처방 안내</a><a href="#column">칼럼</a><a href="#visit">오시는 길</a></nav><a class=column-shortcut href="#column">칼럼</a><a class=btn href="#visit">상담 예약</a></div></header>
 <main id=top><div class="showcase">
 <h1><img src="banner.webp" width="966" height="321" alt="해아림한의원 제주점 누베베 다이어트 감비정 ER.2"><span>누베베 다이어트<em>감비정 ER.2</em></span></h1>
 <img class="mobile" src="bottle.webp" width="508" height="508" alt="감비정 ER.2 제품 예시">
@@ -41,5 +55,19 @@ h1 em{display:block;color:#d0daef;letter-spacing:.24em;font-size:15px;margin-top
 <div class=time><svg viewBox="0 0 44 44" stroke="#1764dc" stroke-width="2.6" fill="none" stroke-linecap="round"><circle cx="22" cy="22" r="19"/><path d="M22 10V22L13 17"/></svg><b>오전 10시</b>첫 번째 복용</div><div class=time><svg viewBox="0 0 44 44" stroke="#1764dc" stroke-width="2.6" fill="none" stroke-linecap="round"><circle cx="22" cy="22" r="19"/><path d="M22 10V22L31 27"/></svg><b>오후 4시</b>두 번째 복용</div>
 <p class=note>두근거림이나 메스꺼움 등 불편한 증상이 생기면 다음 복용 전에 한의원에 문의하세요.</p></div></section>
 <div class=tint><section id=rx><small>04 &nbsp; PRESCRIPTION</small><h2>처방과 수령은 제주점에서</h2><p>제주점에서는 감비정ER 비대면 진료를 진행하지 않습니다. 전화와 카카오톡으로 방문 일정을 먼저 잡아주세요.</p><div class=grid>
-<article><b>01</b><h3>방문 예약</h3><p>예약할 때 ‘누베베 감비정ER 상담’이라고 말씀해 주세요.</p></article><article><b>02</b><h3>한의사 대면 진료</h3><p>복용 중인 약과 질환, 임신·수유 여부를 알려주세요. 진료 결과에 따라 처방이 어려울 수 있습니다.</p></article><article><b>03</b><h3>원내 수령</h3><p>처방이 결정되면 복용량과 주의사항을 안내받고 한약을 직접 수령하세요.</p></article></div></section></div></main>
-<footer><section id=visit><small>05 &nbsp; CONTACT</small><div class=flex><div><h2>해아림한의원 제주점</h2><a href="tel:0648053338" style="font-size:28px;font-weight:bold">064-805-3338</a><p>비용과 방문 가능 시간을 문의해 주세요.</p><div class=actions><a class="btn white" href="https://pf.kakao.com/_twKxin/chat">카카오톡 상담 ↗</a><a class=btn href="https://m.booking.naver.com/booking/13/bizes/1487948">네이버 예약 ↗</a></div></div><div><h3>오시는 길</h3><p>제주시 1100로 3324, 2층 201호 (노형동)<br>노형오거리 청원꽃집 건물 · 롯데마트 제주점 도보 2분<br>진료 시 건물 지하 주차장 무료 이용</p><a class=link href="https://naver.me/x6xjsjaX">네이버 지도에서 길찾기 ↗</a></div></div></section></footer></html>
+<article><b>01</b><h3>방문 예약</h3><p>예약할 때 ‘누베베 감비정ER 상담’이라고 말씀해 주세요.</p></article><article><b>02</b><h3>한의사 대면 진료</h3><p>복용 중인 약과 질환, 임신·수유 여부를 알려주세요. 진료 결과에 따라 처방이 어려울 수 있습니다.</p></article><article><b>03</b><h3>원내 수령</h3><p>처방이 결정되면 복용량과 주의사항을 안내받고 한약을 직접 수령하세요.</p></article></div></section></div>
+<section id="column">
+<small>05 &nbsp; COLUMN</small>
+<h2>누베베 다이어트 칼럼</h2>
+<details>
+<summary>저녁마다 간식이 당긴다면, 식사 기록에 무엇을 적어볼까요?</summary>
+<div>
+<p>“저녁을 먹고 나면 자꾸 간식을 찾아요.” 이런 고민이 있다면 간식을 먹은 순간부터 거꾸로 하루를 떠올려 보세요. 저녁 식사는 몇 시에 했나요? 점심을 먹고 저녁까지 얼마나 시간이 흘렀나요?</p>
+<p>휴대폰 메모에 먹은 시간과 음식, 그때의 상황을 한 줄씩 적어보세요. 같은 밤 10시의 간식도 이렇게 다르게 기록할 수 있어요.</p>
+<p>월요일 · 점심을 거르고 오후 5시에 저녁을 먹었다. 밤 10시에 배가 고파서 빵을 한 개 먹었다.<br>화요일 · 오후 8시에 저녁을 먹었다. 밤 10시에 드라마를 보다가 식탁에 놓인 과자를 집어 먹었다.</p>
+<p>월요일에는 점심을 거르게 된 사정이, 화요일에는 TV를 볼 때의 습관이 상담의 출발점이 될 수 있어요. 기록이 부담스럽다면 간식이 생각난 날 하루만 적어 오셔도 좋습니다.</p>
+</div>
+</details>
+</section>
+</main>
+<footer><section id=visit><small>06 &nbsp; CONTACT</small><div class=flex><div><h2>해아림한의원 제주점</h2><a href="tel:0648053338" style="font-size:28px;font-weight:bold">064-805-3338</a><p>비용과 방문 가능 시간을 문의해 주세요.</p><div class=actions><a class="btn white" href="https://pf.kakao.com/_twKxin/chat">카카오톡 상담 ↗</a><a class=btn href="https://m.booking.naver.com/booking/13/bizes/1487948">네이버 예약 ↗</a></div></div><div><h3>오시는 길</h3><p>제주시 1100로 3324, 2층 201호 (노형동)<br>노형오거리 청원꽃집 건물 · 롯데마트 제주점 도보 2분<br>진료 시 건물 지하 주차장 무료 이용</p><a class=link href="https://naver.me/x6xjsjaX">네이버 지도에서 길찾기 ↗</a></div></div></section></footer></html>
