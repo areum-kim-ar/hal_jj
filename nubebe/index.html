@@ -100,6 +100,11 @@ h1 em{display:block;color:#d0daef;letter-spacing:.24em;font-size:15px;margin-top
 .clinic-hours dt{color:#d4ddf0}
 .clinic-hours dd{margin:0;font-weight:600}
 .clinic-hours span{display:inline-block;color:#d4ddf0;font-size:.9em;font-weight:400}
+.clinic-calendar{margin:0 0 26px;font-size:clamp(15px,1.5vw,17px)}
+.clinic-calendar .link{display:inline-block;padding:6px 0}
+#new-year-hours{margin:0 0 8px;padding:12px 15px;border-left:3px solid #f6cf83;border-radius:4px;background:#ffffff12;color:#fff}
+#new-year-hours strong{color:#ffe1a8}
+#new-year-hours a{text-decoration:underline;text-underline-offset:3px}
 </style><footer><section id=visit><small>06 &nbsp; CONTACT</small><div class=flex><div><h2>해아림한의원 제주점</h2><a href="tel:0648053338" style="font-size:28px;font-weight:bold">064-805-3338</a><p>비용과 방문 가능 시간을 문의해 주세요.</p><div class=actions><a class="btn white" href="https://pf.kakao.com/_twKxin/chat">카카오톡 상담 ↗</a><a class=btn href="https://m.booking.naver.com/booking/13/bizes/1487948">네이버 예약 ↗</a></div></div><div><h3>진료시간</h3>
 <dl class="clinic-hours">
 <dt>월 · 금</dt><dd>10:00 ~ 20:00</dd>
@@ -108,4 +113,24 @@ h1 em{display:block;color:#d0daef;letter-spacing:.24em;font-size:15px;margin-top
 <dt>평일 점심시간</dt><dd>13:00 ~ 14:00</dd>
 <dt>수 · 일</dt><dd>휴진</dd>
 </dl>
+<div class="clinic-calendar">
+  <p id="new-year-hours" hidden><strong>1월 1일(금) 신정 특별진료</strong><br>10:00~16:00 · 점심시간은 <a href="tel:0648053338">전화 문의</a></p>
+  <a class="link" href="/visit/">공휴일·날짜별 진료시간 확인 →</a>
+</div>
+<script>
+(() => {
+  const notice = document.getElementById('new-year-hours');
+  const end = Date.parse('2027-01-02T00:00:00+09:00');
+  let timer;
+  function updateHolidayHours() {
+    clearTimeout(timer);
+    const remaining = end - Date.now();
+    notice.hidden = remaining <= 0;
+    if (remaining > 0) timer = setTimeout(updateHolidayHours, Math.min(remaining, 86400000));
+  }
+  updateHolidayHours();
+  window.addEventListener('pageshow', updateHolidayHours);
+  document.addEventListener('visibilitychange', updateHolidayHours);
+})();
+</script>
 <h3>오시는 길</h3><p>제주시 1100로 3324, 2층 201호 (노형동)<br>노형오거리 청원꽃집 건물 · 롯데마트 제주점 도보 2분<br>진료 시 건물 지하 주차장 무료 이용</p><a class=link href="https://naver.me/x6xjsjaX">네이버 지도에서 길찾기 ↗</a></div></div></section></footer></html>
